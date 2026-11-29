@@ -10,7 +10,6 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 ## Queue (solar only — the automation works top to bottom)
 - [ ] pm surya ghar subsidy marketing in delhi | Solar | how Delhi installers explain central + state benefits accurately (verify current rules) (skipped 29 Nov catch-up: Delhi post already published today — East/West Delhi)
 - [ ] industrial solar marketing for manesar and bawal | Solar | targeting industrial belts near Gurugram (skipped 29 Nov catch-up: Gurugram-area subsidy post already published today)
-- [ ] solar marketing for new installers | Solar | first 90 days: GBP, website, first campaigns, first reviews
 - [ ] solar content marketing ideas | Solar | blog, FAQ and video topics that bring local solar searches
 - [ ] local seo for solar companies in noida | Solar | Noida-specific Maps and website SEO checklist
 - [ ] local seo for solar companies in gurgaon | Solar | Gurugram-specific Maps and website SEO checklist
@@ -25,6 +24,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar brand building in delhi ncr | Solar | trust, proof and consistency that make leads cheaper over time
 
 ## Published
+- [x] solar marketing for new installers | Solar | first 90 days: GBP, website, first campaigns, first reviews → blog/solar-marketing-for-new-installers.html
 - [x] net metering marketing for solar installers | Solar | explaining net metering simply in ads and on calls (verify DISCOM rules) → blog/net-metering-marketing-solar-installers.html
 - [x] solar marketing for east delhi and west delhi installers | Solar | dense colonies, rooftop access and lead filtering (BYPL vs BRPL, builder-floor terrace rights, roof-photo pre-check, zero-cost 400-unit route shifts paid targeting to heavier users) → blog/solar-marketing-east-west-delhi.html
 - [x] google business profile for solar installers | Solar | Maps ranking checklist for solar companies in NCR (catch-up batch after the 24–29 Nov push failures) → blog/google-business-profile-for-solar-installers.html
