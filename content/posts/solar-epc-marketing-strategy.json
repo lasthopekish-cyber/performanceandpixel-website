@@ -1,0 +1,94 @@
+{
+  "slug": "solar-epc-marketing-strategy",
+  "seo_title": "Solar EPC Marketing Strategy: Positioning and 90-Day Plan",
+  "description": "A solar EPC marketing strategy for India: pick your segment, build proof buyers trust, choose channels per segment and follow a 90-day plan with clear targets.",
+  "headline": "Solar EPC marketing strategy: positioning, channels and a 90-day plan",
+  "card_title": "Solar EPC marketing strategy",
+  "card_text": "How an Indian solar EPC can choose its segments, build proof, match channels to each buyer and run a 90-day plan that ends with numbers you can act on.",
+  "category": "Solar",
+  "kicker": "Solar marketing",
+  "crumb": "Solar EPC marketing strategy",
+  "date": "2026-11-29",
+  "llms_section": "Guides",
+  "cover_labels": [
+    "Segment chosen",
+    "Pipeline forecast ready"
+  ],
+  "accent": "#E0A100",
+  "intro": "<p>Most solar EPCs don't have a marketing problem so much as a strategy problem. The website says \"residential, commercial, industrial and utility\", the ads chase subsidy leads one month and factory roofs the next, and the sales team can't tell which enquiries are worth a visit. A solar EPC marketing strategy fixes that by answering three questions in order: who you are for, why they should pick you, and where you will reach them.</p><p>This guide works through those questions for EPCs in India, from small rooftop installers to firms building megawatt-scale C&amp;I plants. It ends with a 90-day plan that turns the strategy into campaigns, content and a pipeline you can measure.</p>",
+  "sections": [
+    {
+      "id": "s1",
+      "h2": "Pick your segments before your channels",
+      "html": "<p>Each solar segment has its own buyer, sales cycle and economics. Trying to serve all of them with one message is the most common reason EPC marketing feels expensive.</p><div class=\"tablewrap\"><table><thead><tr><th>Segment</th><th>Who decides</th><th>Sales cycle</th><th>What wins the deal</th></tr></thead><tbody><tr><td>Residential rooftop</td><td>Homeowner and family</td><td>Days to weeks</td><td>Subsidy help, price, speed, local reviews</td></tr><tr><td>Housing societies and RWAs</td><td>Committee, then residents</td><td>Weeks to months</td><td>Common-area savings, maintenance, paperwork</td></tr><tr><td>Commercial and industrial (capex)</td><td>Owner, finance, plant head</td><td>Months</td><td>Payback, engineering quality, references</td></tr><tr><td>C&amp;I on RESCO or OPEX</td><td>Finance and procurement</td><td>Months</td><td>Tariff per unit, contract terms, your balance sheet</td></tr><tr><td>Government and institutional</td><td>Departments, tenders, trusts</td><td>Months, tender-led</td><td>Eligibility, compliance, past work orders</td></tr></tbody></table></div><p>Choose one primary segment and at most one secondary for the next two quarters. Base the choice on where you already have the best margins, the strongest references and the team to deliver. You can add segments once the first one runs predictably.</p>"
+    },
+    {
+      "id": "s2",
+      "h2": "Positioning: give buyers one reason to choose you",
+      "html": "<p>\"Quality solar at the best price\" is what every EPC says. Strong positioning is narrower and provable. A few patterns that work in India:</p><ul><li><strong>By building type:</strong> \"Rooftop solar for builder floors and small roofs\" or \"Solar for cold storage and food processing units\".</li><li><strong>By geography:</strong> owning a district or industrial belt, with fast surveys and local O&amp;M as the promise.</li><li><strong>By ownership model:</strong> the EPC that explains capex and RESCO honestly and offers both.</li><li><strong>By engineering:</strong> structure design, monitoring and after-sales response time, with data to show it.</li><li><strong>By compliance:</strong> clear answers on DCR modules for PM Surya Ghar homes and, since 1 June 2026, ALMM List-II cells for net-metering and open-access projects. Check MNRE's latest clarifications, because the rules have been refined several times.</li></ul><p>Write your positioning as one sentence and test it: would a buyer repeat it to a colleague? If not, make it sharper.</p>"
+    },
+    {
+      "id": "s3",
+      "h2": "Build the proof before you buy traffic",
+      "html": "<p>Solar is a high-trust, high-ticket purchase. Buyers check you before they call you back, so put these in place first:</p><ol><li><strong>Project pages:</strong> one per installation type, with real photos, system size, location, the problem and the result. Get the client's permission before naming them.</li><li><strong>Google Business Profile and reviews:</strong> an active profile with recent reviews from real customers, and photos from actual sites. This matters most for residential and society buyers.</li><li><strong>Video:</strong> short site walk-throughs and your engineer explaining a design choice. These work on YouTube, Instagram, LinkedIn and WhatsApp alike.</li><li><strong>Credentials:</strong> empanelment or vendor registration where relevant, OEM partnerships, safety practices and warranty terms in writing.</li><li><strong>A plain-language FAQ</strong> on subsidy steps, metering, maintenance and monsoon or dust performance.</li></ol><p>See how we package this for EPC clients in our <a href=\"../solar-portfolio.html\">solar case studies</a>.</p>"
+    },
+    {
+      "id": "s4",
+      "h2": "Match channels to each segment",
+      "html": "<p>Once the segment and proof are clear, choose channels by where that buyer spends time and how they decide:</p><ul><li><strong>Residential:</strong> Meta lead ads for volume, Google Search for high-intent \"near me\" and subsidy searches, local SEO and a fast WhatsApp follow-up.</li><li><strong>Societies:</strong> targeted outreach to RWA office-bearers, Meta and WhatsApp campaigns to residents of chosen societies, and a common-area savings report as the offer.</li><li><strong>C&amp;I:</strong> LinkedIn for named roles, Google Search for commercial terms, industry association talks and a free bill review.</li><li><strong>Government and institutional:</strong> tender portals, relationships and a tidy capability document, with marketing mostly supporting credibility.</li><li><strong>All segments:</strong> SEO content that answers real buyer questions. It compounds over time and lowers your dependence on paid ads.</li></ul><p>For the residential channel mix in more detail, read our <a href=\"digital-marketing-solar-companies-india.html\">digital marketing playbook for solar companies</a>.</p>"
+    },
+    {
+      "id": "s5",
+      "h2": "A 90-day solar EPC marketing strategy plan",
+      "html": "<p>Ninety days is enough to set up, test and get real numbers without locking in a bad plan. Run it in three phases:</p><div class=\"tablewrap\"><table><thead><tr><th>Phase</th><th>What you do</th><th>What you should have at the end</th></tr></thead><tbody><tr><td>Days 1–15: foundations</td><td>Pick segments and positioning; set up tracking and a CRM with clear stages; audit website, Google Business Profile and reviews</td><td>Positioning sentence, tracking live, stage definitions agreed</td></tr><tr><td>Days 16–45: launch and learn</td><td>Publish project pages and two or three videos; launch one paid channel per segment with a small, fixed budget; start the review routine</td><td>Cost per qualified enquiry and survey rate by channel</td></tr><tr><td>Days 46–75: tighten</td><td>Cut weak ads and keywords; improve forms and qualifying questions; add retargeting; publish SEO content on the top buyer questions</td><td>Lower cost per survey; fewer wasted visits</td></tr><tr><td>Days 76–90: decide</td><td>Compare channels on cost per survey, proposal and installation; set next-quarter budget and targets</td><td>A forecast you can plan hiring and stock around</td></tr></tbody></table></div><p>Keep the residential and C&amp;I numbers separate throughout. A C&amp;I channel may show only a few proposals in 90 days and still be the most valuable one you run.</p>"
+    },
+    {
+      "id": "s6",
+      "h2": "Measure what the business actually earns",
+      "html": "<p>Leads are the easiest number to report and the least useful. Review these each week:</p><ul><li>Qualified enquiries and cost per qualified enquiry, by segment and channel</li><li>Survey or site-visit rate, and cost per survey</li><li>Proposals sent and proposal-to-win rate</li><li>Installed kW and revenue, by channel</li><li>Time from enquiry to signature</li></ul><p>For reference, our residential rooftop campaigns typically run at ₹60–80 per qualified enquiry, and at scale our solar clients usually see 20–30 leads a day and 5–10 site visits a week. Your figures will depend on segment, city, budget and how quickly your team follows up. Our guide to <a href=\"performance-marketing-for-solar-companies.html\">performance marketing for solar companies</a> shows how to work budgets back from cost per installation.</p>"
+    },
+    {
+      "id": "s7",
+      "h2": "Mistakes that slow EPC growth",
+      "html": "<ul><li><strong>Changing segments every month</strong> before any channel has enough data.</li><li><strong>Using homeowner ads for factories</strong> and concluding that C&amp;I doesn't work online.</li><li><strong>Quoting subsidy or savings figures without checking</strong> the current official rules.</li><li><strong>Slow follow-up:</strong> the warmest enquiries go to whoever calls first.</li><li><strong>No feedback loop</strong> between sales outcomes and ad platforms.</li></ul><p>If you'd like a partner to build and run the plan, our <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> works with 30+ solar EPCs and manufacturers across India, starting with a 90-day sprint.</p>"
+    }
+  ],
+  "faqs": [
+    [
+      "How do solar EPC companies get clients in India?",
+      "Most grow by focusing on one or two segments, building proof such as project pages, reviews and videos, and then using channels that fit each buyer: Meta and Google for homes, outreach for societies, and LinkedIn and Google Search for commercial and industrial clients."
+    ],
+    [
+      "What is the best marketing strategy for a solar EPC?",
+      "Pick a primary segment, write a narrow positioning you can prove, put project proof in place before buying traffic, match channels to the segment and judge everything on cost per survey and installed kW rather than lead count."
+    ],
+    [
+      "How much should a solar EPC spend on marketing?",
+      "Work back from the revenue you want, your proposal-to-win rate and your cost per survey. Start with a fixed test budget per channel for 90 days, then move money to the channels that produce surveys and signed projects."
+    ],
+    [
+      "Should a solar EPC focus on residential or commercial projects?",
+      "It depends on your margins, references and team. Residential brings volume and fast cycles; commercial and industrial brings larger tickets and longer sales cycles. Choose the one you can deliver best now and add the other once the first runs predictably."
+    ]
+  ],
+  "related": [
+    [
+      "solar-marketing-agency-delhi-ncr.html",
+      "Service",
+      "Solar marketing agency in Delhi NCR"
+    ],
+    [
+      "blog/digital-marketing-solar-companies-india.html",
+      "Guide",
+      "Digital marketing for solar companies in India"
+    ],
+    [
+      "blog/performance-marketing-for-solar-companies.html",
+      "Guide",
+      "Performance marketing for solar companies"
+    ]
+  ],
+  "cta_h2": "Want a clear marketing strategy for your solar EPC?",
+  "cta_p": "Book a free call. We'll review your segments, proof and channels, and share a 90-day plan with the numbers to track.",
+  "wa_text": "Hi Performance and Pixel, I read your guide on solar EPC marketing strategy and I'd like a free review of my EPC's marketing plan."
+}

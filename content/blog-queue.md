@@ -8,34 +8,8 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] google business profile for solar installers | Solar | Maps ranking checklist for solar companies in NCR
-- [ ] solar company website design that converts | Solar | landing page structure, subsidy calculator, trust proof, WhatsApp
-- [ ] solar landing page best practices | Solar | message match, forms, speed and what to test first
-- [ ] whatsapp marketing for solar companies | Solar | click-to-WhatsApp ads, auto-replies, follow-up for solar enquiries
-- [ ] solar crm and lead follow up | Solar | speed-to-lead, call scripts, site visit booking and lost-lead recovery
-- [ ] cost per lead for solar ads in india | Solar | realistic CPL ranges and what pushes it up or down (use PnP ₹60–80 only as our result)
-- [ ] solar marketing budget for small installers | Solar | what ₹30k, ₹60k and ₹1 lakh a month can realistically do
-- [ ] how to get site visits for solar installation | Solar | turning enquiries into booked site surveys
-- [ ] solar video marketing ideas | Solar | installation reels, owner walk-throughs, bill comparisons, AI video ads
-- [ ] instagram marketing for solar companies | Solar | Reels, profile setup and local reach for NCR installers
-- [ ] youtube ads for solar companies | Solar | when YouTube works for solar and how to make it pay
-- [ ] solar ad copy examples | Solar | headline and primary text patterns that stay accurate on subsidy claims
-- [ ] pm surya ghar subsidy marketing in delhi | Solar | how Delhi installers explain central + state benefits accurately (verify current rules)
-- [ ] solar subsidy in haryana for gurgaon and faridabad homeowners | Solar | marketing angle for Haryana installers (verify current rules)
-- [ ] solar subsidy in uttar pradesh for noida and ghaziabad | Solar | marketing angle for UP installers (verify current rules)
-- [ ] commercial solar marketing delhi ncr | Solar | factories, warehouses, schools and hospitals: B2B solar targeting
-- [ ] commercial solar lead generation | Solar | decision-makers, LinkedIn + Google, proposals and long sales cycles
-- [ ] industrial solar marketing for manesar and bawal | Solar | targeting industrial belts near Gurugram
-- [ ] solar marketing for housing societies and rwas | Solar | selling to RWAs: committees, meetings, group proposals
-- [ ] solar epc marketing strategy | Solar | positioning, channels and a 90-day plan for EPC companies
-- [ ] solar dealer and distributor marketing | Solar | reaching installers and dealers as a distributor or manufacturer
-- [ ] solar panel manufacturer marketing in india | Solar | B2B brand building, dealer network growth, trade marketing
-- [ ] solar inverter and battery brand marketing | Solar | product marketing for solar components in India
-- [ ] solar referral marketing | Solar | turning installed customers into referrals and reviews
-- [ ] how to get more google reviews for solar company | Solar | review requests after installation, handling negative reviews
-- [ ] solar marketing mistakes | Solar | 12 mistakes that waste ad budget for solar installers
-- [ ] solar lead qualification questions | Solar | the questions that separate homeowners from tenants and tyre-kickers
-- [ ] solar marketing during summer vs winter | Solar | seasonal demand, bill shocks and campaign timing in NCR
+- [ ] pm surya ghar subsidy marketing in delhi | Solar | how Delhi installers explain central + state benefits accurately (verify current rules) (skipped 29 Nov catch-up: Delhi post already published today — East/West Delhi)
+- [ ] industrial solar marketing for manesar and bawal | Solar | targeting industrial belts near Gurugram (skipped 29 Nov catch-up: Gurugram-area subsidy post already published today)
 - [ ] net metering marketing for solar installers | Solar | explaining net metering simply in ads and on calls (verify DISCOM rules)
 - [ ] solar marketing for new installers | Solar | first 90 days: GBP, website, first campaigns, first reviews
 - [ ] solar content marketing ideas | Solar | blog, FAQ and video topics that bring local solar searches
@@ -53,6 +27,32 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Published
 - [x] solar marketing for east delhi and west delhi installers | Solar | dense colonies, rooftop access and lead filtering (BYPL vs BRPL, builder-floor terrace rights, roof-photo pre-check, zero-cost 400-unit route shifts paid targeting to heavier users) → blog/solar-marketing-east-west-delhi.html
+- [x] google business profile for solar installers | Solar | Maps ranking checklist for solar companies in NCR (catch-up batch after the 24–29 Nov push failures) → blog/google-business-profile-for-solar-installers.html
+- [x] solar company website design that converts | Solar | landing page structure, subsidy calculator, trust proof, WhatsApp (catch-up batch after the 24–29 Nov push failures) → blog/solar-company-website-design.html
+- [x] solar landing page best practices | Solar | message match, forms, speed and what to test first (catch-up batch after the 24–29 Nov push failures) → blog/solar-landing-page-best-practices.html
+- [x] whatsapp marketing for solar companies | Solar | click-to-WhatsApp ads, auto-replies, follow-up for solar enquiries (catch-up batch after the 24–29 Nov push failures) → blog/whatsapp-marketing-for-solar-companies.html
+- [x] solar crm and lead follow up | Solar | speed-to-lead, call scripts, site visit booking and lost-lead recovery (catch-up batch after the 24–29 Nov push failures) → blog/solar-crm-lead-follow-up.html
+- [x] cost per lead for solar ads in india | Solar | realistic CPL ranges and what pushes it up or down (use PnP ₹60–80 only as our result) (catch-up batch after the 24–29 Nov push failures) → blog/cost-per-lead-solar-ads-india.html
+- [x] solar marketing budget for small installers | Solar | what ₹30k, ₹60k and ₹1 lakh a month can realistically do (catch-up batch after the 24–29 Nov push failures) → blog/solar-marketing-budget-small-installers.html
+- [x] how to get site visits for solar installation | Solar | turning enquiries into booked site surveys (catch-up batch after the 24–29 Nov push failures) → blog/get-site-visits-solar-installation.html
+- [x] solar video marketing ideas | Solar | installation reels, owner walk-throughs, bill comparisons, AI video ads (catch-up batch after the 24–29 Nov push failures) → blog/solar-video-marketing-ideas.html
+- [x] instagram marketing for solar companies | Solar | Reels, profile setup and local reach for NCR installers (catch-up batch after the 24–29 Nov push failures) → blog/instagram-marketing-for-solar-companies.html
+- [x] youtube ads for solar companies | Solar | when YouTube works for solar and how to make it pay (catch-up batch after the 24–29 Nov push failures) → blog/youtube-ads-for-solar-companies.html
+- [x] solar ad copy examples | Solar | headline and primary text patterns that stay accurate on subsidy claims (catch-up batch after the 24–29 Nov push failures) → blog/solar-ad-copy-examples.html
+- [x] solar subsidy in haryana for gurgaon and faridabad homeowners | Solar | marketing angle for Haryana installers (verify current rules) (catch-up batch after the 24–29 Nov push failures) → blog/solar-subsidy-haryana-gurgaon-faridabad.html
+- [x] solar subsidy in uttar pradesh for noida and ghaziabad | Solar | marketing angle for UP installers (verify current rules) (catch-up batch after the 24–29 Nov push failures) → blog/solar-subsidy-uttar-pradesh-noida-ghaziabad.html
+- [x] commercial solar marketing delhi ncr | Solar | factories, warehouses, schools and hospitals: B2B solar targeting (catch-up batch after the 24–29 Nov push failures) → blog/commercial-solar-marketing-delhi-ncr.html
+- [x] commercial solar lead generation | Solar | decision-makers, LinkedIn + Google, proposals and long sales cycles (catch-up batch after the 24–29 Nov push failures) → blog/commercial-solar-lead-generation.html
+- [x] solar marketing for housing societies and rwas | Solar | selling to RWAs: committees, meetings, group proposals (catch-up batch after the 24–29 Nov push failures) → blog/solar-marketing-housing-societies-rwas.html
+- [x] solar epc marketing strategy | Solar | positioning, channels and a 90-day plan for EPC companies (catch-up batch after the 24–29 Nov push failures) → blog/solar-epc-marketing-strategy.html
+- [x] solar dealer and distributor marketing | Solar | reaching installers and dealers as a distributor or manufacturer (catch-up batch after the 24–29 Nov push failures) → blog/solar-dealer-distributor-marketing.html
+- [x] solar panel manufacturer marketing in india | Solar | B2B brand building, dealer network growth, trade marketing (catch-up batch after the 24–29 Nov push failures) → blog/solar-panel-manufacturer-marketing-india.html
+- [x] solar inverter and battery brand marketing | Solar | product marketing for solar components in India (catch-up batch after the 24–29 Nov push failures) → blog/solar-inverter-battery-brand-marketing.html
+- [x] solar referral marketing | Solar | turning installed customers into referrals and reviews (catch-up batch after the 24–29 Nov push failures) → blog/solar-referral-marketing.html
+- [x] how to get more google reviews for solar company | Solar | review requests after installation, handling negative reviews (catch-up batch after the 24–29 Nov push failures) → blog/google-reviews-for-solar-company.html
+- [x] solar marketing mistakes | Solar | 12 mistakes that waste ad budget for solar installers (catch-up batch after the 24–29 Nov push failures) → blog/solar-marketing-mistakes.html
+- [x] solar lead qualification questions | Solar | the questions that separate homeowners from tenants and tyre-kickers (catch-up batch after the 24–29 Nov push failures) → blog/solar-lead-qualification-questions.html
+- [x] solar marketing during summer vs winter | Solar | seasonal demand, bill shocks and campaign timing in NCR (catch-up batch after the 24–29 Nov push failures) → blog/solar-marketing-summer-vs-winter.html
 - [x] solar seo services in delhi ncr | Solar | ranking a solar installer for "solar panel installation near me" across NCR cities (Maps vs website vs trust layers, city-by-city search differences incl. Hindi queries, DISCOM/subsidy city pages, agency questions) → blog/solar-seo-services-delhi-ncr.html
 - [x] meta ads for solar companies in delhi ncr | Solar | city-level audiences, lead forms and creatives for NCR homeowners (ad sets by state/DISCOM, Meta location controls and pin radius, NCR lead-form questions, state subsidy copy; sharper angle than facebook-ads-for-solar-installers) → blog/meta-ads-solar-companies-delhi-ncr.html
 - [x] solar marketing in south delhi | Solar | high-value homes, kothis and farmhouses: premium positioning and site visits (builder-floor terrace rights, subsidy capped at 3 kW for big systems, BRPL) → blog/solar-marketing-south-delhi.html
