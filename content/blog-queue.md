@@ -8,8 +8,7 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] local seo for solar companies in gurgaon | Solar | Gurugram-specific Maps and website SEO checklist
-- [ ] solar marketing agency in sonipat and panipat | Solar | extending NCR solar campaigns to Haryana towns
+- [ ] local seo for solar companies in gurgaon | Solar | Gurugram-specific Maps and website SEO checklist (skipped 30 Nov: Gurugram district already covered today by the Manesar post, and a local-SEO city post for Noida went out today; take it on another day)
 - [ ] solar marketing agency in meerut | Solar | western UP solar demand and campaign setup
 - [ ] solar marketing in bhiwadi and alwar | Solar | Rajasthan NCR towns: industrial and residential solar
 - [ ] solar marketing for builders and developers | Solar | pitching solar in new projects and builder floors
@@ -18,8 +17,29 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing agency vs in-house team | Solar | cost, speed and control compared
 - [ ] ai in solar marketing | Solar | AI video ads, chatbots, lead scoring: what works today
 - [ ] solar brand building in delhi ncr | Solar | trust, proof and consistency that make leads cheaper over time
+- [ ] solar marketing in rohini and pitampura | Solar | North-West Delhi: TPDDL area, DDA flats vs kothis, roof access
+- [ ] solar marketing in dwarka expressway societies | Solar | new Gurugram high-rises: RWA and builder pitch
+- [ ] solar leads in sohna and south gurugram | Solar | villas, farmhouses and new sectors on the Sohna road
+- [ ] solar marketing in noida extension | Solar | Greater Noida West societies: RWA common-area solar
+- [ ] solar marketing in indirapuram and vaishali | Solar | Ghaziabad trans-Hindon: flats, RWAs and PVVNL process
+- [ ] solar marketing for schools in delhi ncr | Solar | pitching rooftop solar to private schools and trusts
+- [ ] solar marketing for hospitals and nursing homes in delhi ncr | Solar | daytime load, payback and decision makers
+- [ ] solar marketing for warehouses in delhi ncr | Solar | Kundli, Bilaspur, Dadri logistics parks: roof leasing and capex pitch
+- [ ] solar battery storage marketing delhi ncr | Solar | selling hybrid systems and backup to power-cut areas
+- [ ] solar ev charger bundle marketing | Solar | cross-selling home EV charging with rooftop solar in NCR
+- [ ] solar amc and cleaning service marketing | Solar | marketing maintenance contracts to existing system owners
+- [ ] solar loan and emi marketing | Solar | promoting finance options within Meta and Google ad rules
+- [ ] hindi ads for solar companies | Solar | Hindi and Hinglish copy that works in NCR and Haryana towns
+- [ ] solar exhibition and expo lead follow-up | Solar | turning trade-show contacts into EPC orders
+- [ ] linkedin marketing for solar epc companies | Solar | reaching plant heads and facility managers in NCR
+- [ ] solar marketing in palwal and hodal | Solar | Faridabad's southern edge: rural homes and DHBVN process
+- [ ] solar marketing in bahadurgarh and jhajjar | Solar | industrial footwear and plastics units on the Delhi border
+- [ ] solar marketing in mayur vihar and laxmi nagar | Solar | East Delhi DDA flats and group housing: BYPL area
+- [ ] solar customer testimonial video ideas | Solar | collecting real customer stories without scripts or fakes
+- [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
 
 ## Published
+- [x] solar marketing agency in sonipat and panipat | Solar | extending NCR solar campaigns to Haryana towns (angle: UHBVN vs DHBVN/Delhi table, Haryana subsidy wording, NH-44 pocket targeting, Kundli/Rai/Barhi + Panipat textile units, service-area GBP vs real branch, route-day surveys) → blog/solar-marketing-agency-sonipat-panipat.html
 - [x] local seo for solar companies in noida | Solar | Noida-specific Maps and website SEO checklist (angle: sector-grid proximity, GBP rules table on names/virtual offices/2-hour service area, sector-group pages vs templated sector pages, PVVNL/NPCL + Hindi pages, 60-day plan, grid tracking) → blog/local-seo-solar-companies-noida.html
 - [x] industrial solar marketing for manesar and bawal | Solar | targeting industrial belts near Gurugram (angle: account-based list of IMT Manesar/Dharuhera/Bawal plants, buyer-role table, HERC 500 kW net-metering ceiling + gross metering + GEOA Oct 2026 order, LinkedIn matched audiences) → blog/industrial-solar-marketing-manesar-bawal.html
 - [x] pm surya ghar subsidy marketing in delhi | Solar | how Delhi installers explain central + state benefits accurately (angle: three conflicting Delhi figures, by-size combined table capped at 3 kW, payment flow via portal + DISCOM bill credit, zero-upfront route, quote line items; sharper than pm-surya-ghar-subsidy-ads) → blog/pm-surya-ghar-subsidy-marketing-delhi.html
