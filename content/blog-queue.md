@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] local seo for solar companies in noida | Solar | Noida-specific Maps and website SEO checklist
 - [ ] local seo for solar companies in gurgaon | Solar | Gurugram-specific Maps and website SEO checklist
 - [ ] solar marketing agency in sonipat and panipat | Solar | extending NCR solar campaigns to Haryana towns
 - [ ] solar marketing agency in meerut | Solar | western UP solar demand and campaign setup
@@ -21,6 +20,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar brand building in delhi ncr | Solar | trust, proof and consistency that make leads cheaper over time
 
 ## Published
+- [x] local seo for solar companies in noida | Solar | Noida-specific Maps and website SEO checklist (angle: sector-grid proximity, GBP rules table on names/virtual offices/2-hour service area, sector-group pages vs templated sector pages, PVVNL/NPCL + Hindi pages, 60-day plan, grid tracking) → blog/local-seo-solar-companies-noida.html
 - [x] industrial solar marketing for manesar and bawal | Solar | targeting industrial belts near Gurugram (angle: account-based list of IMT Manesar/Dharuhera/Bawal plants, buyer-role table, HERC 500 kW net-metering ceiling + gross metering + GEOA Oct 2026 order, LinkedIn matched audiences) → blog/industrial-solar-marketing-manesar-bawal.html
 - [x] pm surya ghar subsidy marketing in delhi | Solar | how Delhi installers explain central + state benefits accurately (angle: three conflicting Delhi figures, by-size combined table capped at 3 kW, payment flow via portal + DISCOM bill credit, zero-upfront route, quote line items; sharper than pm-surya-ghar-subsidy-ads) → blog/pm-surya-ghar-subsidy-marketing-delhi.html
 - [x] solar content marketing ideas | Solar | blog, FAQ and video topics that bring local solar searches (angle: 25 NCR buyer-question topics incl. per-DISCOM net-metering pages, one-install-to-a-week repurposing, monthly plan) → blog/solar-content-marketing-ideas.html
