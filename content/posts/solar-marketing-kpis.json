@@ -1,0 +1,98 @@
+{
+  "slug": "solar-marketing-kpis",
+  "seo_title": "Solar Marketing KPIs: A Weekly Scorecard for Owners",
+  "description": "Solar marketing KPIs every installer should check weekly: a one-page scorecard from ad spend to installs, with formulas and fixes when a number slips.",
+  "headline": "Solar marketing KPIs: the weekly scorecard a solar business owner should check",
+  "card_title": "Solar marketing KPIs",
+  "card_text": "A one-page weekly scorecard for solar installers and EPCs: the 12 numbers that matter, how to calculate them, where to find them and what to do when one slips.",
+  "category": "Solar",
+  "kicker": "Solar marketing",
+  "crumb": "Solar marketing KPIs",
+  "date": "2026-12-01",
+  "llms_section": "Guides",
+  "cover_labels": [
+    "Weekly scorecard",
+    "Cost per install down"
+  ],
+  "accent": "#0EA5E9",
+  "intro": "<p>Most solar business owners get two kinds of reports: an agency dashboard full of clicks, impressions and CTR, and a sales team that says the leads are bad. Neither tells you whether your marketing is working. The right solar marketing KPIs connect the money you spend on Monday to the systems you commission a month later, and they fit on one page you can read in ten minutes.</p><p>This guide gives you that page. It lists the twelve numbers we suggest a solar installer, EPC or dealer in Delhi NCR checks every week, how to calculate each one, where to find it, and what usually fixes it when it slips. Most guides on this topic are written for US solar sales teams; this one is built around how Indian homeowners and businesses actually buy, including DISCOM approvals, subsidy timelines and the Delhi, Haryana and UP split inside NCR.</p>",
+  "sections": [
+    {
+      "id": "s1",
+      "h2": "Why clicks and leads are the wrong place to start",
+      "html": "<p>A rooftop system is a purchase worth lakhs of rupees, decided by a family over days or weeks, and often delayed by a roof survey, a loan or a DISCOM process. That long gap means early numbers like click-through rate can look excellent while installations fall. Equally, a campaign with a higher cost per lead can be your best one if those leads own their roof and book surveys.</p><p>So build your KPIs backwards from the outcome you are paid for: a commissioned system and cash in the bank. Every number on the scorecard should help you answer one of three questions:</p><ol><li><strong>Are we reaching the right people?</strong> (ad and search metrics)</li><li><strong>Are we turning interest into site visits?</strong> (lead handling metrics)</li><li><strong>Are site visits turning into paid, installed systems?</strong> (sales and delivery metrics)</li></ol><p>If you want the funnel maths behind this, our guide on <a href=\"performance-marketing-for-solar-companies.html\">performance marketing for solar companies</a> works through cost per site visit and cost per installation in detail.</p>"
+    },
+    {
+      "id": "s2",
+      "h2": "The 12 solar marketing KPIs on one page",
+      "html": "<p>Here is the scorecard. Track it per week, and keep the last eight weeks side by side so trends are visible.</p><table><thead><tr><th>KPI</th><th>How to calculate</th><th>Where to find it</th></tr></thead><tbody><tr><td>1. Spend</td><td>Ad spend incl. GST, by channel</td><td>Meta Ads Manager, Google Ads billing</td></tr><tr><td>2. Leads</td><td>Form fills + calls + WhatsApp chats, de-duplicated</td><td>CRM or lead sheet</td></tr><tr><td>3. Cost per lead</td><td>Spend ÷ leads</td><td>Calculated</td></tr><tr><td>4. In-area, owner leads %</td><td>Leads inside your service area who own the roof ÷ all leads</td><td>CRM after first call</td></tr><tr><td>5. Speed to first call</td><td>Median minutes from enquiry to first call attempt</td><td>CRM timestamps or call logs</td></tr><tr><td>6. Connect rate</td><td>Leads spoken to ÷ leads</td><td>CRM</td></tr><tr><td>7. Site visit rate</td><td>Site visits booked ÷ leads</td><td>CRM</td></tr><tr><td>8. Cost per site visit</td><td>Spend ÷ site visits done</td><td>Calculated</td></tr><tr><td>9. Visit-to-order rate</td><td>Orders (advance received) ÷ site visits done</td><td>Sales register</td></tr><tr><td>10. Cost per order</td><td>Spend ÷ orders</td><td>Calculated</td></tr><tr><td>11. Google Business Profile actions</td><td>Calls + direction requests + website clicks + chats</td><td>GBP performance report</td></tr><tr><td>12. New Google reviews</td><td>Reviews received this week</td><td>GBP</td></tr></tbody></table><p>Notice that only three of these come straight from an ad platform. The rest live in your CRM, call logs and sales register, which is why a scorecard is only as good as the lead sheet behind it. Our <a href=\"solar-crm-lead-follow-up.html\">solar CRM and lead follow-up guide</a> shows which columns to keep.</p>"
+    },
+    {
+      "id": "s3",
+      "h2": "Leading KPIs: the numbers that warn you early",
+      "html": "<p>Orders and installations are lagging numbers. By the time they drop, the damage was done three or four weeks ago. These four move first:</p><ul><li><strong>In-area, owner leads %.</strong> If this falls, your targeting or ad message has drifted. Common causes in NCR: an audience that spills across Delhi, Haryana and UP borders, or a creative that attracts tenants and people searching for solar jobs.</li><li><strong>Speed to first call.</strong> Solar enquiries go cold fast, and many homeowners fill two or three forms on the same evening. If your median creeps from 5 minutes to 2 hours, expect site visits to drop the following week even if lead volume holds.</li><li><strong>Connect rate.</strong> A falling connect rate usually means people did not expect a call, so check whether your lead form says clearly that you will phone them, and add a WhatsApp message as the second touch.</li><li><strong>Site visit rate.</strong> This is the single best early read on whether marketing and sales are working together. At scale, our solar clients typically get 20–30 leads a day and 5–10 site visits a week; your own baseline matters more than anyone else's.</li></ul><p>Watch these weekly. Act when one moves more than about 20% against its eight-week average, not on a single bad day.</p>"
+    },
+    {
+      "id": "s4",
+      "h2": "Channel KPIs worth a glance (and the ones to ignore)",
+      "html": "<p>Your agency or in-house marketer should watch channel metrics daily. As the owner, check only the few that explain a change in the main scorecard:</p><ul><li><strong>Meta ads:</strong> cost per lead by ad set, frequency (how many times the same person saw your ad; when it climbs, creatives tire and costs rise) and the share of leads from each city or state ad set.</li><li><strong>Google Search ads:</strong> cost per lead by campaign, search impression share on your core \"solar panel installation\" and \"rooftop solar\" terms, and the search terms report, which shows when you are paying for job, wholesale or DIY searches.</li><li><strong>Google Business Profile:</strong> calls, direction requests and website clicks from the performance report. A drop here often points to a lost review streak, a suspended listing or a competitor overtaking you in the map pack.</li><li><strong>Website:</strong> enquiry conversion rate on your solar landing page, split by mobile and desktop.</li></ul><p>Metrics to stop discussing in owner reviews: impressions, reach, likes, follower count and click-through rate on their own. They are useful diagnostics for whoever runs the ads but tell you nothing about orders.</p>"
+    },
+    {
+      "id": "s5",
+      "h2": "Split your solar KPIs the way NCR actually buys",
+      "html": "<p>A single NCR-wide number hides most of the useful information. Split the scorecard in at least three ways:</p><ol><li><strong>By state and DISCOM.</strong> Delhi, Haryana (Gurugram, Faridabad) and UP (Noida, Greater Noida, Ghaziabad) have different state top-ups, DISCOMs and approval steps, and Delhi itself has three main DISCOMs (BRPL, BYPL and Tata Power-DDL) plus NDMC areas. Cost per order can differ sharply between them, so budget should follow the numbers, not habit.</li><li><strong>By customer type.</strong> Independent houses and kothis, housing societies and RWAs, and commercial or industrial buyers have completely different cycles. A society or factory deal can take months, so judge those on proposals sent and meetings held, not weekly orders.</li><li><strong>By lead source.</strong> Meta, Google Search, Google Business Profile, referrals and dealer leads. Referral and GBP leads usually close better, which is why reviews belong on the scorecard.</li></ol><p>Ask every new lead which DISCOM bill they receive. It costs one question on the form or first call and makes every number above more useful.</p>"
+    },
+    {
+      "id": "s6",
+      "h2": "Delivery KPIs that protect future marketing",
+      "html": "<p>In solar, what happens after the order is part of marketing, because it creates the reviews, referrals and installation videos that make next month's ads cheaper. Add a short second block to the scorecard:</p><ul><li><strong>Orders waiting on approvals.</strong> Count systems stuck at each step: DISCOM feasibility, installation, net-meter installation and inspection, and subsidy release on the national portal for PM Surya Ghar cases. Timelines vary by DISCOM, so track your own averages and check the current process on the official portal before quoting dates to customers.</li><li><strong>Days from order to commissioning.</strong> Long delays turn happy buyers into negative reviews.</li><li><strong>Review requests sent vs reviews received.</strong> Our guide on <a href=\"google-reviews-for-solar-company.html\">getting more Google reviews for a solar company</a> covers when and how to ask.</li><li><strong>Referral leads this month.</strong> A healthy installed base should start producing these within a few months.</li></ul>"
+    },
+    {
+      "id": "s7",
+      "h2": "How to run a 30-minute weekly KPI review",
+      "html": "<p>A scorecard only helps if someone acts on it. Keep the meeting short and the same every week:</p><ol><li><strong>Minutes 0–5:</strong> read the main 12 numbers against last week and the eight-week average. Mark anything that moved more than 20%.</li><li><strong>Minutes 5–15:</strong> for each marked number, trace it back one step. Site visits down? Check connect rate and speed to call before blaming the ads.</li><li><strong>Minutes 15–25:</strong> agree one action per problem, with an owner and a date: pause an ad set, add a negative keyword, fix a callback rota, request reviews from last month's installs.</li><li><strong>Minutes 25–30:</strong> note what you are testing next week, so next week's numbers have a reason to move.</li></ol><p>Review the delivery block and channel splits monthly, and the full cost per installation by channel each quarter. This is the rhythm we use as a <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> during a 90-day sprint: a weekly scorecard, a monthly deep dive and a quarterly budget decision. You can see what that looks like in practice in our <a href=\"../solar-portfolio.html\">solar case studies</a>.</p><p>One caution: no scorecard guarantees results. It simply makes problems visible early enough to fix them before they cost you a month of installations.</p>"
+    }
+  ],
+  "faqs": [
+    [
+      "What are the most important KPIs for solar marketing?",
+      "Cost per site visit and cost per order matter most, because they tie ad spend to real sales. Track them alongside early-warning numbers such as the share of in-area roof-owner leads, speed to first call, connect rate and site visit rate."
+    ],
+    [
+      "How often should a solar installer review marketing KPIs?",
+      "Check the core scorecard weekly, review channel and city splits monthly, and decide budgets by cost per installation each quarter. Daily checks are for whoever runs the ads, not for the owner."
+    ],
+    [
+      "What is a good cost per lead for solar in Delhi NCR?",
+      "It depends on your area, offer and lead definition, so compare against your own eight-week average. For reference, Performance and Pixel's rooftop solar campaigns have delivered qualified enquiries at ₹60–80 each, but cost per site visit and per order are better measures."
+    ],
+    [
+      "Should solar KPIs be tracked separately for Delhi, Haryana and UP?",
+      "Yes. Each state has different DISCOMs, top-up benefits and approval steps, so costs and close rates differ. Splitting by state and DISCOM shows where your budget earns the most orders."
+    ],
+    [
+      "Which solar marketing metrics can I ignore?",
+      "Impressions, reach, likes, follower count and click-through rate on their own. They help diagnose ads but don't tell you whether marketing is producing site visits and orders."
+    ]
+  ],
+  "related": [
+    [
+      "solar-marketing-agency-delhi-ncr.html",
+      "Service",
+      "Solar marketing agency"
+    ],
+    [
+      "blog/performance-marketing-for-solar-companies.html",
+      "Guide",
+      "Performance marketing for solar companies"
+    ],
+    [
+      "blog/cost-per-lead-solar-ads-india.html",
+      "Guide",
+      "Cost per lead for solar ads in India"
+    ]
+  ],
+  "cta_h2": "Want a KPI scorecard for your solar business?",
+  "cta_p": "Book a free call. We'll look at your current leads, ads and follow-up and share a 90-day plan with the weekly numbers we'd track for you.",
+  "wa_text": "Hi Performance and Pixel, I read your guide on solar marketing KPIs and I'd like help setting up a weekly scorecard for my solar business."
+}
