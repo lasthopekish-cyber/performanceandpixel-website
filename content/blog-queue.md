@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in bhiwadi and alwar | Solar | Rajasthan NCR towns: industrial and residential solar
 - [ ] solar marketing for builders and developers | Solar | pitching solar in new projects and builder floors
 - [ ] retargeting ads for solar companies | Solar | warming up site visitors and video viewers
 - [ ] solar marketing kpis | Solar | metrics a solar owner should check every week
@@ -37,6 +36,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
 
 ## Published
+- [x] solar marketing in bhiwadi and alwar | Solar | Rajasthan NCR towns: industrial and residential solar (angle: JVVNL/RERC vs DHBVN/HERC border table, ₹17,000 Rajasthan top-up via 150-free-units scheme, separate campaigns by state + DISCOM lead-form question, Hindi search, RIICO/Neemrana/MIA factories, RESCO open-access surcharge order, JVVNL hybrid inverters) → blog/solar-marketing-bhiwadi-alwar.html
 - [x] local seo for solar companies in gurgaon | Solar | Gurugram-specific Maps and website SEO checklist (angle: corridor/zone pages not sector grid, Gurgaon vs Gurugram spelling rules, GBP service areas, DHBVN + single-point-connection society pages, 500 sq yd new-build rule, corridor geo-grid tracking) → blog/local-seo-solar-companies-gurgaon.html
 - [x] solar marketing agency in meerut | Solar | western UP solar demand and campaign setup (angle: PVVNL HQ city, UP central+state subsidy table, colony pin-drop targeting, Hindi/English search split, Partapur/Udyog Puram sports-goods units, Namo Bharat competition) → blog/solar-marketing-agency-meerut.html
 - [x] solar marketing agency in sonipat and panipat | Solar | extending NCR solar campaigns to Haryana towns (angle: UHBVN vs DHBVN/Delhi table, Haryana subsidy wording, NH-44 pocket targeting, Kundli/Rai/Barhi + Panipat textile units, service-area GBP vs real branch, route-day surveys) → blog/solar-marketing-agency-sonipat-panipat.html
