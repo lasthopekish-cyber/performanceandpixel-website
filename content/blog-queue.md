@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar brand building in delhi ncr | Solar | trust, proof and consistency that make leads cheaper over time
 - [ ] solar marketing in rohini and pitampura | Solar | North-West Delhi: TPDDL area, DDA flats vs kothis, roof access
 - [ ] solar marketing in dwarka expressway societies | Solar | new Gurugram high-rises: RWA and builder pitch
 - [ ] solar leads in sohna and south gurugram | Solar | villas, farmhouses and new sectors on the Sohna road
@@ -31,6 +30,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
 
 ## Published
+- [x] solar brand building in delhi ncr | Solar | trust, proof and consistency that make leads cheaper over time (angle: five buyer-checkable trust signals, funnel table weak vs trusted brand, proof library by locality, quarterly consistency check across GBP/WhatsApp/quotes, one brand with Delhi/Haryana/UP process pages, PM Surya Ghar 5-year maintenance as aftercare promise, brand-signal measurement table, 90-day plan) → blog/solar-brand-building-delhi-ncr.html
 - [x] ai in solar marketing | Solar | AI video ads, chatbots, lead scoring: what works today (angle: AI-vs-human job table, real-footage AI video re-cuts not fake testimonials, narrow WhatsApp bot under 2026 Business Platform terms, CRM-first lead scoring + offline conversions, Advantage+/PMax/AI Max guardrails, Feb 2026 IT Rules SGI labelling, 30-day test plan) → blog/ai-in-solar-marketing.html
 - [x] solar marketing agency vs in-house team | Solar | cost, speed and control compared (angle: stage-based decision table, full cost-line comparison without invented salaries, time to first site visit, account-ownership checklist, jobs that stay in-house, coordinator + agency hybrid split, 90-day test) → blog/solar-marketing-agency-vs-in-house-team.html
 - [x] solar marketing kpis | Solar | metrics a solar owner should check every week (angle: 12-KPI one-page weekly scorecard with formulas/sources, leading vs lagging, channel metrics to ignore, split by state/DISCOM/customer type/source, delivery KPIs incl. approval-stage backlog, 30-minute weekly review) → blog/solar-marketing-kpis.html
