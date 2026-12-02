@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in dwarka expressway societies | Solar | new Gurugram high-rises: RWA and builder pitch
 - [ ] solar leads in sohna and south gurugram | Solar | villas, farmhouses and new sectors on the Sohna road
 - [ ] solar marketing in noida extension | Solar | Greater Noida West societies: RWA common-area solar
 - [ ] solar marketing in indirapuram and vaishali | Solar | Ghaziabad trans-Hindon: flats, RWAs and PVVNL process
@@ -29,6 +28,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
 
 ## Published
+- [x] solar marketing in dwarka expressway societies | Solar | new Gurugram high-rises: RWA and builder pitch (angle: builder vs handover vs AOA stage table, Feb 2025 Sector 107 substation outage + honest grid-tied/hybrid outage messaging, HERC 2020 single-point solar amendment, PM Surya Ghar ₹18,000/kW common facilities, resident-champion Meta ads + FM firms, common-area and DG audit offer, capex vs RESCO GBM proposal, pipeline KPIs) → blog/solar-marketing-dwarka-expressway-societies.html
 - [x] solar marketing in rohini and pitampura | Solar | North-West Delhi: TPDDL area, DDA flats vs kothis, roof access (angle: housing-type table incl. Wazirpur/Badli/Mangolpuri units, TPDDL 10,466 installs Apr 2026 + Feb 2026 Rohini RWA summit/SURYANSH + net-metering page rules, DDA-flat consent template and photo pre-check, sector pin targeting, 5 NW Delhi form questions, one NW Delhi page not sector pages) → blog/solar-marketing-rohini-pitampura.html
 - [x] solar brand building in delhi ncr | Solar | trust, proof and consistency that make leads cheaper over time (angle: five buyer-checkable trust signals, funnel table weak vs trusted brand, proof library by locality, quarterly consistency check across GBP/WhatsApp/quotes, one brand with Delhi/Haryana/UP process pages, PM Surya Ghar 5-year maintenance as aftercare promise, brand-signal measurement table, 90-day plan) → blog/solar-brand-building-delhi-ncr.html
 - [x] ai in solar marketing | Solar | AI video ads, chatbots, lead scoring: what works today (angle: AI-vs-human job table, real-footage AI video re-cuts not fake testimonials, narrow WhatsApp bot under 2026 Business Platform terms, CRM-first lead scoring + offline conversions, Advantage+/PMax/AI Max guardrails, Feb 2026 IT Rules SGI labelling, 30-day test plan) → blog/ai-in-solar-marketing.html
