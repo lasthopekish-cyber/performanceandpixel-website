@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing agency vs in-house team | Solar | cost, speed and control compared
 - [ ] ai in solar marketing | Solar | AI video ads, chatbots, lead scoring: what works today
 - [ ] solar brand building in delhi ncr | Solar | trust, proof and consistency that make leads cheaper over time
 - [ ] solar marketing in rohini and pitampura | Solar | North-West Delhi: TPDDL area, DDA flats vs kothis, roof access
@@ -33,6 +32,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
 
 ## Published
+- [x] solar marketing agency vs in-house team | Solar | cost, speed and control compared (angle: stage-based decision table, full cost-line comparison without invented salaries, time to first site visit, account-ownership checklist, jobs that stay in-house, coordinator + agency hybrid split, 90-day test) → blog/solar-marketing-agency-vs-in-house-team.html
 - [x] solar marketing kpis | Solar | metrics a solar owner should check every week (angle: 12-KPI one-page weekly scorecard with formulas/sources, leading vs lagging, channel metrics to ignore, split by state/DISCOM/customer type/source, delivery KPIs incl. approval-stage backlog, 30-minute weekly review) → blog/solar-marketing-kpis.html
 - [x] retargeting ads for solar companies | Solar | warming up site visitors and video viewers → blog/retargeting-ads-for-solar-companies.html
 - [x] solar marketing for builders and developers | Solar | pitching solar in new projects and builder floors (angle: developer decision-maker table, Haryana 500 sq yd notification + GDA April 2026 map/deposit rule + PM Surya Ghar GHS/RWA ₹18,000/kW with developer transfer undertaking, pitch by project type, RERA-based account list, consultant channel, compliance proposal pack) → blog/solar-marketing-builders-developers.html
