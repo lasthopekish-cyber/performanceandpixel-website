@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in noida extension | Solar | Greater Noida West societies: RWA common-area solar
 - [ ] solar marketing in indirapuram and vaishali | Solar | Ghaziabad trans-Hindon: flats, RWAs and PVVNL process
 - [ ] solar marketing for schools in delhi ncr | Solar | pitching rooftop solar to private schools and trusts
 - [ ] solar marketing for hospitals and nursing homes in delhi ncr | Solar | daytime load, payback and decision makers
@@ -27,6 +26,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
 
 ## Published
+- [x] solar marketing in noida extension | Solar | Greater Noida West societies: RWA common-area solar (angle: society scorecard incl. UP Apartment Act AOA status, single-point supply/dues risk, DG diesel audit, NPCL vs PVVNL bill check, PM Surya Ghar ₹18,000/kW GHS with state top-up flagged unconfirmed, Oct 2026 GB Nagar RWA appeal, tower-by-tower phasing, flat-owner champions; sharper than greater-noida and RWA posts) → blog/solar-marketing-noida-extension.html
 - [x] solar leads in sohna and south gurugram | Solar | villas, farmhouses and new sectors on the Sohna road → blog/solar-leads-sohna-south-gurugram.html
 - [x] solar marketing in dwarka expressway societies | Solar | new Gurugram high-rises: RWA and builder pitch (angle: builder vs handover vs AOA stage table, Feb 2025 Sector 107 substation outage + honest grid-tied/hybrid outage messaging, HERC 2020 single-point solar amendment, PM Surya Ghar ₹18,000/kW common facilities, resident-champion Meta ads + FM firms, common-area and DG audit offer, capex vs RESCO GBM proposal, pipeline KPIs) → blog/solar-marketing-dwarka-expressway-societies.html
 - [x] solar marketing in rohini and pitampura | Solar | North-West Delhi: TPDDL area, DDA flats vs kothis, roof access (angle: housing-type table incl. Wazirpur/Badli/Mangolpuri units, TPDDL 10,466 installs Apr 2026 + Feb 2026 Rohini RWA summit/SURYANSH + net-metering page rules, DDA-flat consent template and photo pre-check, sector pin targeting, 5 NW Delhi form questions, one NW Delhi page not sector pages) → blog/solar-marketing-rohini-pitampura.html
