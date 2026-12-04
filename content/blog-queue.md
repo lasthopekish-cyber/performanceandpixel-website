@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar loan and emi marketing | Solar | promoting finance options within Meta and Google ad rules
 - [ ] hindi ads for solar companies | Solar | Hindi and Hinglish copy that works in NCR and Haryana towns
 - [ ] solar exhibition and expo lead follow-up | Solar | turning trade-show contacts into EPC orders
 - [ ] linkedin marketing for solar epc companies | Solar | reaching plant heads and facility managers in NCR
@@ -39,6 +38,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies
 
 ## Published
+- [x] solar loan and emi marketing | Solar | promoting finance options within Meta and Google ad rules → blog/solar-loan-emi-marketing.html
 - [x] solar amc and cleaning service marketing | Solar | marketing maintenance contracts to existing system owners → blog/solar-amc-cleaning-service-marketing.html
 - [x] solar ev charger bundle marketing | Solar | cross-selling home EV charging with rooftop solar in NCR (angle: bundle built around what car dealers don't do since many OEMs supply chargers, checkable sizing method km÷km-per-unit→kW, night charging + net metering + ToD caveat, PM Surya Ghar 3 kW cap, sanctioned-load link, Delhi EV Policy 2026 (1 Jul 2026) + Delhi EV tariff + HERC EV-at-premises rule, city/DISCOM differences, dealership/society EV-group channels, 5 EV form questions) → blog/solar-ev-charger-bundle-marketing.html
 - [x] solar battery storage marketing delhi ncr | Solar | selling hybrid systems and backup to power-cut areas (angle: four buyer groups incl. existing on-grid retrofit, old inverter/lead-acid homes and DG-backed shops/clinics, name-the-loads backup copy, MNRE 2024 battery/hybrid clarification with CFA on solar kW only, evidence-based outage targeting from form answers + shutdown notices, 5 hybrid form questions, GRAP Sept 2026 DG shift flagged to verify; sharper than inverter-battery brand post) → blog/solar-battery-storage-marketing-delhi-ncr.html
