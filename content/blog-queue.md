@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar amc and cleaning service marketing | Solar | marketing maintenance contracts to existing system owners
 - [ ] solar loan and emi marketing | Solar | promoting finance options within Meta and Google ad rules
 - [ ] hindi ads for solar companies | Solar | Hindi and Hinglish copy that works in NCR and Haryana towns
 - [ ] solar exhibition and expo lead follow-up | Solar | turning trade-show contacts into EPC orders
@@ -18,8 +17,29 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing in mayur vihar and laxmi nagar | Solar | East Delhi DDA flats and group housing: BYPL area
 - [ ] solar customer testimonial video ideas | Solar | collecting real customer stories without scripts or fakes
 - [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
+- [ ] solar marketing in model town and civil lines | Solar | North Delhi bungalows and old kothis on the TPDDL network
+- [ ] solar marketing in janakpuri and vikaspuri | Solar | West Delhi independent houses: BSES Rajdhani area and builder-floor roof rights
+- [ ] solar marketing in shahdara and dilshad garden | Solar | North-East Delhi homes and small shops: BYPL area and Hindi-first ads
+- [ ] solar marketing in narela and bawana industrial area | Solar | DSIIDC factory roofs on TPDDL network: owner vs tenant decision makers
+- [ ] solar marketing in okhla industrial estate | Solar | garment and printing units in South Delhi: BRPL commercial net metering pitch
+- [ ] solar marketing in sector 63 and 62 noida | Solar | IT and electronics units: PVVNL C&I leads and facility managers
+- [ ] solar marketing in kavi nagar and raj nagar ghaziabad | Solar | plotted houses in Ghaziabad: PVVNL process and UP subsidy messaging
+- [ ] solar marketing in ballabgarh and sector 58 faridabad | Solar | industrial sheds and homes on DHBVN: tenant-owner split in IMT Faridabad
+- [ ] solar marketing in golf course road and dlf phases gurugram | Solar | premium villas and DLF floors: DHBVN rules and high-ticket hybrid systems
+- [ ] solar marketing in rewari and dharuhera | Solar | Haryana towns on NH-48: farmhouses, schools and small factories
+- [ ] solar marketing in hapur and pilkhuwa | Solar | textile and cold-storage units in western UP: PVVNL and C&I financing
+- [ ] solar marketing in yamuna expressway and jewar | Solar | new sectors and the airport belt: plotted homes and industrial land
+- [ ] solar marketing for petrol pumps in delhi ncr | Solar | fuel retailers on highways: daytime load and OMC approvals
+- [ ] solar marketing for hotels and banquet halls delhi ncr | Solar | wedding venues and hotels: high daytime AC load and roof constraints
+- [ ] solar marketing for cold storage units ncr | Solar | agri cold chains in UP and Haryana belts: payback-led messaging
+- [ ] solar marketing for gyms and sports clubs delhi ncr | Solar | high-AC fitness businesses and club roofs
+- [ ] solar quotation and proposal design that converts | Solar | what a winning rooftop solar quote shows and leaves out
+- [ ] solar google local services and lsa alternatives india | Solar | what's actually available to Indian installers for pay-per-lead search
+- [ ] solar marketing compliance asci guidelines | Solar | ASCI rules on green claims, subsidy wording and savings promises
+- [ ] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies
 
 ## Published
+- [x] solar amc and cleaning service marketing | Solar | marketing maintenance contracts to existing system owners → blog/solar-amc-cleaning-service-marketing.html
 - [x] solar ev charger bundle marketing | Solar | cross-selling home EV charging with rooftop solar in NCR (angle: bundle built around what car dealers don't do since many OEMs supply chargers, checkable sizing method km÷km-per-unit→kW, night charging + net metering + ToD caveat, PM Surya Ghar 3 kW cap, sanctioned-load link, Delhi EV Policy 2026 (1 Jul 2026) + Delhi EV tariff + HERC EV-at-premises rule, city/DISCOM differences, dealership/society EV-group channels, 5 EV form questions) → blog/solar-ev-charger-bundle-marketing.html
 - [x] solar battery storage marketing delhi ncr | Solar | selling hybrid systems and backup to power-cut areas (angle: four buyer groups incl. existing on-grid retrofit, old inverter/lead-acid homes and DG-backed shops/clinics, name-the-loads backup copy, MNRE 2024 battery/hybrid clarification with CFA on solar kW only, evidence-based outage targeting from form answers + shutdown notices, 5 hybrid form questions, GRAP Sept 2026 DG shift flagged to verify; sharper than inverter-battery brand post) → blog/solar-battery-storage-marketing-delhi-ncr.html
 - [x] solar marketing for warehouses in delhi ncr | Solar | Kundli, Bilaspur, Dadri logistics parks: roof leasing and capex pitch (angle: four-buyer table developer/3PL tenant/owner godown/cold storage, cluster DISCOMs UHBVN/DHBVN/NPCL-PVVNL/TPDDL, Haryana 500 kW net-metering cap + Sept 2026 HERC gross-metering order, GEOA 100 kW, separate capex vs RESCO campaigns, owned-or-leased form question, broker channel; sharper than commercial and Manesar-Bawal posts) → blog/solar-marketing-warehouses-delhi-ncr.html
