@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar battery storage marketing delhi ncr | Solar | selling hybrid systems and backup to power-cut areas
 - [ ] solar ev charger bundle marketing | Solar | cross-selling home EV charging with rooftop solar in NCR
 - [ ] solar amc and cleaning service marketing | Solar | marketing maintenance contracts to existing system owners
 - [ ] solar loan and emi marketing | Solar | promoting finance options within Meta and Google ad rules
@@ -22,6 +21,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
 
 ## Published
+- [x] solar battery storage marketing delhi ncr | Solar | selling hybrid systems and backup to power-cut areas (angle: four buyer groups incl. existing on-grid retrofit, old inverter/lead-acid homes and DG-backed shops/clinics, name-the-loads backup copy, MNRE 2024 battery/hybrid clarification with CFA on solar kW only, evidence-based outage targeting from form answers + shutdown notices, 5 hybrid form questions, GRAP Sept 2026 DG shift flagged to verify; sharper than inverter-battery brand post) → blog/solar-battery-storage-marketing-delhi-ncr.html
 - [x] solar marketing for warehouses in delhi ncr | Solar | Kundli, Bilaspur, Dadri logistics parks: roof leasing and capex pitch (angle: four-buyer table developer/3PL tenant/owner godown/cold storage, cluster DISCOMs UHBVN/DHBVN/NPCL-PVVNL/TPDDL, Haryana 500 kW net-metering cap + Sept 2026 HERC gross-metering order, GEOA 100 kW, separate capex vs RESCO campaigns, owned-or-leased form question, broker channel; sharper than commercial and Manesar-Bawal posts) → blog/solar-marketing-warehouses-delhi-ncr.html
 - [x] solar marketing for hospitals and nursing homes in delhi ncr | Solar | daytime load, payback and decision makers → blog/solar-marketing-hospitals-nursing-homes-delhi-ncr.html
 - [x] solar marketing for schools in delhi ncr | Solar | pitching rooftop solar to private schools and trusts → blog/solar-marketing-for-schools-delhi-ncr.html
