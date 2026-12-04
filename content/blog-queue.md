@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing for warehouses in delhi ncr | Solar | Kundli, Bilaspur, Dadri logistics parks: roof leasing and capex pitch
 - [ ] solar battery storage marketing delhi ncr | Solar | selling hybrid systems and backup to power-cut areas
 - [ ] solar ev charger bundle marketing | Solar | cross-selling home EV charging with rooftop solar in NCR
 - [ ] solar amc and cleaning service marketing | Solar | marketing maintenance contracts to existing system owners
@@ -23,6 +22,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering
 
 ## Published
+- [x] solar marketing for warehouses in delhi ncr | Solar | Kundli, Bilaspur, Dadri logistics parks: roof leasing and capex pitch (angle: four-buyer table developer/3PL tenant/owner godown/cold storage, cluster DISCOMs UHBVN/DHBVN/NPCL-PVVNL/TPDDL, Haryana 500 kW net-metering cap + Sept 2026 HERC gross-metering order, GEOA 100 kW, separate capex vs RESCO campaigns, owned-or-leased form question, broker channel; sharper than commercial and Manesar-Bawal posts) → blog/solar-marketing-warehouses-delhi-ncr.html
 - [x] solar marketing for hospitals and nursing homes in delhi ncr | Solar | daytime load, payback and decision makers → blog/solar-marketing-hospitals-nursing-homes-delhi-ncr.html
 - [x] solar marketing for schools in delhi ncr | Solar | pitching rooftop solar to private schools and trusts → blog/solar-marketing-for-schools-delhi-ncr.html
 - [x] solar marketing in indirapuram and vaishali | Solar | Ghaziabad trans-Hindon: flats, RWAs and PVVNL process (angle: roof-ownership table for plotted houses/builder floors/authority flats/societies, Delhi and Noida border leakage fix with pincode + presence targeting + DISCOM form question, PVVNL/UPERC steps, PM Surya Ghar + UPNEDA ₹15,000/kW up to 2 kW, GHS ₹18,000/kW, single-point society RWA route, one trans-Hindon SEO page, 90-day KPIs; sharper than ghaziabad agency/leads posts) → blog/solar-marketing-indirapuram-vaishali.html
