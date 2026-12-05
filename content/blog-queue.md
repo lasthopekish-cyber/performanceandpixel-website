@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] linkedin marketing for solar epc companies | Solar | reaching plant heads and facility managers in NCR
 - [ ] solar marketing in palwal and hodal | Solar | Faridabad's southern edge: rural homes and DHBVN process
 - [ ] solar marketing in bahadurgarh and jhajjar | Solar | industrial footwear and plastics units on the Delhi border
 - [ ] solar marketing in mayur vihar and laxmi nagar | Solar | East Delhi DDA flats and group housing: BYPL area
@@ -36,6 +35,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies
 
 ## Published
+- [x] linkedin marketing for solar epc companies | Solar | reaching plant heads and facility managers in NCR (angle: buying-committee role table, profiles buyers check, founder-led posts incl. GEOA 100 kW explainer, Sales Navigator outreach without automation, ad formats table: company list targeting / Thought Leader / document + Lead Gen Form, NCR belts by DISCOM, tenant-owner trap, funnel metrics) → blog/linkedin-marketing-solar-epc-companies.html
 - [x] solar exhibition and expo lead follow-up | Solar | turning trade-show contacts into EPC orders (angle: pre-show capture plan, 7-field stall capture table incl. DISCOM/state and what-was-promised, same-evening A/B/C grading, 72-hour WhatsApp+call sequence, follow-up by visitor type incl. homeowners at RWA melas/DISCOM camps and dealers for manufacturers, WhatsApp opt-in + DPDP Rules Nov 2025 phased rollout + TRAI commercial comms, consent-based retargeting nurture, cost-per-order measurement) → blog/solar-exhibition-expo-lead-follow-up.html
 - [x] hindi ads for solar companies | Solar | Hindi and Hinglish copy that works in NCR and Haryana towns → blog/hindi-ads-for-solar-companies.html
 - [x] solar loan and emi marketing | Solar | promoting finance options within Meta and Google ad rules → blog/solar-loan-emi-marketing.html
