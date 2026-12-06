@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in model town and civil lines | Solar | North Delhi bungalows and old kothis on the TPDDL network
 - [ ] solar marketing in janakpuri and vikaspuri | Solar | West Delhi independent houses: BSES Rajdhani area and builder-floor roof rights
 - [ ] solar marketing in shahdara and dilshad garden | Solar | North-East Delhi homes and small shops: BYPL area and Hindi-first ads
 - [ ] solar marketing in narela and bawana industrial area | Solar | DSIIDC factory roofs on TPDDL network: owner vs tenant decision makers
@@ -30,6 +29,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies
 
 ## Published
+- [x] solar marketing in model town and civil lines | Solar | North Delhi bungalows and old kothis on the TPDDL network (angle: four-market table kothis/Civil Lines bungalows/Kamla Nagar-GTB Nagar PGs/Shakti Nagar mixed buildings, TPDDL Town Circle districts, Delhi Solar Policy 2nd amendment 17 Sep 2026 ending domestic GBI for new systems + ₹26,000/kW up to 3 kW, ULA/DISCOM trusteeship + IPGCL 605 MWp tender 26 Nov 2026, sell-above-3-kW positioning table, joint-family multi-meter + NOC sales process, old roofs/tree shade/elevated structures, hybrid upsell, owner-first 5-question form, average-system-size KPI; sharper than rohini-pitampura post) → blog/solar-marketing-model-town-civil-lines.html
 - [x] solar marketing for agricultural pumps pm kusum ncr | Solar | farmers in NCR villages: PM-KUSUM awareness and lead filtering (angle: Dec 2026 scheme status with phase 1 winding down and 2.0 not notified, Haryana HAREDA 75% (30+45) via Saral/CSC phases vs UP agriculture dept 60% 2025-26 token + e-lottery table, choose-your-role (empanelled / full-price / waitlist), Hindi video + tehsil targeting + WhatsApp + CSC/mechanic channels, dated subsidy wording, 5 pump lead filters incl. bore size, scheme + crop calendar timing) → blog/pm-kusum-solar-pump-marketing-ncr.html
 - [x] solar customer testimonial video ideas | Solar | collecting real customer stories without scripts or fakes → blog/solar-customer-testimonial-video-ideas.html
 - [x] solar marketing in mayur vihar and laxmi nagar | Solar | East Delhi DDA flats and group housing: BYPL area (angle: four-market table DDA pocket flats/CGHS IP Extension-Patparganj/Laxmi Nagar builder floors/Vikas Marg shops+Patparganj Industrial Area with owner-vs-tenant form, Delhi Solar Portal Dec 2026 figures ₹26,000/kW up to 3 kW + proposed ₹11,000/kWp GHS top-up, sell-to-the-block DDA consent approach, DERC 7th amendment VNM for single-point societies (20 Jan 2026, BYPL 30 MW DISCOM-capex cap), BYPL Solarise East Jul 2026 + Surya Rath Nov 2026 outreach, Milan Vihar 2018 RESCO precedent, UP-border leakage fix, 5 survey-saving questions; sharper than east-west-delhi post) → blog/solar-marketing-mayur-vihar-laxmi-nagar.html
