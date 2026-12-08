@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in hapur and pilkhuwa | Solar | textile and cold-storage units in western UP: PVVNL and C&I financing
 - [ ] solar marketing in yamuna expressway and jewar | Solar | new sectors and the airport belt: plotted homes and industrial land
 - [ ] solar marketing for petrol pumps in delhi ncr | Solar | fuel retailers on highways: daytime load and OMC approvals
 - [ ] solar marketing for hotels and banquet halls delhi ncr | Solar | wedding venues and hotels: high daytime AC load and roof constraints
@@ -20,6 +19,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies
 
 ## Published
+- [x] solar marketing in hapur and pilkhuwa | Solar | textile and cold-storage units in western UP: PVVNL and C&I financing (angle: three-buyer table Pilkhuwa textile units/Hapur cold storages/town homes, UPERC net billing or gross metering for C&I + third amendment in force 5 Jul 2025 export compensation = weighted avg large solar bid tariff +25%, size to daytime load, no PM Surya Ghar for businesses, capex/loan/RESCO comparison with SIDBI green/energy-efficiency lending and lender-approval caveat, ~20 cold storages per Amar Ujala Mar 2026 as hand-worked account list timed around potato loading, Hindi/Hinglish + Pilakhuwa spelling, Hapur Road in Ghaziabad/Meerut keyword trap, per-buyer KPIs; sharper than meerut and commercial posts) → blog/solar-marketing-hapur-pilkhuwa.html
 - [x] solar marketing in rewari and dharuhera | Solar | Haryana towns on NH-48: farmhouses, schools and small factories → blog/solar-marketing-rewari-dharuhera.html
 - [x] solar marketing in golf course road and dlf phases gurugram | Solar | premium villas and DLF floors: DHBVN rules and high-ticket hybrid systems → blog/solar-marketing-golf-course-road-dlf-gurugram.html
 - [x] solar marketing in okhla industrial estate | Solar | garment and printing units in South Delhi: BRPL commercial net metering pitch (angle: DSIIDC 1973-74 Half-a-Million Job Programme 437 Okhla Phase I/II sheds later sold with ownership rights so many are rented out, four-building decision table owner-run unit/single tenant/multi-tenant building/warehouse, DERC net-metering year-end surplus at APPC + ToD surplus treated as off-peak + BSES kWh-only offset, Delhi C&I GBI (₹1/unit 5 yrs, 200 MW in 2024 policy; continues per 17 Sep 2026 amendment summaries, verify), no PM Surya Ghar, exporter supplier-questionnaire angle, printers, absentee building owners, wrong-Okhla negative keywords + 110020 targeting, LinkedIn/Meta/associations, survey-stage KPIs; sharper than commercial-solar and south-delhi posts) → blog/solar-marketing-okhla-industrial-estate.html
