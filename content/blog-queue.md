@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in rewari and dharuhera | Solar | Haryana towns on NH-48: farmhouses, schools and small factories
 - [ ] solar marketing in hapur and pilkhuwa | Solar | textile and cold-storage units in western UP: PVVNL and C&I financing
 - [ ] solar marketing in yamuna expressway and jewar | Solar | new sectors and the airport belt: plotted homes and industrial land
 - [ ] solar marketing for petrol pumps in delhi ncr | Solar | fuel retailers on highways: daytime load and OMC approvals
@@ -21,6 +20,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies
 
 ## Published
+- [x] solar marketing in rewari and dharuhera | Solar | Haryana towns on NH-48: farmhouses, schools and small factories → blog/solar-marketing-rewari-dharuhera.html
 - [x] solar marketing in golf course road and dlf phases gurugram | Solar | premium villas and DLF floors: DHBVN rules and high-ticket hybrid systems → blog/solar-marketing-golf-course-road-dlf-gurugram.html
 - [x] solar marketing in okhla industrial estate | Solar | garment and printing units in South Delhi: BRPL commercial net metering pitch (angle: DSIIDC 1973-74 Half-a-Million Job Programme 437 Okhla Phase I/II sheds later sold with ownership rights so many are rented out, four-building decision table owner-run unit/single tenant/multi-tenant building/warehouse, DERC net-metering year-end surplus at APPC + ToD surplus treated as off-peak + BSES kWh-only offset, Delhi C&I GBI (₹1/unit 5 yrs, 200 MW in 2024 policy; continues per 17 Sep 2026 amendment summaries, verify), no PM Surya Ghar, exporter supplier-questionnaire angle, printers, absentee building owners, wrong-Okhla negative keywords + 110020 targeting, LinkedIn/Meta/associations, survey-stage KPIs; sharper than commercial-solar and south-delhi posts) → blog/solar-marketing-okhla-industrial-estate.html
 - [x] solar marketing in ballabgarh and sector 58 faridabad | Solar | industrial sheds and homes on DHBVN: tenant-owner split in IMT Faridabad (angle: three-market table Sector 58-59 rented sheds/IMT Faridabad HSIIDC plants/Ballabgarh town homes, DHBVN facts table incl. 500 kW net-metering cap + Sept 2026 HERC 1.4 MW refusal, no PM Surya Ghar for factories, Haryana interest-free ₹19,500/kW repaid via bill, 2014 500 sq yd solar mandate + Sept 2026 Tribune revival with 2027 deadline as landlord hook, bill/roof/connection three-holder table since registered consumer signs net-metering application, two form questions own-or-rent + whose name on DHBVN connection, landlord pack, landlords as separate audience via industrial brokers/RESCO page/compliance content, Ballabgarh vs Ballabhgarh spelling, per-track KPIs; sharper than faridabad agency/leads and bahadurgarh posts) → blog/solar-marketing-ballabgarh-sector-58.html
