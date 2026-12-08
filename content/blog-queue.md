@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in yamuna expressway and jewar | Solar | new sectors and the airport belt: plotted homes and industrial land
 - [ ] solar marketing for petrol pumps in delhi ncr | Solar | fuel retailers on highways: daytime load and OMC approvals
 - [ ] solar marketing for hotels and banquet halls delhi ncr | Solar | wedding venues and hotels: high daytime AC load and roof constraints
 - [ ] solar marketing for cold storage units ncr | Solar | agri cold chains in UP and Haryana belts: payback-led messaging
@@ -17,8 +16,29 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar google local services and lsa alternatives india | Solar | what's actually available to Indian installers for pay-per-lead search
 - [ ] solar marketing compliance asci guidelines | Solar | ASCI rules on green claims, subsidy wording and savings promises
 - [ ] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies
+- [ ] solar marketing in sahibabad industrial area | Solar | UPSIDC units in Ghaziabad: PVVNL net billing and owner-run factories
+- [ ] solar marketing in mayapuri and naraina industrial area | Solar | West Delhi workshops and printing units: Tata Power-DDL or BSES checks and DERC rules
+- [ ] solar marketing in wazirpur and badli industrial area | Solar | steel and fabrication units in North Delhi: Tata Power-DDL C&I pitch
+- [ ] solar marketing in udyog vihar gurugram | Solar | offices and export units on DHBVN: facility managers and landlords
+- [ ] solar marketing in noida expressway and sector 150 societies | Solar | new high-rise societies: AOA handover and common-area solar
+- [ ] solar marketing in greater faridabad and neharpar | Solar | new sectors and builder floors on DHBVN: Haryana subsidy messaging
+- [ ] solar marketing in loni and khoda | Solar | dense UP fringe homes: affordable systems, EMI and Hindi-first ads
+- [ ] solar marketing in modinagar and muradnagar | Solar | small towns on the Meerut road: sugar, paper and small factories plus town homes
+- [ ] solar marketing in bulandshahr and sikandrabad | Solar | UPSIDC Sikandrabad units and town homes: PVVNL and finance
+- [ ] solar marketing in vasant kunj and chhattarpur farmhouses | Solar | South Delhi farmhouses and large homes: BRPL and hybrid systems
+- [ ] solar marketing in saket and hauz khas | Solar | South Delhi bungalows and builder floors: BRPL net metering and roof rights
+- [ ] solar marketing in noida phase 2 and hosiery complex | Solar | garment exporters in Noida: buyer sustainability pressure and C&I economics
+- [ ] solar marketing in nuh and taoru | Solar | Mewat belt: farmhouses, warehouses and DHBVN rules
+- [ ] solar marketing in farrukhnagar and pataudi | Solar | warehousing and rural homes west of Gurugram: DHBVN and logistics parks
+- [ ] solar marketing for dairy farms and milk chilling centres ncr | Solar | daytime chilling load in UP and Haryana villages
+- [ ] solar marketing for flour mills and rice mills ncr | Solar | heavy daytime motor load: payback-led pitch
+- [ ] solar marketing for restaurants and cloud kitchens delhi ncr | Solar | rented outlets, landlord consent and small rooftops
+- [ ] solar marketing for car showrooms and service centres ncr | Solar | dealership roofs, daytime load and brand sustainability goals
+- [ ] solar marketing for religious and community buildings ncr | Solar | gurdwaras, temples and community halls: trust boards and donations
+- [ ] solar marketing for coaching institutes and libraries delhi | Solar | Mukherjee Nagar and Laxmi Nagar study spaces: AC-heavy daytime load
 
 ## Published
+- [x] solar marketing in yamuna expressway and jewar | Solar | new sectors and the airport belt: plotted homes and industrial land (angle: build-before-the-roof timing game, four-buyer table plot owners/existing residents/industrial allottees Sectors 28-29-33/institutions+logistics, 2026 YEIDA scheme 973 plots 15C-18-24, Feb 2026 park allotment figures, PVVNL vs NPCL, permanent connection before net metering, PM Surya Ghar + UPNEDA ₹1,08,000 cap, UPERC net billing for C&I, architect/contractor channel, sector-number + Jewar airport + plot-investor keyword traps, stage-based KPIs; sharper than greater-noida post) → blog/solar-marketing-yamuna-expressway-jewar.html
 - [x] solar marketing in hapur and pilkhuwa | Solar | textile and cold-storage units in western UP: PVVNL and C&I financing (angle: three-buyer table Pilkhuwa textile units/Hapur cold storages/town homes, UPERC net billing or gross metering for C&I + third amendment in force 5 Jul 2025 export compensation = weighted avg large solar bid tariff +25%, size to daytime load, no PM Surya Ghar for businesses, capex/loan/RESCO comparison with SIDBI green/energy-efficiency lending and lender-approval caveat, ~20 cold storages per Amar Ujala Mar 2026 as hand-worked account list timed around potato loading, Hindi/Hinglish + Pilakhuwa spelling, Hapur Road in Ghaziabad/Meerut keyword trap, per-buyer KPIs; sharper than meerut and commercial posts) → blog/solar-marketing-hapur-pilkhuwa.html
 - [x] solar marketing in rewari and dharuhera | Solar | Haryana towns on NH-48: farmhouses, schools and small factories → blog/solar-marketing-rewari-dharuhera.html
 - [x] solar marketing in golf course road and dlf phases gurugram | Solar | premium villas and DLF floors: DHBVN rules and high-ticket hybrid systems → blog/solar-marketing-golf-course-road-dlf-gurugram.html
