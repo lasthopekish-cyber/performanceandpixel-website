@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing for petrol pumps in delhi ncr | Solar | fuel retailers on highways: daytime load and OMC approvals
 - [ ] solar marketing for hotels and banquet halls delhi ncr | Solar | wedding venues and hotels: high daytime AC load and roof constraints
 - [ ] solar marketing for cold storage units ncr | Solar | agri cold chains in UP and Haryana belts: payback-led messaging
 - [ ] solar marketing for gyms and sports clubs delhi ncr | Solar | high-AC fitness businesses and club roofs
@@ -38,6 +37,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for coaching institutes and libraries delhi | Solar | Mukherjee Nagar and Laxmi Nagar study spaces: AC-heavy daytime load
 
 ## Published
+- [x] solar marketing for petrol pumps in delhi ncr | Solar | fuel retailers on highways: daytime load and OMC approvals → blog/solar-marketing-petrol-pumps-delhi-ncr.html
 - [x] solar marketing in yamuna expressway and jewar | Solar | new sectors and the airport belt: plotted homes and industrial land (angle: build-before-the-roof timing game, four-buyer table plot owners/existing residents/industrial allottees Sectors 28-29-33/institutions+logistics, 2026 YEIDA scheme 973 plots 15C-18-24, Feb 2026 park allotment figures, PVVNL vs NPCL, permanent connection before net metering, PM Surya Ghar + UPNEDA ₹1,08,000 cap, UPERC net billing for C&I, architect/contractor channel, sector-number + Jewar airport + plot-investor keyword traps, stage-based KPIs; sharper than greater-noida post) → blog/solar-marketing-yamuna-expressway-jewar.html
 - [x] solar marketing in hapur and pilkhuwa | Solar | textile and cold-storage units in western UP: PVVNL and C&I financing (angle: three-buyer table Pilkhuwa textile units/Hapur cold storages/town homes, UPERC net billing or gross metering for C&I + third amendment in force 5 Jul 2025 export compensation = weighted avg large solar bid tariff +25%, size to daytime load, no PM Surya Ghar for businesses, capex/loan/RESCO comparison with SIDBI green/energy-efficiency lending and lender-approval caveat, ~20 cold storages per Amar Ujala Mar 2026 as hand-worked account list timed around potato loading, Hindi/Hinglish + Pilakhuwa spelling, Hapur Road in Ghaziabad/Meerut keyword trap, per-buyer KPIs; sharper than meerut and commercial posts) → blog/solar-marketing-hapur-pilkhuwa.html
 - [x] solar marketing in rewari and dharuhera | Solar | Haryana towns on NH-48: farmhouses, schools and small factories → blog/solar-marketing-rewari-dharuhera.html
