@@ -1,0 +1,103 @@
+{
+ "slug": "solar-advertising-compliance-asci-guidelines",
+ "seo_title": "Solar Advertising Compliance: ASCI Guidelines for Ads",
+ "description": "Solar marketing compliance in India: how ASCI and CCPA rules apply to savings, subsidy and green claims in solar ads, with safer rewrites and a checklist.",
+ "headline": "Solar marketing compliance: ASCI guidelines for green claims, subsidy wording and savings promises",
+ "card_title": "Solar marketing compliance and ASCI guidelines",
+ "card_text": "Which ASCI and CCPA rules apply to solar ads, the savings, subsidy and green claims that go wrong, and how to rewrite them so they still sell.",
+ "category": "Solar",
+ "kicker": "Solar marketing",
+ "crumb": "Solar ad compliance",
+ "date": "2026-12-10",
+ "llms_section": "Guides",
+ "cover_labels": [
+  "Ad approved",
+  "Claim verified"
+ ],
+ "accent": "#2E7D32",
+ "intro": "<p>Solar marketing compliance used to be an afterthought for installers in Delhi NCR. Write \"zero bill\", add a government logo, boost the post. That is getting riskier. The Advertising Standards Council of India (ASCI) now has specific guidelines for green and environmental claims, and the Central Consumer Protection Authority (CCPA) has its own rules on misleading ads and greenwashing. Solar ads sit right in the middle of both, because almost every one of them makes a savings claim, an environmental claim or a subsidy claim.</p><p>This guide explains which rules apply to solar advertising in India, the claims that most often go wrong, and how to rewrite them so they stay persuasive. It is practical marketing guidance, not legal advice: for anything borderline, check the current ASCI code and CCPA guidelines or ask a lawyer before you launch.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "Which rules apply to solar ads in India",
+   "html": "<p>Three sets of rules matter most for a solar installer, EPC, dealer or manufacturer running ads:</p><table><thead><tr><th>Rule</th><th>Who issues it</th><th>Why it matters for solar</th></tr></thead><tbody><tr><td>ASCI Code (Chapter I: truthful and honest representation)</td><td>ASCI, the industry's self-regulatory body</td><td>Covers savings, warranty and price claims in every format, including Meta, Google, YouTube and WhatsApp creatives</td></tr><tr><td>ASCI Guidelines for Advertisements Making Environmental/Green Claims</td><td>ASCI, effective 15 February 2024</td><td>Covers words like \"eco-friendly\", \"clean\" and \"green energy\", carbon claims and certification badges</td></tr><tr><td>Guidelines for Prevention of Misleading Advertisements and Endorsements, 2022, and the Greenwashing Guidelines, 2024</td><td>CCPA, under the Consumer Protection Act, 2019</td><td>Statutory rules with penalties, covering disclaimers, \"free\" claims, endorsements and environmental claims</td></tr></tbody></table><p>Meta's and Google's own ad policies sit on top of these.</p><p>Scrutiny is highest where solar companies spend: ASCI's 2023-24 annual report said misleading claims were behind 81% of the violations it found, and digital ads made up 85% of the ads it processed.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Green claims: what ASCI's guidelines ask for",
+   "html": "<p>Solar is a genuinely cleaner energy source, so it's tempting to assume any green wording is safe. ASCI's green-claims guidelines say otherwise. The points that apply most to solar marketing:</p><ul><li><strong>Absolute claims need robust proof.</strong> Words like \"environment friendly\", \"eco-friendly\" and \"sustainable\" must be backed by robust data or credible accreditations, and a disclaimer, QR code or website link cannot dilute an absolute claim made in the ad itself.</li><li><strong>Say what the claim is about.</strong> The ad must make clear whether the claim is about the product, its packaging, the service or only part of it. \"Our panels produce zero-emission electricity\" is about operation; \"100% green solar\" implies manufacturing and disposal too.</li><li><strong>Comparative claims need a stated basis.</strong> \"Greener than your DISCOM supply\" or \"cleaner than other brands\" needs evidence and a clear basis for the comparison.</li><li><strong>Certifications must be real and specific.</strong> Badges and seals should come from an accredited certifier, and the ad should say which attribute was evaluated.</li><li><strong>Visuals count.</strong> Leaves, green planets and recycling symbols must not create an impression of benefit the product can't support.</li></ul><p>The CCPA's Guidelines for Prevention and Regulation of Greenwashing or Misleading Environmental Claims, 2024, issued in October 2024, push the same way: claims should be clear, specific and verifiable, and vague terms like \"green\" or \"eco-friendly\" shouldn't be used unless their meaning is defined and supported.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Savings and \"zero bill\" claims",
+   "html": "<p>The biggest risk in rooftop solar ads isn't the planet. It's the money. \"Zero electricity bill\", \"save ₹5,000 a month\" and \"payback in 3 years\" are common in solar creatives across Delhi NCR, and they are hard to back up for every viewer.</p><p>Why they go wrong:</p><ul><li>Bills under net metering usually still carry fixed or minimum charges set by the DISCOM, whether that's BRPL, BYPL or Tata Power-DDL in Delhi, DHBVN in Gurugram and Faridabad, or PVVNL in Noida and Ghaziabad. \"Zero bill\" is rarely literally true.</li><li>Savings depend on tariff slab, consumption, roof direction, shading and system size. A number that is true for a 5 kW system on a south Delhi bungalow is not true for a 2 kW system in a shaded Ghaziabad builder floor.</li></ul><p>Safer rewrites that still sell:</p><table><thead><tr><th>Risky claim</th><th>Better version</th></tr></thead><tbody><tr><td>Zero electricity bill guaranteed</td><td>Cut most of your power bill. See your estimate in a free site survey</td></tr><tr><td>Save ₹5,000 every month</td><td>A 3 kW system can cut a typical summer bill sharply. We'll show the numbers for your meter</td></tr><tr><td>Free solar for your home</td><td>Get up to ₹78,000 central subsidy on eligible home systems (check current scheme rules)</td></tr></tbody></table><p>The CCPA's 2022 guidelines also say disclaimers cannot hide material information or correct a misleading main claim, and should be in the same language as the claim. A tiny \"*conditions apply\" under \"ZERO BILL\" doesn't fix it. Our <a href=\"solar-ad-copy-examples.html\">solar ad copy examples</a> show more lines that stay persuasive without overpromising.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Subsidy wording and government logos",
+   "html": "<p>PM Surya Ghar: Muft Bijli Yojana is the strongest hook in residential solar right now. At the time of writing, central assistance is up to ₹78,000 for eligible residential systems of 3 kW and above. It is also where ad wording most easily slips into misleading.</p><ul><li><strong>Don't imply you are the government.</strong> Avoid the State Emblem, ministry logos or the scheme's branding in a way that suggests your company runs the scheme.</li><li><strong>\"Muft bijli\" is the scheme's name, not your promise.</strong> Don't turn it into \"get free electricity\" or \"free solar panels\" in your own copy.</li><li><strong>Don't promise the subsidy.</strong> Eligibility, DCR panel requirements and the release of funds depend on the official portal and DISCOM process. Say \"eligible homes can apply for\", not \"you will get\".</li><li><strong>Describe your role accurately.</strong> If you are a registered vendor on the national portal, say so plainly. Don't call yourself \"government approved\" or \"official partner\" unless you can show exactly what that means.</li></ul><p>For full subsidy ad templates, see our guide to <a href=\"pm-surya-ghar-subsidy-ads.html\">PM Surya Ghar subsidy ads</a>.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Warranties, brands and technical claims",
+   "html": "<p>Technical claims are easy to inflate because most homeowners can't check them. ASCI's code still expects them to be true and substantiated.</p><ul><li><strong>Warranties:</strong> a 25-year performance warranty on panels is not a 25-year warranty on the whole system. Inverters, structures and workmanship usually carry shorter terms. Name which part the warranty covers.</li><li><strong>\"Tier 1\" and brand names:</strong> only use a manufacturer's name or a ranking if you actually install that product, and only describe the ranking accurately.</li><li><strong>Output:</strong> \"Generates 15 units a day\" needs a stated system size and an \"average\" qualifier.</li><li><strong>\"Best\" and \"No. 1\":</strong> \"best solar company in Noida\" or \"Delhi's No. 1 installer\" needs objective evidence. Without it, describe what you do instead: years in business, systems installed, service area.</li></ul>"
+  },
+  {
+   "id": "s6",
+   "h2": "Testimonials, reviews and influencer posts",
+   "html": "<p>Social proof works well for solar, but it carries its own rules. Testimonials must come from real customers and reflect a typical experience, or say clearly that results vary. Don't write customer quotes yourself or use stock photos of \"happy families\" as if they were clients.</p><p>If you pay a local creator, a society WhatsApp admin or a YouTuber to talk about your systems, ASCI's influencer guidelines expect the post to carry a clear disclosure label such as #ad or #collab, and the CCPA's endorsement rules expect endorsers to have used the product or service.</p><p>Real reviews on your Google Business Profile, gathered the right way, do much of this job without any compliance worry. Our guide to <a href=\"google-reviews-for-solar-company.html\">Google reviews for a solar company</a> covers how to collect them.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "What happens if a solar ad breaks the rules",
+   "html": "<p>ASCI picks up most of the ads it reviews on its own, and competitors and consumers can also complain. If an ad is found misleading, the advertiser is asked to modify or withdraw it, and ASCI can refer non-compliance to the government.</p><p>The CCPA route is more serious. Under the Consumer Protection Act, 2019, the CCPA can impose penalties of up to ₹10 lakh on manufacturers, advertisers and endorsers for a misleading ad, and up to ₹50 lakh for subsequent violations, and it can bar endorsers for up to one year, or three years for repeat violations. Penalty amounts and procedures can change, so check the current notification.</p>"
+  },
+  {
+   "id": "s8",
+   "h2": "A pre-launch checklist for solar marketing compliance",
+   "html": "<p>Run every new creative, landing page and WhatsApp template through these checks before it goes live:</p><ol><li>Every number (savings, output, payback, subsidy) has a source and a qualifier like \"up to\", \"typical\" or \"depending on usage\".</li><li>No \"zero bill\", \"free solar\" or \"guaranteed subsidy\" anywhere, including Hindi versions.</li><li>Green words are specific: \"produces electricity without burning fuel\" rather than \"100% eco-friendly\".</li><li>No government emblem, ministry logo or wording that implies you are the scheme.</li><li>Warranties say which component and how many years.</li><li>Disclaimers are readable, in the same language, and don't contradict the headline.</li><li>Testimonials and photos are from real customers with consent, and paid creator posts are labelled.</li><li>The landing page says the same thing as the ad, with no bigger claims after the click. Our <a href=\"solar-landing-page-best-practices.html\">solar landing page guide</a> covers the rest of that page.</li></ol><p>This is part of how we build campaigns as a <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> for the 30+ solar EPCs and manufacturers we work with: honest claims, tested on real leads. You can see the results in our <a href=\"../solar-portfolio.html\">solar portfolio</a>.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "Do ASCI guidelines apply to solar companies' Facebook and Google ads?",
+   "Yes. The ASCI code applies to ads in all media, including social, search and influencer content, and digital ads make up most of what ASCI processes. Meta and Google apply their own policies on top."
+  ],
+  [
+   "Can a solar company advertise \"zero electricity bill\"?",
+   "It is risky. Under net metering most DISCOM bills still carry fixed or minimum charges, and savings vary by home. Say \"cut most of your bill\" and give a personal estimate after a site survey instead."
+  ],
+  [
+   "Is it legal to use the PM Surya Ghar logo in solar ads?",
+   "Avoid it. Using government emblems or scheme branding in a way that suggests you run or represent the scheme can mislead customers and get ads rejected. Describe the subsidy accurately and say you help eligible homes apply."
+  ],
+  [
+   "What is the penalty for misleading solar advertising in India?",
+   "Under the Consumer Protection Act, 2019, the CCPA can fine manufacturers, advertisers and endorsers up to ₹10 lakh, and up to ₹50 lakh for repeat violations. Check the current rules for the latest position."
+  ],
+  [
+   "Can solar ads say \"eco-friendly\" or \"green energy\"?",
+   "Yes, if the claim is specific and backed by evidence. ASCI's green-claims guidelines and the CCPA's 2024 greenwashing guidelines discourage vague, absolute green claims. Say exactly what is cleaner and why."
+  ]
+ ],
+ "related": [
+  [
+   "solar-marketing-agency-delhi-ncr.html",
+   "Service",
+   "Solar marketing agency"
+  ],
+  [
+   "blog/pm-surya-ghar-subsidy-ads.html",
+   "Guide",
+   "PM Surya Ghar subsidy ads"
+  ],
+  [
+   "blog/solar-ad-copy-examples.html",
+   "Guide",
+   "Solar ad copy examples"
+  ]
+ ],
+ "cta_h2": "Want solar ads that sell without overpromising?",
+ "cta_p": "Book a free call. We'll review your solar ads, landing pages and claims and share a 90-day plan for your solar business in Delhi NCR.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on solar marketing compliance and ASCI guidelines and I'd like a free review of my solar ads."
+}
