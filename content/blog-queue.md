@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies
 - [ ] solar marketing in sahibabad industrial area | Solar | UPSIDC units in Ghaziabad: PVVNL net billing and owner-run factories
 - [ ] solar marketing in mayapuri and naraina industrial area | Solar | West Delhi workshops and printing units: Tata Power-DDL or BSES checks and DERC rules
 - [ ] solar marketing in wazirpur and badli industrial area | Solar | steel and fabrication units in North Delhi: Tata Power-DDL C&I pitch
@@ -31,6 +30,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for coaching institutes and libraries delhi | Solar | Mukherjee Nagar and Laxmi Nagar study spaces: AC-heavy daytime load
 
 ## Published
+- [x] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies → blog/solar-open-house-site-tour-events.html
 - [x] solar marketing compliance asci guidelines | Solar | ASCI rules on green claims, subsidy wording and savings promises → blog/solar-advertising-compliance-asci-guidelines.html
 - [x] solar google local services and lsa alternatives india | Solar | what's actually available to Indian installers for pay-per-lead search (angle: Google LSA help country selector Dec 2026 lists US/Canada/UK/Ireland/AT/BE/FR/DE/IT/ES/CH not India + late-2026 reports of LSA folding into PMax in US, comparison table of Search call ads/lead form assets/GBP/directories/resellers/PM Surya Ghar portal by how you pay and who owns the lead, India-only missed-call option, lead form eligibility + webhook/Zapier, pincode presence targeting + offline conversions, shared-lead vendor questions, cost per site visit) → blog/solar-google-local-services-ads-india.html
 - [x] solar quotation and proposal design that converts | Solar | what a winning rooftop solar quote shows and leaves out (angle: page-one summary with DISCOM/net cost/payback, NCR DISCOM table BSES/TPDDL/NDMC/DHBVN/PVVNL/NPCL, PM Surya Ghar ₹30k/₹18k cap ₹78k + DCR line, GST 5% from 22 Sept 2025 as separate line, item-wise warranties and exclusions, what to leave out, WhatsApp delivery + walk-through call + follow-up rhythm) → blog/solar-quotation-proposal-design.html
