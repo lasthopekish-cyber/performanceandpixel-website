@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in sahibabad industrial area | Solar | UPSIDC units in Ghaziabad: PVVNL net billing and owner-run factories
 - [ ] solar marketing in mayapuri and naraina industrial area | Solar | West Delhi workshops and printing units: Tata Power-DDL or BSES checks and DERC rules
 - [ ] solar marketing in wazirpur and badli industrial area | Solar | steel and fabrication units in North Delhi: Tata Power-DDL C&I pitch
 - [ ] solar marketing in udyog vihar gurugram | Solar | offices and export units on DHBVN: facility managers and landlords
@@ -30,6 +29,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for coaching institutes and libraries delhi | Solar | Mukherjee Nagar and Laxmi Nagar study spaces: AC-heavy daytime load
 
 ## Published
+- [x] solar marketing in sahibabad industrial area | Solar | UPSIDC units in Ghaziabad: PVVNL net billing and owner-run factories (angle: UPSIDA (formerly UPSIDC) estate with Site IV anchors BEL/Tata Steel BSL per district list + Dabur House, old dense roofs + Feb 2026 Site IV factory fire so fire-safe install upfront, four-buyer table owner-run/mid-size/group plant/rented shed, UPERC C&I net billing or gross metering + third amendment 5 Jul 2025 compensation = weighted avg large solar bid tariff +25%, size to daytime load, 1 kWp–2 MWp within sanctioned load, Aug 2025 UPERC order refusing dues waiver, no PM Surya Ghar, channel table with residential-leak negatives for Shalimar Garden/Rajendra Nagar/Vaishali, six pre-survey questions, capex vs RESCO roof-plan proof, stage KPIs; sharper than ghaziabad agency/leads and noida 62-63 posts) → blog/solar-marketing-sahibabad-industrial-area.html
 - [x] solar open house and site tour events | Solar | inviting neighbours to see a working system in NCR societies → blog/solar-open-house-site-tour-events.html
 - [x] solar marketing compliance asci guidelines | Solar | ASCI rules on green claims, subsidy wording and savings promises → blog/solar-advertising-compliance-asci-guidelines.html
 - [x] solar google local services and lsa alternatives india | Solar | what's actually available to Indian installers for pay-per-lead search (angle: Google LSA help country selector Dec 2026 lists US/Canada/UK/Ireland/AT/BE/FR/DE/IT/ES/CH not India + late-2026 reports of LSA folding into PMax in US, comparison table of Search call ads/lead form assets/GBP/directories/resellers/PM Surya Ghar portal by how you pay and who owns the lead, India-only missed-call option, lead form eligibility + webhook/Zapier, pincode presence targeting + offline conversions, shared-lead vendor questions, cost per site visit) → blog/solar-google-local-services-ads-india.html
