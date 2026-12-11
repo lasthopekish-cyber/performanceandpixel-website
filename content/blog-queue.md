@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in greater faridabad and neharpar | Solar | new sectors and builder floors on DHBVN: Haryana subsidy messaging
 - [ ] solar marketing in loni and khoda | Solar | dense UP fringe homes: affordable systems, EMI and Hindi-first ads
 - [ ] solar marketing in modinagar and muradnagar | Solar | small towns on the Meerut road: sugar, paper and small factories plus town homes
 - [ ] solar marketing in bulandshahr and sikandrabad | Solar | UPSIDC Sikandrabad units and town homes: PVVNL and finance
@@ -25,6 +24,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for coaching institutes and libraries delhi | Solar | Mukherjee Nagar and Laxmi Nagar study spaces: AC-heavy daytime load
 
 ## Published
+- [x] solar marketing in greater faridabad and neharpar | Solar | new sectors and builder floors on DHBVN: Haryana subsidy messaging (angle: Neharpar = Sectors 66-89 with 75-89 residential, four-buyer table plotted/builder floors/developer-run colonies/societies, own-DHBVN-connection lead filter since Sept 2026 reports of blocks without individual connections blocking state schemes + waitlist, PM Surya Ghar ₹78k cap + Haryana interest-free ₹19,500/kW up to ₹97,500 repaid via bill, Feb 2025 DHBVN 12-substation ₹2,600 crore plan + honest on-grid vs hybrid outage copy, 2023 count 41 of 56 societies on borewells so pump/DG common-area pitch + HERC 2020 single-point solar, property-term negatives, connection-qualified KPI; sharper than faridabad agency/leads and ballabgarh posts) → blog/solar-marketing-greater-faridabad-neharpar.html
 - [x] solar marketing in noida expressway and sector 150 societies | Solar | new high-rise societies: AOA handover and common-area solar → blog/solar-marketing-noida-expressway-sector-150.html
 - [x] solar marketing in udyog vihar gurugram | Solar | offices and export units on DHBVN: facility managers and landlords → blog/solar-marketing-udyog-vihar-gurugram.html
 - [x] solar marketing in wazirpur and badli industrial area | Solar | steel and fabrication units in North Delhi: Tata Power-DDL C&I pitch (angle: Wazirpur steel/utensil/re-rolling/pickling estate vs smaller mixed Badli, both in Delhi Industries North Zone list + TPDDL, DPCC May 2014 112 pickling-unit closure, Jun 2026 ~₹75 crore road/drainage upgrade, honest-offset table by unit type since furnace loads dwarf roofs, acid-fume/soot/chimney roof design + corrosion-resistant structures, DERC Jul 2026 guidelines C&I via DISCOM portal + 25-day cap >10 kW, C&I GBI continues per 17 Sep 2026 amendment summaries (verify), no PM Surya Ghar/free 3 kW, TPDDL 2,015 C&I installs Apr 2026 referral angle, 5 qualifying questions, channel table with owner neighbourhoods Shalimar Bagh/Ashok Vihar; sharper than narela-bawana and rohini posts) → blog/solar-marketing-wazirpur-badli.html
