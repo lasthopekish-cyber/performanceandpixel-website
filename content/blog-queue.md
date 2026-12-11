@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in noida expressway and sector 150 societies | Solar | new high-rise societies: AOA handover and common-area solar
 - [ ] solar marketing in greater faridabad and neharpar | Solar | new sectors and builder floors on DHBVN: Haryana subsidy messaging
 - [ ] solar marketing in loni and khoda | Solar | dense UP fringe homes: affordable systems, EMI and Hindi-first ads
 - [ ] solar marketing in modinagar and muradnagar | Solar | small towns on the Meerut road: sugar, paper and small factories plus town homes
@@ -26,6 +25,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for coaching institutes and libraries delhi | Solar | Mukherjee Nagar and Laxmi Nagar study spaces: AC-heavy daytime load
 
 ## Published
+- [x] solar marketing in noida expressway and sector 150 societies | Solar | new high-rise societies: AOA handover and common-area solar → blog/solar-marketing-noida-expressway-sector-150.html
 - [x] solar marketing in udyog vihar gurugram | Solar | offices and export units on DHBVN: facility managers and landlords → blog/solar-marketing-udyog-vihar-gurugram.html
 - [x] solar marketing in wazirpur and badli industrial area | Solar | steel and fabrication units in North Delhi: Tata Power-DDL C&I pitch (angle: Wazirpur steel/utensil/re-rolling/pickling estate vs smaller mixed Badli, both in Delhi Industries North Zone list + TPDDL, DPCC May 2014 112 pickling-unit closure, Jun 2026 ~₹75 crore road/drainage upgrade, honest-offset table by unit type since furnace loads dwarf roofs, acid-fume/soot/chimney roof design + corrosion-resistant structures, DERC Jul 2026 guidelines C&I via DISCOM portal + 25-day cap >10 kW, C&I GBI continues per 17 Sep 2026 amendment summaries (verify), no PM Surya Ghar/free 3 kW, TPDDL 2,015 C&I installs Apr 2026 referral angle, 5 qualifying questions, channel table with owner neighbourhoods Shalimar Bagh/Ashok Vihar; sharper than narela-bawana and rohini posts) → blog/solar-marketing-wazirpur-badli.html
 - [x] solar marketing in mayapuri and naraina industrial area | Solar | West Delhi workshops and printing units: Tata Power-DDL or BSES checks and DERC rules (angle: Mayapuri scrap/spare-parts + light metal (Wikipedia, The Core Feb 2026 Phase II terraces covered in parts) vs Naraina ~1,200 units/50k workers per NIA in ThePrint Apr 2026 with high-tariff complaint; BRPL confirmed for Mayapuri (B-32 Mayapuri Ph-1 sub-division), Naraina DISCOM checked from bill; Delhi Solar Policy 2023 C&I GBI ₹1/kWh first 200 MW, no capex subsidy, group net metering for multi-property owners; six roof-qualifying questions incl. cluttered terraces and Jan 2026 CAQM NOC finding in Naraina Cantonment; buyer-offer table; negatives for car parts/Naraina Vihar; distinct from Okhla and Janakpuri posts) → blog/solar-marketing-mayapuri-naraina.html
