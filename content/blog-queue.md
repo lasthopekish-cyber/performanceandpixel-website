@@ -9,7 +9,6 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
 - [ ] solar marketing in saket and hauz khas | Solar | South Delhi bungalows and builder floors: BRPL net metering and roof rights (skipped 12 Dec 15:47 run: a South Delhi/BRPL post (Vasant Kunj and Chhattarpur) already went out today; take on another day)
-- [ ] solar marketing in nuh and taoru | Solar | Mewat belt: farmhouses, warehouses and DHBVN rules
 - [ ] solar marketing in farrukhnagar and pataudi | Solar | warehousing and rural homes west of Gurugram: DHBVN and logistics parks
 - [ ] solar marketing for dairy farms and milk chilling centres ncr | Solar | daytime chilling load in UP and Haryana villages
 - [ ] solar marketing for flour mills and rice mills ncr | Solar | heavy daytime motor load: payback-led pitch
@@ -39,6 +38,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for wholesale markets in ghaziabad and noida | Solar | trader associations and shared market roofs
 
 ## Published
+- [x] solar marketing in nuh and taoru | Solar | Mewat belt: farmhouses, warehouses and DHBVN rules → blog/solar-marketing-nuh-taoru.html
 - [x] solar marketing in noida phase 2 and hosiery complex | Solar | garment exporters in Noida: buyer sustainability pressure and C&I economics (angle: Hosiery Complex across parts of Sectors 83/84/87/88 beside NSEZ, City of Apparel ODOP + DGFT TEE 2021, four-buyer table owner-run/group/tenant/suppliers, buyer questionnaire + Higg FEM opener, Levi's LEAP Sept 2025 with Schneider Electric India-first (42% by 2030 vs 2022), never claim brands mandate solar, PVVNL UPERC net billing/gross metering sized to daytime load, no PM Surya Ghar, multi-storey small-roof + pressing boiler checks, NSEZ approvals via Development Commissioner, account list/NAEC/LinkedIn channels, buyer-ready energy report offer; sharper than sector 62-63 post) → blog/solar-marketing-noida-phase-2-hosiery-complex.html
 - [x] solar marketing in vasant kunj and chhattarpur farmhouses | Solar | South Delhi farmhouses and large homes: BRPL and hybrid systems → blog/solar-marketing-vasant-kunj-chhattarpur.html
 - [x] solar marketing in bulandshahr and sikandrabad | Solar | UPSIDC Sikandrabad units and town homes: PVVNL and finance (angle: NCR UP sub-region + GT Road ~50 km from Delhi as east-of-Greater-Noida expansion market, three-market table Sikandrabad UPSIDA units (paints/tiles/pipes/chemicals/food)/Khurja ceramic units with gas kilns so solar offsets motors only/town homes, UPERC net billing or gross metering for C&I vs PM Surya Ghar + UPNEDA up to ₹1,08,000 for homes, Daily Jagran Dec 2025 2.28 lakh defaulters/₹346.75 crore dues so dues check before survey + relief-scheme follow-up list, honest finance incl. capex/loan/RESCO for factories, Sikandrabad vs Secunderabad + spelling + jobs/plot negatives, Hindi copy + inverter shop/electrician/dairy referrals, batched survey days, split factory/home KPIs; sharper than hapur, sahibabad and greater-noida posts) → blog/solar-marketing-bulandshahr-sikandrabad.html
