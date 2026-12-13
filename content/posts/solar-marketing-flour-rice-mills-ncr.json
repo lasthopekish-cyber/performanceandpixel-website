@@ -1,0 +1,94 @@
+{
+  "slug": "solar-marketing-flour-rice-mills-ncr",
+  "seo_title": "Solar Marketing for Flour Mills and Rice Mills in NCR",
+  "description": "Solar marketing for flour mills and rice mills in NCR: how to find mill owners, pitch payback on heavy daytime motor loads and size for seasonal milling.",
+  "headline": "Solar marketing for flour mills and rice mills in NCR",
+  "card_title": "Solar marketing for flour mills and rice mills",
+  "card_text": "How NCR solar installers can sell to atta chakkis, roller flour mills and rice shellers: reading the motor load, building a payback pitch, sizing for the paddy season and reaching owners through the right channels.",
+  "category": "Solar",
+  "kicker": "Solar marketing",
+  "crumb": "Solar for flour and rice mills",
+  "date": "2026-12-13",
+  "llms_section": "Guides",
+  "cover_labels": [
+    "Mill bill shared",
+    "Payback sheet sent"
+  ],
+  "accent": "#B7791F",
+  "intro": "<p>Solar marketing for flour mills and rice mills works when you talk about motors, not panels. A mill owner already knows his biggest cost after grain: the electricity that runs his grinding stones, rollers, hullers and polishers for eight to sixteen hours a day. If your first message shows you understand that load and can turn it into a payback number, you get a meeting. If it looks like a rooftop ad for homes, you get ignored.</p><p>Delhi NCR and the towns around it have every kind of mill: the neighbourhood atta chakki in a Ghaziabad or Faridabad market, roller flour mills in industrial areas, and rice shellers across the Haryana paddy belt from Sonipat and Panipat to Karnal. This guide covers how each one buys, how to build a payback-led pitch, which metering rules change the sizing, and where to find these owners without wasting ad spend.</p>",
+  "sections": [
+    {
+      "id": "s1",
+      "h2": "Three kinds of mill buyer",
+      "html": "<p>The word \"mill\" covers businesses with very different loads, budgets and decision makers. Split them before you write a single ad:</p><table><thead><tr><th>Buyer</th><th>Typical load</th><th>Who decides</th><th>What they care about</th></tr></thead><tbody><tr><td>Atta chakki or small grinding unit</td><td>One or two motors, often 10 to 20 hp, running through the day</td><td>The owner, usually alone</td><td>The monthly bill, simple maintenance, quick payback</td></tr><tr><td>Roller flour mill or besan and spice unit</td><td>Several motors, conveyors, cleaning and packing lines, often an HT connection</td><td>Owner or family, with an accountant or CA</td><td>Cost per tonne, demand charges, tax benefits</td></tr><tr><td>Rice mill or sheller</td><td>Hullers, polishers, sorters, elevators and dryers, with a heavy season from roughly October to March</td><td>Owner, often part of a millers' association</td><td>Season load, idle months, husk boiler economics</td></tr></tbody></table><p>A chakki owner can decide after one site visit. A roller mill wants a proper proposal with tax workings. A rice miller wants to know what the plant does in the six months the sheller is quiet. Each needs its own landing page and follow-up script.</p>"
+    },
+    {
+      "id": "s2",
+      "h2": "Build the pitch around payback, not kilowatts",
+      "html": "<p>Mill owners think in rupees per month and years to recover. Give them a simple worked sheet, built from their own bill, instead of a brochure. A rough version you can use in a first call:</p><ol><li><strong>Connected load.</strong> A 15 hp motor draws roughly 11 kW (1 hp is about 0.746 kW). Ask how many motors run and for how many hours.</li><li><strong>Daily units.</strong> One 15 hp motor running eight daytime hours uses about 90 units a day. Check this against the units on the bill.</li><li><strong>Daytime share.</strong> Most chakkis and flour mills work in daylight, which lines up well with solar generation. Night shifts don't, and that changes the size.</li><li><strong>Rupee saving.</strong> Multiply the units solar can replace by the owner's actual per-unit rate from his bill, including fixed and demand charges where they apply.</li><li><strong>Payback.</strong> Divide the quoted system cost by the yearly saving, and show the result as a range, not a promise.</li></ol><p>Real examples help owners picture this. Down To Earth reported in December 2026 on a flour-mill owner near Jaitapur in Bahraich, UP, who runs two flour mills and an oil expeller on a 38.5 kW array without batteries, with ₹3.5 lakh of the panel cost coming through a state youth entrepreneurship scheme. Use stories like this to explain the idea, but don't present someone else's numbers as what your client will get.</p><p>For roller mills and rice mills, ask the client's CA about accelerated depreciation on solar plants. It often matters more to these owners than the panel brand, but the current rate and eligibility should come from their tax adviser, not your ad.</p>"
+    },
+    {
+      "id": "s3",
+      "h2": "Sizing for rice mills: the season problem",
+      "html": "<p>A rice sheller is the hardest mill to size. During custom milling it runs long hours. Out of season the load can drop sharply. Your proposal has to answer one question clearly: what happens to the solar power in the quiet months?</p><ul><li><strong>Where net metering applies,</strong> surplus units can offset later consumption, so a system sized closer to the season load can still make sense. In Haryana, HERC's net metering limit is 500 kW, and in September 2026 the regulator declined to relax it for a 1,412 kW rooftop project in Palwal, ordering gross metering instead. Don't quote above the ceiling as if net metering will apply.</li><li><strong>Where exports earn less,</strong> as with net billing or gross metering for commercial and industrial consumers in UP, size to the steady daytime base load so that most units are used on site.</li><li><strong>Husk-fired boilers.</strong> Parboiling mills often burn rice husk for steam, and some sell husk. Your pitch should treat solar as a cut in the grid bill for motors, not a replacement for the boiler.</li></ul><p>Check the current rules with the DISCOM before every quote: DHBVN or UHBVN in Haryana, PVVNL or NPCL in western UP, and BSES or Tata Power-DDL in Delhi. Rules and caps change, and a wrong assumption kills trust with a miller who talks to other millers.</p>"
+    },
+    {
+      "id": "s4",
+      "h2": "Solar marketing for flour mills: finding the owners",
+      "html": "<p>Mill owners don't fill in forms on home-solar ads, so build your list on purpose:</p><ol><li><strong>Google Maps sweeps.</strong> Search \"atta chakki\", \"flour mill\", \"rice mill\" and \"sheller\" town by town: Ghaziabad, Hapur, Faridabad, Palwal, Sonipat, Panipat, Bahadurgarh, Narela and Bawana. Save name, phone and roof type into your CRM.</li><li><strong>Machinery and motor dealers.</strong> Chakki machine sellers, motor rewinding shops and VFD dealers visit these mills every month. A referral arrangement with them can bring warmer leads than any ad.</li><li><strong>Millers' associations and mandis.</strong> Rice millers in Haryana are well organised. A short talk or stall at an association meeting puts you in front of dozens of decision makers at once.</li><li><strong>B2B listings.</strong> Keep an up-to-date IndiaMART and Google Business Profile listing that says \"solar for flour mills and rice mills\" in plain words, with photos of shed roofs you've worked on.</li></ol>"
+    },
+    {
+      "id": "s5",
+      "h2": "Ads and messages that work with mill owners",
+      "html": "<p>Paid ads still help, but they need narrow targeting and the right language:</p><ul><li><strong>Google Search</strong> for high-intent phrases such as \"solar for flour mill\", \"atta chakki solar\", \"rice mill solar plant\" and their Hindi versions. Expect low volume and high value per click, and add negative keywords for \"solar flour mill machine price\" type searches from people wanting to buy a solar-powered chakki kit.</li><li><strong>Meta ads in Hindi</strong> aimed at business owners in mandi towns and industrial pincodes, with a creative that shows a motor and a bill, not a family on a terrace. Our guide to <a href=\"hindi-ads-for-solar-companies.html\">Hindi ads for solar companies</a> covers the copy side.</li><li><strong>WhatsApp bill review.</strong> \"Send a photo of your last two bills and we'll send a payback sheet\" is the strongest call to action for this audience. It qualifies the lead and gives your engineer real data.</li><li><strong>Video proof.</strong> A short walk-through of a mill roof with the meter reading on screen builds more trust than any graphic.</li></ul><p>Time your pushes. Reach rice millers before the paddy season, when they plan capital spending, rather than in November when they are busy milling.</p>"
+    },
+    {
+      "id": "s6",
+      "h2": "Roof and site checks to settle before the quote",
+      "html": "<p>Mill sheds have their own problems, and a surveyor should catch them before the proposal goes out:</p><ul><li><strong>Dust.</strong> Flour and husk dust settle on panels and cut output. Price a cleaning schedule or an AMC into the offer.</li><li><strong>Roof strength.</strong> Old asbestos or thin metal sheets may need a structure or a ground-mount option on spare land.</li><li><strong>Connection type and sanctioned load.</strong> The size of system the DISCOM will allow depends on these, so read them from the bill on the first call.</li><li><strong>Ownership.</strong> Many chakkis run from rented shops. Get the landlord's consent in writing before the survey, or you waste a site visit.</li></ul>"
+    },
+    {
+      "id": "s7",
+      "h2": "What to measure",
+      "html": "<p>Mill campaigns bring fewer leads than residential rooftop, but each order is bigger. Track:</p><ul><li>Cost per qualified enquiry, where qualified means a real daytime motor load, the right DISCOM area and the owner on the call.</li><li>Bills received per week through WhatsApp, and how many become payback sheets.</li><li>Survey-to-proposal and proposal-to-order rates, split by chakki, flour mill and rice mill.</li><li>Average system size and cost per installed kilowatt of marketing spend.</li></ul><p>For comparison, our residential rooftop campaigns run at ₹60–80 per qualified enquiry. Mill leads will usually cost more per lead, so judge them on orders and kilowatts, not lead count. The same thinking applies to other business buyers, which we cover in <a href=\"commercial-solar-lead-generation.html\">commercial solar lead generation</a>, and if your service area is the Haryana paddy belt, see our guide for <a href=\"solar-marketing-agency-sonipat-panipat.html\">solar marketing in Sonipat and Panipat</a>.</p><p>If you want help building this pipeline, our <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> works with 30+ solar EPCs and manufacturers across India. You can see examples of our work in the <a href=\"../solar-portfolio.html\">solar portfolio</a>.</p>"
+    }
+  ],
+  "faqs": [
+    [
+      "Is solar worth it for a flour mill?",
+      "Often, because most flour mills run heavy motors through daylight hours, which matches solar generation. The answer depends on the daily units, the per-unit rate on the bill, roof space and the metering rules in that DISCOM area. A review of the last few bills is the right first step."
+    ],
+    [
+      "Can a rice mill run on solar during the off-season?",
+      "The sheller load drops in the quiet months, so the question is what happens to surplus power. Where net metering applies, such as in Haryana up to the 500 kW limit, surplus units can offset later use. Where exports earn less, size the system to the steady daytime base load."
+    ],
+    [
+      "Is there a government subsidy for solar on mills?",
+      "PM Surya Ghar is for homes, so it doesn't cover mills. Some state schemes for small businesses have helped mill owners pay for panels, and solar plants have long been eligible for accelerated depreciation. Check the current rules with the state department and a CA before relying on any benefit."
+    ],
+    [
+      "How do solar installers find flour mill and rice mill owners in NCR?",
+      "Map mills on Google Maps town by town, build referral links with chakki machinery and motor dealers, attend millers' association meetings, and run narrow Hindi Google and Meta ads that ask owners to share their electricity bill on WhatsApp."
+    ]
+  ],
+  "related": [
+    [
+      "solar-marketing-agency-delhi-ncr.html",
+      "Service",
+      "Solar marketing agency"
+    ],
+    [
+      "blog/commercial-solar-lead-generation.html",
+      "Guide",
+      "Commercial solar lead generation"
+    ],
+    [
+      "blog/solar-marketing-agency-sonipat-panipat.html",
+      "Guide",
+      "Solar marketing in Sonipat and Panipat"
+    ]
+  ],
+  "cta_h2": "Want more mill and factory solar enquiries?",
+  "cta_p": "Book a free call. We'll look at your service area and current marketing, and share a 90-day plan to reach flour mills, rice mills and other high-load businesses across NCR.",
+  "wa_text": "Hi Performance and Pixel, I read your guide on solar marketing for flour mills and rice mills and I'd like a free review of my solar marketing."
+}

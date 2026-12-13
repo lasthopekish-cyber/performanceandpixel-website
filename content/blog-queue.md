@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing for flour mills and rice mills ncr | Solar | heavy daytime motor load: payback-led pitch
 - [ ] solar marketing for restaurants and cloud kitchens delhi ncr | Solar | rented outlets, landlord consent and small rooftops
 - [ ] solar marketing for car showrooms and service centres ncr | Solar | dealership roofs, daytime load and brand sustainability goals
 - [ ] solar marketing for religious and community buildings ncr | Solar | gurdwaras, temples and community halls: trust boards and donations
@@ -35,6 +34,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for wholesale markets in ghaziabad and noida | Solar | trader associations and shared market roofs
 
 ## Published
+- [x] solar marketing for flour mills and rice mills ncr | Solar | heavy daytime motor load: payback-led pitch → blog/solar-marketing-flour-rice-mills-ncr.html
 - [x] solar marketing for dairy farms and milk chilling centres ncr | Solar | daytime chilling load in UP and Haryana villages → blog/solar-marketing-dairy-farms-ncr.html
 - [x] solar marketing in farrukhnagar and pataudi | Solar | warehousing and rural homes west of Gurugram: DHBVN and logistics parks → blog/solar-marketing-farrukhnagar-pataudi.html
 - [x] solar marketing in saket and hauz khas | Solar | South Delhi bungalows and builder floors: BRPL net metering and roof rights (angle: four-buyer table rebuilt builder floors/kothis in Hauz Khas Enclave-Gulmohar Park/CGHS-DDA incl. Press Enclave/commercial District Centre-Hauz Khas village, DERC 2026 net-metering second amendment two-stage online ≤10 kW ~10 days no fee, Delhi Sept 2026 amendment ₹26,000/kW cap ₹78,000 + free 3 kW for ≤400 units so sell real 8–15 kW sizing, three terrace-rights situations + split per-meter design, monument prohibited/regulated zone check with ThePrint Sept 2026 NMA backlog (no claim either way on solar needing NOC), pincode 110016/110017 + café/court/Meerut negatives, 5 form questions, roof-qualified rate KPI; sharper than south-delhi and vasant-kunj posts) → blog/solar-marketing-saket-hauz-khas.html
