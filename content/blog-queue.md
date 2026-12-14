@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing for car showrooms and service centres ncr | Solar | dealership roofs, daytime load and brand sustainability goals
 - [ ] solar marketing for religious and community buildings ncr | Solar | gurdwaras, temples and community halls: trust boards and donations
 - [ ] solar marketing for coaching institutes and libraries delhi | Solar | Mukherjee Nagar and Laxmi Nagar study spaces: AC-heavy daytime load
 - [ ] solar marketing in ecotech and kasna greater noida | Solar | NPCL industrial sectors: factories, plant heads and C&I net billing
@@ -33,6 +32,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing for wholesale markets in ghaziabad and noida | Solar | trader associations and shared market roofs
 
 ## Published
+- [x] solar marketing for car showrooms and service centres ncr | Solar | dealership roofs, daytime load and brand sustainability goals (angle: five site-type buyer table incl. dealer groups/authorised service centres/independent workshops/2W, own-or-lease + whose-connection questions, daytime load list showroom/workshop/body shop/chargers with honest evening-load caveat, Delhi EV rules from 1 Jul 2026 requiring a public charging station per dealership + FADA Oct 2026 load-connection cost remarks as hook without claiming solar removes load approval, Maruti Manesar/Kharkhoda + Nissan Jun 2025 seven dealerships + Orb/Kia 100 kW AP showrooms as proof not mandate, OEM CI-guideline check for carports, roof/canopy space table, Delhi C&I GBI continuing per 17 Sep 2026 amendment coverage + DERC 25-day >10 kW vs HERC net-metering ceiling + UPERC net billing/gross metering, no PM Surya Ghar, account list from dealer locators + LinkedIn + works-manager visits + association events, stage KPIs) → blog/solar-marketing-car-showrooms-service-centres-ncr.html
 - [x] solar marketing for restaurants and cloud kitchens delhi ncr | Solar | rented outlets, landlord consent and small rooftops → blog/solar-marketing-restaurants-cloud-kitchens-delhi-ncr.html
 - [x] solar marketing for flour mills and rice mills ncr | Solar | heavy daytime motor load: payback-led pitch → blog/solar-marketing-flour-rice-mills-ncr.html
 - [x] solar marketing for dairy farms and milk chilling centres ncr | Solar | daytime chilling load in UP and Haryana villages → blog/solar-marketing-dairy-farms-ncr.html
