@@ -1,0 +1,103 @@
+{
+  "slug": "solar-marketing-poultry-farms-ncr",
+  "seo_title": "Solar Marketing for Poultry Farms in NCR: Installer Guide",
+  "description": "Solar marketing for poultry farms in NCR: use the 20 kW tariff line, plan for empty sheds, sell backup honestly and survey without a biosecurity risk.",
+  "headline": "Solar marketing for poultry farms in NCR: check the tariff, the flock cycle and the fans first",
+  "card_title": "Solar marketing for poultry farms",
+  "card_text": "How solar installers can sell to layer and broiler farms around NCR: the 20 kW tariff line in Haryana, empty-shed weeks, honest backup claims, biosecure surveys and the people who can introduce you.",
+  "category": "Solar",
+  "kicker": "Solar marketing",
+  "crumb": "Solar for poultry farms",
+  "date": "2026-12-16",
+  "llms_section": "Guides",
+  "cover_labels": [
+    "Shed survey booked",
+    "Farm bill received"
+  ],
+  "accent": "#B45309",
+  "intro": "<p>Solar marketing for poultry farms in NCR looks easy from the road: long sheds, open land, fans running through the afternoon. Then the quote goes out and nothing happens. Often the farm is on a low tariff, the shed stands empty for weeks at a time, or the owner thought solar would keep his fans on in a power cut and found out it wouldn't.</p><p>This guide is for installers, EPCs and dealers who want layer and broiler farms as customers across the Haryana and western UP side of NCR. It covers which farms are worth a visit, what to check on the bill, how to talk about backup without misleading anyone, and how to reach owners who don't like strangers near their birds.</p>",
+  "sections": [
+    {
+      "id": "s1",
+      "h2": "Know which poultry farm you are talking to",
+      "html": "<p>\"Poultry farm\" covers several businesses, and each has a different reason to buy.</p><div class=\"tablewrap\"><table><thead><tr><th>Farm type</th><th>How power is used</th><th>Who decides</th><th>What to lead with</th></tr></thead><tbody><tr><td>Contract broiler grower</td><td>Fans, lights and water pumps, with empty weeks between batches</td><td>The shed owner, who usually pays the power bill while the company supplies chicks and feed</td><td>A small system sized to the quiet months</td></tr><tr><td>Independent broiler farm</td><td>The same loads, but the owner also carries feed and price risk</td><td>Owner or family</td><td>Low upfront cost and a clear payback range</td></tr><tr><td>Layer farm</td><td>Steadier use all year, plus egg handling and sometimes a feed mill</td><td>Owner, often with a manager</td><td>Daytime use and cost per egg</td></tr><tr><td>Hatchery or breeder farm</td><td>Incubators and climate control round the clock</td><td>Company management</td><td>Reliability, then savings</td></tr></tbody></table></div><p>Layer farms, hatcheries and farms with their own feed mill usually suit solar best, because the load doesn't vanish every few weeks.</p><p>On location, a 2014 Centre for Science and Environment factsheet named Jind, Panipat and Karnal among Haryana's broiler hubs. All three sit in the wider NCR. The data is old, so use it to pick a starting point, not to size the market.</p>"
+    },
+    {
+      "id": "s2",
+      "h2": "Check the 20 kW line before you promise savings",
+      "html": "<p>This is the step many poultry pitches skip. In its March 2021 order, the Haryana regulator, HERC, placed poultry farms with loads up to 20 kW in an agro-industry category at ₹4.75 a unit. A third-party 2026-27 tariff table still shows ₹4.75 for agro industries up to 20 kW, with larger units on regular LT supply rates. It doesn't name poultry, so confirm the category on the farm's own bill.</p><p>The difference matters. Assume 1 kW of solar produces about 1,400 units a year and the farm uses all of it:</p><div class=\"tablewrap\"><table><thead><tr><th>Energy rate on the bill</th><th>Yearly value of 1 kW of solar</th><th>What it means for your pitch</th></tr></thead><tbody><tr><td>₹4.75 a unit</td><td>About ₹6,650</td><td>Longer payback, so keep the system small and the claims modest</td></tr><tr><td>₹7 a unit (example)</td><td>About ₹9,800</td><td>Stronger case, worth a full proposal</td></tr></tbody></table></div><p>So ask for the bill before you quote, and ask for the sanctioned load on the enquiry form. Never suggest splitting a connection to stay under 20 kW. If a farm is planning a new shed that will take it past the line, talk to the owner now.</p>"
+    },
+    {
+      "id": "s3",
+      "h2": "Size for the empty shed, not the hottest week",
+      "html": "<p>A broiler shed is filled, emptied, cleaned and rested before the next batch. The fans that justified a big plant in May may barely run in January. Here's an illustration for a farm with a plant making 200 units on a clear day:</p><div class=\"tablewrap\"><table><thead><tr><th>Farm situation</th><th>Daytime use</th><th>Solar used on site</th><th>Surplus</th></tr></thead><tbody><tr><td>Full shed, hot day</td><td>220 units</td><td>200 units</td><td>0 units</td></tr><tr><td>Full shed, mild winter day</td><td>90 units</td><td>90 units</td><td>110 units</td></tr><tr><td>Shed empty between batches</td><td>15 units</td><td>15 units</td><td>185 units</td></tr></tbody></table></div><p>What that surplus is worth depends on the state:</p><ul><li><strong>Haryana:</strong> net metering is capped at 500 kW, far above what most farms need. In September 2026 HERC turned down a request to go past the cap. Ask DHBVN or UHBVN how it applies to the farm's tariff category.</li><li><strong>Uttar Pradesh:</strong> commercial and industrial consumers are on net billing or gross metering, so surplus earns less than grid power costs. Read the category on the bill and confirm the metering option with PVVNL or NPCL before you size anything.</li></ul><p>Ask for 12 months of bills and the last year's batch dates. Farms with staggered batches have a smoother load.</p>"
+    },
+    {
+      "id": "s4",
+      "h2": "Be honest about backup, because birds are at stake",
+      "html": "<p>For a farm with closed, fan-ventilated sheds, a power cut is an emergency. The University of Kentucky's poultry guide says birds can survive only 20 to 30 minutes above 97°F (about 36°C) in still air. Mississippi State University says a whole house can be lost in fifteen minutes if conditions are right.</p><p>A normal grid-tied solar plant switches off when the grid fails. It isn't backup, and your ad, your salesperson and your quote should all say so. Then offer a choice:</p><ol><li><strong>Grid-tied solar with the existing generator.</strong> Solar cuts the bill, the generator protects the flock. This suits most farms with a fair supply.</li><li><strong>Solar working alongside the generator.</strong> This can save diesel in long daytime cuts, but it needs a proper controller and an engineer's design.</li><li><strong>Hybrid with batteries.</strong> Size it to the critical fans, water and controls, including motor starting current, and keep the generator as the second layer.</li></ol><p>Never tell a farmer to remove his generator. \"Solar for the bill, generator for the birds\" is honest and fits on a WhatsApp image. Our guide to <a href=\"solar-battery-storage-marketing-delhi-ncr.html\">marketing solar battery storage</a> covers the hybrid pitch.</p>"
+    },
+    {
+      "id": "s5",
+      "h2": "Survey the shed without becoming a disease risk",
+      "html": "<p>Poultry owners worry about infection, and a surveyor who walked through another farm that morning is a real concern. Make your care a reason to pick you:</p><ul><li>Do the first survey by video call, with the owner showing the roof, meter and panel board.</li><li>Visit one poultry farm a day, and schedule roof work for the gap between batches.</li><li>Follow the farm's rules on footwear, vehicle disinfection and entry. Bring your own shoe covers.</li><li>During a bird flu alert, offer to postpone before he asks.</li></ul><p>Put these four points on your landing page as \"How we visit your farm\".</p><p>On site, look at more than shade. Many sheds have light sheet roofs that weren't built for panels, so a structural check comes first. Exhaust air carries ammonia, moisture and dust, so ask the module and structure suppliers in writing about corrosion cover, and keep panels, cables and inverters out of the fan outlet. If the shed isn't strong enough, a ground-mounted plant on spare land may be the better quote.</p>"
+    },
+    {
+      "id": "s6",
+      "h2": "Get the schemes right",
+      "html": "<ul><li><strong>PM Surya Ghar</strong> is for homes. The farmer's house may qualify on its own domestic connection. The shed doesn't.</li><li><strong>PM-KUSUM</strong> supports farm pumps and feeders, not shed fans. Our <a href=\"pm-kusum-solar-pump-marketing-ncr.html\">PM-KUSUM marketing guide</a> explains the difference.</li><li><strong>National Livestock Mission</strong> offers a 50% capital subsidy, up to ₹25 lakh, for rural poultry breeding units with at least 1,000 parent birds. We found no solar component in the January 2025 guidelines, and ordinary broiler sheds aren't what it's written for.</li><li><strong>UP's poultry policy of 2022</strong> offers eligible new layer units of 10,000 birds or more, and broiler parent farms, a 7% interest reimbursement for five years and ten years of relief on electricity duty. If a farm gets that relief, leave electricity duty out of your savings figure.</li></ul><p>A new farm preparing its bank loan papers can plan the roof strength, cable routes and solar from the first drawing. Check the current terms with the state animal husbandry department before you mention any scheme in an ad.</p>"
+    },
+    {
+      "id": "s7",
+      "h2": "Solar marketing for poultry farms: how to reach owners",
+      "html": "<ol><li><strong>Start with the people already allowed in.</strong> Feed dealers, vets, shed fabricators, fan and cooling pad suppliers, and generator mechanics all know who is expanding. Agree a clear referral fee.</li><li><strong>Map 100 farms.</strong> Use Google Maps and dealer lists, and tag each one by DISCOM, bird type, number of sheds and sanctioned load.</li><li><strong>Run small, exact search ads.</strong> Try \"poultry farm solar system\", \"solar for poultry farm\" and \"murgi farm solar\". Add negatives such as \"incubator\", \"chicks price\", \"egg rate\" and \"loan\".</li><li><strong>Make Hindi videos of one idea each.</strong> \"Will solar run my fans in a power cut?\" is a strong first one. See our <a href=\"hindi-ads-for-solar-companies.html\">Hindi solar ads guide</a> for scripts.</li><li><strong>Talk in paise per egg.</strong> If a farm sells 8,000 eggs a day and solar saves ₹800 a day, that's 10 paise an egg. Use the farm's own numbers.</li></ol><p>Keep the form to six fields: district, bird type, number of sheds, sanctioned load, monthly bill, and generator (yes or no). Anyone who sends a bill photo gets a call the same day.</p>"
+    },
+    {
+      "id": "s8",
+      "h2": "Measure bills received, not just leads",
+      "html": "<p>Poultry is a narrow market, so a low lead count is normal. Track cost per bill received, video surveys done, proposals sent and kilowatts signed, and split the results by layer and broiler. Our residential rooftop campaigns run at ₹60–80 per qualified enquiry. Don't use that as the target for farms, where each enquiry is rarer and the order is usually bigger.</p><p>Our guide to <a href=\"solar-marketing-dairy-farms-ncr.html\">solar marketing for dairy farms</a> is a useful next read. Performance and Pixel works with 30+ solar EPCs and manufacturers across India. You can see our <a href=\"../solar-portfolio.html\">solar case studies</a>, or ask our <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> to plan a 90-day sprint for farm and agri buyers.</p>"
+    }
+  ],
+  "faqs": [
+    [
+      "Is solar worth it for a poultry farm in Haryana?",
+      "It depends on the tariff and the flock cycle. A small farm billed at the agro-industry rate saves less per unit than one on regular LT supply rates. Layer farms, hatcheries and farms with a feed mill often have the steadier daytime load that suits solar."
+    ],
+    [
+      "How many kW of solar does a poultry farm need?",
+      "There's no reliable per-bird figure, because open sheds and fan-ventilated sheds use very different amounts of power. Size from 12 months of bills, batch dates and daytime use in a quiet month, then check roof strength."
+    ],
+    [
+      "Can solar run poultry shed fans during a power cut?",
+      "Not with a standard grid-tied system, which shuts down when the grid fails. You need a hybrid system with batteries or a generator, designed for the critical fans and their starting current. Keep a tested generator either way."
+    ],
+    [
+      "Is there a subsidy for solar on poultry farms in India?",
+      "PM Surya Ghar covers homes and PM-KUSUM covers farm pumps and feeders, so neither is meant for shed fans. State poultry policies may help with loan interest or electricity duty. Check current terms with the state animal husbandry and renewable energy departments."
+    ],
+    [
+      "How can a solar company get poultry farm leads?",
+      "Work through feed dealers, vets and shed fabricators, build a mapped list of farms, and run narrow Hindi search and video ads. Ask for the sanctioned load and a bill photo early so you only survey farms where solar makes sense."
+    ]
+  ],
+  "related": [
+    [
+      "solar-marketing-agency-delhi-ncr.html",
+      "Service",
+      "Solar marketing agency in Delhi NCR"
+    ],
+    [
+      "blog/solar-marketing-dairy-farms-ncr.html",
+      "Guide",
+      "Solar marketing for dairy farms"
+    ],
+    [
+      "blog/pm-kusum-solar-pump-marketing-ncr.html",
+      "Guide",
+      "PM-KUSUM solar pump marketing"
+    ]
+  ],
+  "cta_h2": "Want poultry farm owners sending you their bills?",
+  "cta_p": "Book a free call. We'll review your solar marketing and share a 90-day plan for reaching poultry and agri buyers across NCR.",
+  "wa_text": "Hi Performance and Pixel, I read your guide on solar marketing for poultry farms and I'd like a free review of my solar marketing."
+}
