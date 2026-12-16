@@ -11,14 +11,34 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing in tilak nagar and rajouri garden | Solar | West Delhi builder floors and market shops: roof rights and BRPL process (skipped 14 Dec 2026: a Delhi city post, coaching institutes in Mukherjee Nagar/Laxmi Nagar, was already published today) (skipped again 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today)
 - [ ] solar marketing in uttam nagar and dwarka mor | Solar | dense West Delhi builder floors: tenant filters and small-system pitch (skipped 14 Dec 2026: a Delhi city post, coaching institutes in Mukherjee Nagar/Laxmi Nagar, was already published today) (skipped again 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today)
 - [ ] solar marketing in kalindi kunj and jasola | Solar | South-East Delhi DDA pockets and commercial buildings: BRPL and RWA consent (skipped 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today)
-- [ ] solar marketing for malls and shopping complexes ncr | Solar | common-area loads, owner associations and roof sharing
 - [ ] solar marketing for pg and hostel owners delhi ncr | Solar | AC-heavy rented buildings: owner vs tenant meters and payback
 - [ ] solar marketing for diagnostic labs and clinics delhi ncr | Solar | small healthcare premises: backup, daytime load and rented space
 - [ ] solar marketing for bank branches and offices ncr | Solar | rented branches, landlord consent and head-office approvals
 - [ ] solar marketing with electricians and inverter dealers as referral partners | Solar | building a local referral network across NCR towns
 - [ ] solar marketing for wholesale markets in ghaziabad and noida | Solar | trader associations and shared market roofs
+- [ ] solar marketing in crossings republik and siddharth vihar | Solar | Ghaziabad high-rise townships: AOA decisions and common-area plants on PVVNL
+- [ ] solar marketing for auto component makers ncr | Solar | Faridabad, Manesar and Noida suppliers: customer energy audits and machine-shop loads
+- [ ] solar marketing in tronica city | Solar | Loni-side industrial area in Ghaziabad: small factories, sheds and net billing
+- [ ] solar marketing for data centres and it parks ncr | Solar | round-the-clock loads: why rooftop is a small slice and how EPCs should pitch it
+- [ ] solar marketing in nit faridabad | Solar | older plotted homes and workshops: shared terraces, DHBVN process and Haryana subsidy
+- [ ] solar marketing for coworking and small office buildings ncr | Solar | leased floors, landlord approval and weekday-only load
+- [ ] solar marketing in baghpat and baraut | Solar | western UP towns: homes, jaggery units and farm feeders on PVVNL
+- [ ] solar marketing for textile dyeing units panipat | Solar | process heat vs power: what solar PV can and cannot cut
+- [ ] solar marketing in greater noida alpha beta gamma sectors | Solar | plotted authority sectors on NPCL: independent homes and RWA outreach
+- [ ] solar leads from justdial and indiamart | Solar | are paid directory leads worth it for NCR installers: how to test, filter and track them
+- [ ] solar marketing in surajkund and faridabad green field colony | Solar | villas and farmhouses near the Aravallis: shade, approvals and premium homes
+- [ ] solar marketing for ice plants and water bottling units ncr | Solar | summer-peaking loads that match solar months
+- [ ] solar marketing in najafgarh and dwarka villages | Solar | Delhi village homes and godowns: lal dora papers and BRPL process
+- [ ] solar pergola and elevated structure marketing | Solar | selling usable-terrace designs to NCR homeowners: photos, pricing and structural safety
+- [ ] solar marketing in noida sector 18 and atta market | Solar | commercial market buildings: shared roofs, signage and net billing
+- [ ] solar marketing in vasundhara and kaushambi | Solar | Ghaziabad housing-board flats and builder floors: roof rights and PVVNL process
+- [ ] solar marketing in mundka and nangloi | Solar | West Delhi godowns and workshops: long sheds, rented space and Tata Power-DDL or BRPL checks
+- [ ] solar company call centre script hindi | Solar | first-call scripts for NCR telecallers that book site visits without overpromising
+- [ ] solar marketing in greater kailash and cr park | Solar | South Delhi builder floors: four owners, one terrace and consent papers
+- [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
 
 ## Published
+- [x] solar marketing for malls and shopping complexes ncr | Solar | common-area loads, owner associations and roof sharing (angle: four meter/ownership set-ups, saving per shop, billing-trust problem, Delhi virtual net metering vs Haryana and UP rules, committee kit) → blog/solar-marketing-malls-shopping-complexes-ncr.html
 - [x] solar marketing for poultry farms ncr | Solar | village poultry sheds: fans, lighting and DISCOM category checks (angle: HERC 20 kW agro-industry tariff line, empty-shed sizing, honest backup claims, biosecure surveys, UP 2022 poultry policy) → blog/solar-marketing-poultry-farms-ncr.html
 - [x] solar marketing for plastic moulding units ncr | Solar | motor-heavy single-shift factories: sizing to daytime load → blog/solar-marketing-plastic-moulding-units-ncr.html
 - [x] solar marketing for printing presses and packaging units ncr | Solar | heavy daytime machine load: payback and roof checks (angle: size to shift and weekly off, fire/leak survey for paper stores, three-state metering table, Printpack India 30 Jan–3 Feb 2027) → blog/solar-marketing-printing-packaging-units-ncr.html

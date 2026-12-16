@@ -1,0 +1,103 @@
+{
+  "slug": "solar-marketing-malls-shopping-complexes-ncr",
+  "seo_title": "Solar Marketing for Malls and Shopping Complexes in NCR",
+  "description": "Solar marketing for malls and shopping complexes in NCR: find who owns the meter, size to common-area load, win shop-owner votes and reach mall managers.",
+  "headline": "Solar marketing for malls and shopping complexes in NCR: find out who owns the meter first",
+  "card_title": "Solar marketing for malls and shopping complexes",
+  "card_text": "A mall has one roof and many bill payers. How solar installers map meters, size to common-area load, win association votes and reach mall managers across Delhi NCR.",
+  "category": "Solar",
+  "kicker": "Solar marketing",
+  "crumb": "Mall solar marketing",
+  "date": "2026-12-16",
+  "llms_section": "Guides",
+  "cover_labels": [
+    "Common-area bill shared",
+    "Committee meeting booked"
+  ],
+  "accent": "#B45309",
+  "intro": "<p>Solar marketing for malls and shopping complexes in NCR usually goes wrong at the first meeting. The installer talks about roof size. The person across the table is wondering who pays for the plant, whose bill falls, and how 150 shop owners will ever agree.</p><p>This guide is for installers and EPCs selling to malls, high-street complexes and neighbourhood markets in Delhi, Gurugram, Faridabad, Noida and Ghaziabad. It covers the four ownership set-ups you'll meet, how to size and explain a common-area plant, what changes between the three states, and how to reach the people who can say yes.</p>",
+  "sections": [
+    {
+      "id": "s1",
+      "h2": "Ask who owns the meter before you ask about the roof",
+      "html": "<p>Most online guides to mall solar assume one owner, one connection and one bill. Plenty of NCR complexes don't work that way. Shops are often sold to individual buyers, and a builder, an agency or an association runs the building.</p><div class=\"tablewrap\"><table><thead><tr><th>Set-up</th><th>Who you sell to</th><th>Whose bill solar cuts</th></tr></thead><tbody><tr><td>Single-owner mall, shops on lease</td><td>Owner, asset manager or centre head</td><td>The owner's, unless tenants are billed for actual power use</td></tr><tr><td>Shops sold individually, each with a DISCOM meter</td><td>Association committee</td><td>The common-area meter</td></tr><tr><td>One connection for the building, shops on sub-meters</td><td>Whoever holds the connection</td><td>The main bill. Agree in writing how shops share the saving</td></tr><tr><td>Local market with no common body</td><td>Individual shop owners</td><td>Each shop's own, if it has roof rights</td></tr></tbody></table></div><p>The first row hides a common deadlock. If tenants pay for exactly the power they use, the owner funds the plant and the tenants get the saving. Bring an answer, such as a fixed solar rate for tenants set a little below the grid rate, and ask the owner's lawyer and the DISCOM whether it is allowed.</p>"
+    },
+    {
+      "id": "s2",
+      "h2": "Pitch the common-area bill, not a solar-powered mall",
+      "html": "<p>A mall's power use dwarfs its roof. One open-access supplier, Bridgeway Power, says a rooftop plant usually covers about 10–15% of a mall's consumption. That is a vendor's estimate, but the direction is right: multi-storey buildings have a lot of load stacked under a small terrace.</p><p>So promise less and be specific. Common areas carry loads that run through the day: lifts, escalators, corridor lights, ventilation, water pumps, basement lighting and, in many buildings, central cooling. Name those loads in your pitch. \"This plant will cover part of your lift, pump and lighting bill\" is believable. \"Run your mall on the sun\" is not.</p><p>For large malls that want a bigger share of green power, explain that off-site open access is a separate product with its own charges and approvals. If you don't sell it, say so.</p>"
+    },
+    {
+      "id": "s3",
+      "h2": "Show the saving per shop, even when it looks small",
+      "html": "<p>An association committee has to defend the spend to every shop owner, so give it a number per shop. Here is an illustration. Replace each input with figures from the building's own bills and survey.</p><div class=\"tablewrap\"><table><thead><tr><th>Step</th><th>Example figure</th></tr></thead><tbody><tr><td>Terrace area</td><td>10,000 sq ft</td></tr><tr><td>Usable after chillers, tanks, ducts, shade and walkways (60%)</td><td>6,000 sq ft</td></tr><tr><td>Plant size at about 100 sq ft per kWp</td><td>60 kWp</td></tr><tr><td>Monthly output at 4 units per kWp a day</td><td>7,200 units</td></tr><tr><td>Common-area use in a month</td><td>30,000 units</td></tr><tr><td>Share covered, if all of it is used on site</td><td>24%</td></tr><tr><td>Saving at an energy charge of ₹9 a unit</td><td>₹64,800 a month</td></tr><tr><td>Spread across 120 shops</td><td>₹540 per shop a month</td></tr></tbody></table></div><p>₹540 won't excite a jeweller. Present it as what it is: a way to hold down the maintenance charge, or to pay for lift repairs without a special collection. Show the plant's cost and any loan instalment beside it, so nobody feels misled later.</p>"
+    },
+    {
+      "id": "s4",
+      "h2": "Treat electricity billing as a trust problem",
+      "html": "<p>Power bills are a sore subject in many complexes. In May 2026, Apartment Times reported shopkeepers protesting at a Greater Noida West mall, alleging inflated electricity rates and asking for transparent maintenance charges. Back in November 2022, The Tribune reported a Sohna Road mall losing its supply over an ₹82 lakh unpaid bill, with shopkeepers saying they had already paid the management.</p><p>You can't settle those disputes, and you shouldn't take sides. You can make sure solar doesn't become the next one:</p><ul><li>Offer a generation login that every shop owner can open, not just the manager.</li><li>Suggest a one-page monthly note: units generated, units used, rupees saved, where the money went.</li><li>Put ownership of the plant, warranty papers and maintenance duties in the association's name if it is paying.</li><li>Check for unpaid dues on the connection before you design anything.</li></ul><p>This costs you almost nothing, and few competing quotes will mention it.</p>"
+    },
+    {
+      "id": "s5",
+      "h2": "Get the state rule right, because it changes the size",
+      "html": "<ul><li><strong>Delhi:</strong> DERC's seventh amendment, in effect from 20 January 2026, opened virtual net metering to all consumers, including those on a single point of supply. One plant's credit can be shared across participating connections, which suits complexes where shops have their own meters. Confirm the process with the DISCOM named on the bill.</li><li><strong>Haryana (Gurugram, Faridabad):</strong> net metering stops at 500 kW, and the regulator refused to relax that for a larger project in September 2026. Ask DHBVN in writing before you pitch any credit-sharing between shops.</li><li><strong>Uttar Pradesh (Noida, Greater Noida, Ghaziabad):</strong> commercial consumers come under net billing or gross metering. Exported units earn less than grid units cost, so size to what the common areas use in daylight.</li></ul><p>PM Surya Ghar is for homes and residential societies. Don't put its subsidy in a mall proposal. In a mixed complex with flats above shops, ask the DISCOM which connection, if any, qualifies. Rules change, so check them again before each quote.</p>"
+    },
+    {
+      "id": "s6",
+      "h2": "Survey for a building that never closes",
+      "html": "<p>A mall manager's fear is disruption. Your survey report should answer it before it's raised:</p><ol><li><strong>Terrace rights.</strong> Ask for the papers. A hoarding, a telecom tower or a rooftop restaurant may already have a claim on the space.</li><li><strong>Fire and access routes.</strong> Keep staircases, hydrants and service paths clear, and have the building's fire consultant approve the layout.</li><li><strong>Shade and grime.</strong> Cooling towers, lift rooms and kitchen exhausts cast shadows and leave a greasy film. Plan the layout and cleaning around them.</li><li><strong>Work hours.</strong> Offer night lifting and shutdowns before opening, and avoid Diwali, wedding season and year-end sales.</li></ol><p>If the terrace is too small, look at walls and parking. Mercom reported in October 2025 on a Gurugram complex, Chimes, with a 185 kWp system that includes a vertical solar wall, added because roof space was limited. The report put output at about 25,000 units a month, around 25% of the complex's use. Cite it as someone else's project, not as a forecast.</p>"
+    },
+    {
+      "id": "s7",
+      "h2": "Solar marketing for malls and shopping complexes: reaching the right person",
+      "html": "<ol><li><strong>Build a list of 60 buildings.</strong> Record the area, DISCOM, rough age, who manages it, and whether shops were sold or leased. Walk the building; the maintenance office is usually in the basement or on the top floor.</li><li><strong>Go through facility managers.</strong> One facility company may run several complexes. A clean job at one is your way into the rest.</li><li><strong>Use LinkedIn for single-owner malls.</strong> Search for centre head, mall manager, asset manager and head of facilities. Offer a common-area bill review, not a brochure.</li><li><strong>Run tight search ads.</strong> Try \"solar for shopping complex\", \"solar for commercial building\" and \"mall rooftop solar\" with your city. Add negatives such as \"jobs\", \"shop for sale\", \"solar light\" and \"mall timings\".</li><li><strong>Make a committee kit.</strong> Two pages in Hindi and English, a 60-second video for the shop owners' WhatsApp group, and a draft resolution for the meeting. You are helping one supporter convince a hundred others.</li></ol><p>Qualify each enquiry on five points: who holds the connection, who controls the terrace, the common-area bill, the number of shops, and the date of the next meeting. If there's no committee or owner able to sign, park the lead politely.</p>"
+    },
+    {
+      "id": "s8",
+      "h2": "Let the finished plant bring you homeowners",
+      "html": "<p>A mall project has a benefit a factory job doesn't: shoppers see it. With the owner's permission, put a small screen near the lift showing today's generation, with your name and a QR code. Ask for a weekend desk in the atrium as part of the deal. Many visitors own homes nearby, and for them the residential subsidy conversation does apply.</p><p>Track the two streams separately. Count bills received, committee meetings held and kilowatts signed for the buildings, and site visits booked for the homes.</p><p>Performance and Pixel works with 30+ solar EPCs and manufacturers across India. See our <a href=\"../solar-portfolio.html\">solar case studies</a>, read the guides to <a href=\"commercial-solar-lead-generation.html\">commercial solar lead generation</a> and <a href=\"solar-marketing-housing-societies-rwas.html\">marketing solar to housing societies</a>, where committee selling works in a similar way, or talk to our <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> about a 90-day sprint for commercial buildings.</p>"
+    }
+  ],
+  "faqs": [
+    [
+      "Can a shopping mall run fully on rooftop solar?",
+      "Rarely. A multi-storey mall uses far more power than its terrace can generate, so rooftop solar usually covers part of the common-area load. Larger malls that want more green power look at off-site open access, which has separate charges and approvals."
+    ],
+    [
+      "Who decides on solar in a shopping complex where shops are sold individually?",
+      "Usually the shop owners' association or the body that manages common areas, following its bye-laws. Ask for the terrace papers, the name on the electricity connection and the voting rule before you prepare a detailed quote."
+    ],
+    [
+      "Can shop owners in Delhi share one rooftop solar plant?",
+      "Delhi opened virtual net metering to all consumers from 20 January 2026, including those on a single point of supply, so credit from one plant can be shared across participating connections. Check the current process and charges with the DISCOM."
+    ],
+    [
+      "Do malls and shopping complexes get a PM Surya Ghar subsidy?",
+      "No, the scheme is for residential consumers. Commercial buildings should ask a chartered accountant about depreciation and GST credit, and check any state incentive with the nodal agency."
+    ],
+    [
+      "How can a solar company get leads from malls in Delhi NCR?",
+      "Build a named list of buildings, work through facility management companies, contact centre heads on LinkedIn and offer a free common-area bill review. For association-run complexes, give your contact a short kit that helps win the committee vote."
+    ]
+  ],
+  "related": [
+    [
+      "solar-marketing-agency-delhi-ncr.html",
+      "Service",
+      "Solar marketing agency in Delhi NCR"
+    ],
+    [
+      "blog/commercial-solar-lead-generation.html",
+      "Guide",
+      "Commercial solar lead generation"
+    ],
+    [
+      "blog/solar-marketing-housing-societies-rwas.html",
+      "Guide",
+      "Solar marketing for housing societies and RWAs"
+    ]
+  ],
+  "cta_h2": "Want mall owners and associations asking for a bill review?",
+  "cta_p": "Book a free call. We'll review your commercial solar marketing and share a 90-day plan for reaching malls and shopping complexes across NCR.",
+  "wa_text": "Hi Performance and Pixel, I read your guide on solar marketing for malls and shopping complexes and I'd like a free review of my commercial solar marketing."
+}
