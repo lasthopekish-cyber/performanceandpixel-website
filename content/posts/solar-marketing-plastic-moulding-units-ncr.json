@@ -1,0 +1,73 @@
+{
+  "slug": "solar-marketing-plastic-moulding-units-ncr",
+  "seo_title": "Solar Marketing for Plastic Moulding Units in NCR",
+  "description": "Solar marketing for plastic moulding units in NCR: size for machine upgrades, protect power factor, talk in ₹ per kg and reach owners squeezed by resin prices.",
+  "headline": "Solar marketing for plastic moulding units in NCR: size for next year's machines, talk in rupees per kilo",
+  "card_title": "Solar marketing for plastic moulding units",
+  "card_text": "Moulders are squeezed by resin prices and know their cost per kilo. How solar installers size around machine upgrades, avoid power factor surprises and win factory owners across NCR.",
+  "category": "Solar",
+  "kicker": "Solar marketing",
+  "crumb": "Plastic moulding solar marketing",
+  "date": "2026-12-16",
+  "llms_section": "Guides",
+  "cover_labels": ["Machine list received", "Moulder bill reviewed"],
+  "accent": "#0F766E",
+  "intro": "<p>Solar marketing for plastic moulding units in NCR starts with an owner who already counts every rupee per kilo. He knows his resin price, his cycle time and his rejection rate. A flyer that says \"save on your electricity bill\" tells him nothing he can use.</p><p>This guide is for installers, EPCs and dealers selling to injection, blow and compression moulders across Delhi, Haryana and western UP. It covers what to say while resin prices are squeezing margins, how to size a plant when the machines may soon change, the power factor problem many proposals leave out, and where to find these owners.</p>",
+  "sections": [
+    {
+      "id": "s1",
+      "h2": "Start with the resin squeeze, because the owner will",
+      "html": "<p>Late 2026 is a hard time to ask a moulder for capital. KNN India reported on 29 October 2026 that polymer prices were 16–41% higher in September than a year earlier, with polypropylene at about ₹140 a kg. The same report described margins at small plastics firms as nearly halved.</p><p>That changes your pitch in three ways:</p><ul><li><strong>Don't oversell.</strong> Solar cuts one cost line. It does nothing about resin, and an owner will respect you for saying so first.</li><li><strong>Protect his working capital.</strong> Cash tied up in panels is cash not available for raw material. Put an opex or loan option next to the purchase price on the first page.</li><li><strong>Sell the steady part.</strong> Resin prices move every month. The output of a well-kept solar plant is far easier to plan around.</li></ul>"
+    },
+    {
+      "id": "s2",
+      "h2": "Convert the saving into rupees per kilo",
+      "html": "<p>Moulders quote by weight or by piece, so give them a number that fits their costing sheet. Here is an illustration. Replace every input with the unit's own figures.</p><div class=\"tablewrap\"><table><thead><tr><th>Step</th><th>Example figure</th></tr></thead><tbody><tr><td>Units of electricity used per kg moulded (monthly units ÷ monthly kg)</td><td>1.5</td></tr><tr><td>Energy charge per unit, from the bill</td><td>₹8</td></tr><tr><td>Power cost per kg</td><td>₹12</td></tr><tr><td>Share of units that solar replaces</td><td>25%</td></tr><tr><td>Grid power cost avoided per kg, before the cost of the solar plant</td><td>₹3</td></tr></tbody></table></div><p>₹3 a kg looks small beside ₹140 resin, so show it against the margin per kg instead. That is the line the owner worries about at night.</p><p>This also makes a useful lead magnet: a one-page sheet called \"What does power cost you per kg?\" with two blanks to fill in. Anyone who completes it has told you their consumption and their output.</p>"
+    },
+    {
+      "id": "s3",
+      "h2": "Ask which machines are being replaced before you size",
+      "html": "<p>A moulding unit's load can fall sharply after an upgrade. Older hydraulic machines draw power even when little is being made. Writing in Plastics Engineering in 2024, Robin Kent put the base load of standard older machines at 52% to 97.5% of their full moulding energy use. Servo-driven and all-electric machines are sold largely on cutting that waste.</p><p>So a plant sized to today's bill may be too big in two years. Suppose a unit has 120 kW of average daytime machine load and 30 kW for chillers, compressors and lights, and you propose 150 kWp. Assume the plant delivers about 80% of its rating at a clear noon, or 120 kW.</p><div class=\"tablewrap\"><table><thead><tr><th>Situation</th><th>Daytime load</th><th>Solar at a clear noon</th><th>Result</th></tr></thead><tbody><tr><td>Machines as they are</td><td>150 kW</td><td>120 kW</td><td>All used on site</td></tr><tr><td>Machine load 30% lower after upgrades</td><td>114 kW</td><td>120 kW</td><td>Small surplus at peak</td></tr><tr><td>Half the machines idle for mould changes or slow orders, after upgrades</td><td>72 kW</td><td>120 kW</td><td>Large surplus at peak</td></tr></tbody></table></div><p>Be the installer who says, \"Fix the idling first, then we'll size the roof.\" You may sell a smaller plant, but its savings will hold up, and that earns the next referral.</p>"
+    },
+    {
+      "id": "s4",
+      "h2": "Single shift or round the clock? The log decides",
+      "html": "<p>Some moulders run one day shift. Others run day and night because stopping means reheating barrels and scrapping parts. Both can suit solar, for different reasons.</p><ul><li><strong>Single shift:</strong> most use falls in solar hours, but weekly offs and holidays leave surplus.</li><li><strong>Round the clock:</strong> solar is absorbed easily, but covers a smaller share of the bill. Never quote \"zero bill\".</li><li><strong>Order-driven units:</strong> toys, festive goods and auto parts all have peaks and gaps. Size to a slow month.</li></ul><p>Ask for five things: 12 months of bills, the machine list with tonnage and age, a week of production logs, meter interval data if the DISCOM provides it, and any machine on order.</p>"
+    },
+    {
+      "id": "s5",
+      "h2": "Raise power factor before the first bill does",
+      "html": "<p>This is the surprise that turns a happy customer into a bad review. Solar usually supplies real power, while motors still draw reactive power from the grid. The power factor on the meter can drop even though nothing is wrong.</p><p>A quick example: a 200 kW load at 0.95 power factor draws about 66 kVAr. Add 100 kW of solar running at unity and the grid now supplies 100 kW with the same 66 kVAr. The metered power factor falls to about 0.84.</p><p>Depending on the tariff, that can mean a penalty or a smaller saving on a kVAh-based bill. Put the fix in the quote: a capacitor or APFC panel review, inverter reactive power settings, and a check of the first two bills after connection. Say clearly that demand and fixed charges may not fall at all.</p>"
+    },
+    {
+      "id": "s6",
+      "h2": "Use the right state rule, and leave out the wrong schemes",
+      "html": "<ul><li><strong>Uttar Pradesh (Noida, Greater Noida, Ghaziabad):</strong> factories come under net billing or gross metering, not net metering. Surplus earns less than grid power costs, so size tightly.</li><li><strong>Haryana (Faridabad, Manesar, Bahadurgarh, Kundli):</strong> net metering stops at 500 kW. In September 2026 the regulator refused to raise that limit for a 1.4 MW project and pointed it to gross metering.</li><li><strong>Delhi (Bawana, Narela, Mayapuri, Okhla):</strong> net metering is available under DERC rules. Confirm the process and limits with the DISCOM named on the bill.</li></ul><p>Two schemes are often misquoted. PM Surya Ghar is for homes, so it has no place in a factory pitch. ADEETIE, the central interest subsidy for energy-saving equipment in MSMEs, lists 14 sectors, and plastics isn't one of them. Check the current list before you mention it.</p><p>One to watch: a draft central rule from November 2026 proposes battery storage for rooftop systems above a size threshold, from April 2028. It is only a draft, so don't use it to scare anyone into signing.</p>"
+    },
+    {
+      "id": "s7",
+      "h2": "Quote public examples with their source",
+      "html": "<p>Owners trust other moulders. If you have no plastics project of your own yet, cite published ones and say they aren't yours:</p><ul><li><strong>Kay Plast, Kanpur:</strong> a 1 MW rooftop plant for a maker of containers and household plastics. Mercom reported in September 2025 that it covers about 25% of monthly electricity costs, with a 3.5-year payback.</li><li><strong>Pune Polymers, Maharashtra:</strong> 705 kW across two moulding plants, with reported savings of ₹73–91 lakh a year (Mercom, April 2026).</li></ul><p>These are company and installer figures from other places and tariffs. Use them to show that moulders do buy solar, not as a forecast for a shed in Bawana.</p>"
+    },
+    {
+      "id": "s8",
+      "h2": "Solar marketing for plastic moulding units: where to find owners",
+      "html": "<ol><li><strong>Build a named list.</strong> Start with 100 units from industry directories and association lists, tagged by DISCOM, process and own or rented shed. Our guides to <a href=\"solar-marketing-narela-bawana.html\">Narela and Bawana</a> and <a href=\"solar-marketing-bahadurgarh-jhajjar.html\">Bahadurgarh and Jhajjar</a> cover two belts with many moulders.</li><li><strong>Partner with people already inside.</strong> Machine dealers, mould makers, chiller suppliers and resin traders know who is expanding. A dealer selling a servo machine and an installer sizing for it make a natural joint offer.</li><li><strong>Run narrow search ads.</strong> Try \"solar for plastic factory\", \"solar for injection moulding unit\" and \"factory rooftop solar\" with your city. Add negatives such as \"mould price\", \"moulding machine\", \"plastic sheet\", \"job work\" and \"solar panel frame\".</li><li><strong>Plan around the 2027 shows.</strong> Plastasia is listed for 20–23 May at Bharat Mandapam, and Plastfocus for 9–13 December at Yashobhoomi, Dwarka. Check dates with the organiser before you book.</li><li><strong>Send short WhatsApp videos.</strong> Film an engineer explaining the power factor example above in 40 seconds of Hindi. It shows more skill than a drone shot.</li></ol><p>Qualify with six fields: city, process, number of machines, shifts, monthly bill, and own or rented shed. Then track bills received, machine lists received, surveys and kilowatts signed.</p><p>Performance and Pixel works with 30+ solar EPCs and manufacturers across India. See our <a href=\"../solar-portfolio.html\">solar case studies</a>, read the wider guide to <a href=\"commercial-solar-lead-generation.html\">commercial solar lead generation</a>, or talk to our <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> about a 90-day sprint aimed at factory owners.</p>"
+    }
+  ],
+  "faqs": [
+    ["Is solar a good fit for an injection moulding factory?", "Often, because the machines, chillers and compressors use a lot of daytime power. The result depends on shifts, idle time, weekly offs and planned machine upgrades, so size from bills and production logs instead of roof area."],
+    ["How many kW of solar does a plastic moulding unit need?", "There is no standard size. Work from the average daytime load in a slow month, then allow for upgrades that will cut it. A unit with 150 kW of daytime load today may need a noticeably smaller plant after moving to servo or electric machines."],
+    ["Can solar reduce the power factor of a factory?", "Yes, the metered power factor can fall, because solar lowers the real power taken from the grid while reactive power stays the same. Capacitor panels or inverter reactive power settings can correct it, so include the check in the proposal."],
+    ["Do plastic factories in Delhi NCR get a solar subsidy?", "PM Surya Ghar is only for residential consumers, so factories don't qualify. Other incentives depend on the state and can change, so check with the DISCOM and state nodal agency, and ask a chartered accountant about depreciation and GST credit."],
+    ["How can a solar company get leads from plastic manufacturers?", "Build a named list by area and process, partner with machine and resin dealers, run tightly filtered search ads, and offer a free power cost per kg review instead of a generic quote."]
+  ],
+  "related": [
+    ["solar-marketing-agency-delhi-ncr.html", "Service", "Solar marketing agency in Delhi NCR"],
+    ["blog/commercial-solar-lead-generation.html", "Guide", "Commercial solar lead generation"],
+    ["blog/solar-marketing-narela-bawana.html", "Guide", "Solar marketing in Narela and Bawana"]
+  ],
+  "cta_h2": "Want moulding units sending you their bills?",
+  "cta_p": "Book a free call. We'll review your commercial solar marketing and share a 90-day plan for reaching plastic moulding units across NCR.",
+  "wa_text": "Hi Performance and Pixel, I read your guide on solar marketing for plastic moulding units and I'd like a free review of my commercial solar marketing."
+}
