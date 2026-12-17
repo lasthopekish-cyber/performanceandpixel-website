@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in tilak nagar and rajouri garden | Solar | West Delhi builder floors and market shops: roof rights and BRPL process (skipped 14 Dec 2026: a Delhi city post, coaching institutes in Mukherjee Nagar/Laxmi Nagar, was already published today) (skipped again 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today)
 - [ ] solar marketing in uttam nagar and dwarka mor | Solar | dense West Delhi builder floors: tenant filters and small-system pitch (skipped 14 Dec 2026: a Delhi city post, coaching institutes in Mukherjee Nagar/Laxmi Nagar, was already published today) (skipped again 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today)
 - [ ] solar marketing in kalindi kunj and jasola | Solar | South-East Delhi DDA pockets and commercial buildings: BRPL and RWA consent (skipped 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today)
 - [ ] solar marketing for pg and hostel owners delhi ncr | Solar | AC-heavy rented buildings: owner vs tenant meters and payback
@@ -38,6 +37,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
 
 ## Published
+- [x] solar marketing in tilak nagar and rajouri garden | Solar | West Delhi builder floors and market shops: roof rights and BRPL process (angle: shop-below-home-above buildings with two meters, Wednesday market off as survey day, Sept 2026 subsidy cap wording, 28 Feb 2027 portal closing date) → blog/solar-marketing-tilak-nagar-rajouri-garden.html
 - [x] solar marketing for malls and shopping complexes ncr | Solar | common-area loads, owner associations and roof sharing (angle: four meter/ownership set-ups, saving per shop, billing-trust problem, Delhi virtual net metering vs Haryana and UP rules, committee kit) → blog/solar-marketing-malls-shopping-complexes-ncr.html
 - [x] solar marketing for poultry farms ncr | Solar | village poultry sheds: fans, lighting and DISCOM category checks (angle: HERC 20 kW agro-industry tariff line, empty-shed sizing, honest backup claims, biosecure surveys, UP 2022 poultry policy) → blog/solar-marketing-poultry-farms-ncr.html
 - [x] solar marketing for plastic moulding units ncr | Solar | motor-heavy single-shift factories: sizing to daytime load → blog/solar-marketing-plastic-moulding-units-ncr.html
