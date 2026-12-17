@@ -10,7 +10,6 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 ## Queue (solar only — the automation works top to bottom)
 - [ ] solar marketing in uttam nagar and dwarka mor | Solar | dense West Delhi builder floors: tenant filters and small-system pitch (skipped 14 Dec 2026: a Delhi city post, coaching institutes in Mukherjee Nagar/Laxmi Nagar, was already published today) (skipped again 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today) (skipped 17 Dec 2026: a Delhi city post, Tilak Nagar and Rajouri Garden, was already published today)
 - [ ] solar marketing in kalindi kunj and jasola | Solar | South-East Delhi DDA pockets and commercial buildings: BRPL and RWA consent (skipped 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today) (skipped 17 Dec 2026: a Delhi city post, Tilak Nagar and Rajouri Garden, was already published today)
-- [ ] solar marketing with electricians and inverter dealers as referral partners | Solar | building a local referral network across NCR towns
 - [ ] solar marketing for wholesale markets in ghaziabad and noida | Solar | trader associations and shared market roofs
 - [ ] solar marketing in crossings republik and siddharth vihar | Solar | Ghaziabad high-rise townships: AOA decisions and common-area plants on PVVNL
 - [ ] solar marketing for auto component makers ncr | Solar | Faridabad, Manesar and Noida suppliers: customer energy audits and machine-shop loads
@@ -34,6 +33,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
 
 ## Published
+- [x] solar marketing with electricians and inverter dealers as referral partners | Solar | building a local referral network across NCR towns (angle: partner types, territory by DISCOM, fee timing and TDS, five-field lead message, duplicate rule, what partners must not promise) → blog/solar-marketing-electricians-inverter-dealers.html
 - [x] solar marketing for bank branches and offices ncr | Solar | rented branches, landlord consent and head-office approvals → blog/solar-marketing-bank-branches-offices-ncr.html
 - [x] solar marketing for diagnostic labs and clinics delhi ncr | Solar | small healthcare premises: backup, daytime load and rented space (angle: opening hours before bill size, Delhi lab vs hospital tariff line, honest backup, group net metering for lab chains) → blog/solar-marketing-diagnostic-labs-clinics-delhi-ncr.html
 - [x] solar marketing for pg and hostel owners delhi ncr | Solar | AC-heavy rented buildings: owner vs tenant meters and payback (angle: tariff category first, Delhi 5 kW domestic rule vs UP LMV-1/LMV-2, included-rent vs sub-metered savings, structural certificate check, night load and metering) → blog/solar-marketing-pg-hostel-owners-delhi-ncr.html
