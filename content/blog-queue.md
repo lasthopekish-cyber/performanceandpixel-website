@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in uttam nagar and dwarka mor | Solar | dense West Delhi builder floors: tenant filters and small-system pitch (skipped 14 Dec 2026: a Delhi city post, coaching institutes in Mukherjee Nagar/Laxmi Nagar, was already published today) (skipped again 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today) (skipped 17 Dec 2026: a Delhi city post, Tilak Nagar and Rajouri Garden, was already published today)
 - [ ] solar marketing in kalindi kunj and jasola | Solar | South-East Delhi DDA pockets and commercial buildings: BRPL and RWA consent (skipped 15 Dec 2026: a Delhi city post, Kirti Nagar furniture market, was already published today) (skipped 16 Dec 2026: a Delhi city post, Chandni Chowk and Sadar Bazaar, was already published today) (skipped 17 Dec 2026: a Delhi city post, Tilak Nagar and Rajouri Garden, was already published today)
 - [ ] solar marketing for wholesale markets in ghaziabad and noida | Solar | trader associations and shared market roofs
 - [ ] solar marketing in crossings republik and siddharth vihar | Solar | Ghaziabad high-rise townships: AOA decisions and common-area plants on PVVNL
@@ -33,6 +32,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
 
 ## Published
+- [x] solar marketing in uttam nagar and dwarka mor | Solar | dense West Delhi builder floors: tenant filters and small-system pitch (angle: unauthorised-colony belt per June 2025 IANS PM-UDAY count of 136 in Uttam Nagar, BRPL, roof-control questions + tenant routing table per BSES owner-NOC FAQ, Sept 2026 free 3 kW for ≤400 units so don't sell paid systems to qualifying homes, 70–80 sq ft/kW roof check on WhatsApp, colony-name search ads + rent/PG negatives, five-point pre-survey checklist) → blog/solar-marketing-uttam-nagar-dwarka-mor.html
 - [x] solar marketing with electricians and inverter dealers as referral partners | Solar | building a local referral network across NCR towns (angle: partner types, territory by DISCOM, fee timing and TDS, five-field lead message, duplicate rule, what partners must not promise) → blog/solar-marketing-electricians-inverter-dealers.html
 - [x] solar marketing for bank branches and offices ncr | Solar | rented branches, landlord consent and head-office approvals → blog/solar-marketing-bank-branches-offices-ncr.html
 - [x] solar marketing for diagnostic labs and clinics delhi ncr | Solar | small healthcare premises: backup, daytime load and rented space (angle: opening hours before bill size, Delhi lab vs hospital tariff line, honest backup, group net metering for lab chains) → blog/solar-marketing-diagnostic-labs-clinics-delhi-ncr.html
