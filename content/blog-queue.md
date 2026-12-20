@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in surajkund and faridabad green field colony | Solar | villas and farmhouses near the Aravallis: shade, approvals and premium homes
 - [ ] solar marketing for ice plants and water bottling units ncr | Solar | summer-peaking loads that match solar months
 - [ ] solar marketing in najafgarh and dwarka villages | Solar | Delhi village homes and godowns: lal dora papers and BRPL process
 - [ ] solar pergola and elevated structure marketing | Solar | selling usable-terrace designs to NCR homeowners: photos, pricing and structural safety
@@ -18,8 +17,29 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar company call centre script hindi | Solar | first-call scripts for NCR telecallers that book site visits without overpromising
 - [ ] solar marketing in greater kailash and cr park | Solar | South Delhi builder floors: four owners, one terrace and consent papers
 - [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
+- [ ] solar marketing in lajpat nagar and defence colony | Solar | South-Central Delhi builder floors and market shops: BRPL, terrace rights and premium homes
+- [ ] solar marketing in karol bagh and patel nagar | Solar | Central-West Delhi mixed-use buildings: shops below, homes above and two-meter quotes
+- [ ] solar marketing for plant nurseries and polyhouses ncr | Solar | fans, pumps and misting loads on farm connections in Haryana and UP belts
+- [ ] solar marketing in burari and sant nagar | Solar | North Delhi unauthorised-colony homes: TPDDL checks, small systems and Hindi-first ads
+- [ ] solar marketing in faridabad sector 24 and 25 industrial area | Solar | Mathura Road factory belt on DHBVN: owner-run units, sanctioned load and payback
+- [ ] solar call tracking setup for installers | Solar | tracking calls and WhatsApp clicks back to ads so NCR installers judge cost per site visit
+- [ ] solar marketing in mahipalpur and rangpuri | Solar | airport-belt guest houses and farmhouses: commercial tariffs and landlord decisions
+- [ ] solar marketing in raj nagar extension ghaziabad | Solar | high-rise societies on PVVNL: AOA status, common-area loads and flat-owner champions
+- [ ] solar marketing for e-rickshaw charging depots ncr | Solar | night charging vs daytime solar: honest sizing and DISCOM EV tariff checks
+- [ ] solar marketing in kalkaji and govindpuri | Solar | DDA flats and dense builder floors in South Delhi: RWA consent and small-system pitch
+- [ ] solar marketing for multiplexes and single-screen cinemas ncr | Solar | HVAC-heavy afternoon loads, mall landlords and owner-run halls
+- [ ] solar marketing in nirvana country and sector 50 gurugram | Solar | gated villa colonies on Sohna Road: DHBVN, colony management and hybrid demand
+- [ ] solar per watt price content for installers | Solar | publishing honest price ranges and quote breakdowns that rank and pre-qualify NCR buyers
+- [ ] solar marketing in dadri and surajpur | Solar | Greater Noida's older town and industrial edge: NPCL vs PVVNL checks and small factories
+- [ ] solar marketing for water parks and amusement parks ncr | Solar | summer-peak loads, pumps and large land parcels on the NCR fringe
+- [ ] solar marketing in bijwasan and kapashera | Solar | South-West Delhi farmhouses and godowns near the Gurugram border: BRPL and land papers
+- [ ] solar marketing for sweet shops and mithai units delhi ncr | Solar | chillers, display fridges and festive-season loads in owner-run food units
+- [ ] solar marketing in govindpuram and lal kuan ghaziabad | Solar | plotted homes and small industry along NH-9: PVVNL process and UP subsidy wording
+- [ ] solar webinars for rwa committees | Solar | online explainer sessions that move NCR society committees from interest to a GBM vote
+- [ ] solar festive season offers ncr | Solar | Diwali and Navratri promotions that stay accurate on prices, subsidy and timelines
 
 ## Published
+- [x] solar marketing in surajkund and faridabad green field colony | Solar | villas and farmhouses near the Aravallis: shade, approvals and premium homes (angle: three-market table Green Field Colony Blocks A/B/C plotted homes and builder floors (listing: ~200–1,000 sq yd plots) vs Surajkund Road villas vs farmhouse belt Anangpur/Ankhir/Lakkarpur/Mewla Maharajpur, PLPA land check before quoting farmhouses citing 2022 SC order + ThePrint Aug 2025 241 demolished since June 2025 of 6,793 identified, four papers questions, shade study as the offer incl. winter sun/optimisers/dust/monkey mesh, villa sizing to sanctioned load + honest hybrid, PM Surya Ghar paused 10 Dec 2026 + SUPY ₹19,500/kW up to ₹97,500, Energetica Jun 2026 DHBVN 36,130 vs 1.22 lakh target + loan paperwork hook, mela/lake/hotel negatives + Badarpur/Tughlakabad Delhi exclusions, per-market KPIs; sharper than NIT/Old Faridabad/Neharpar posts) → blog/solar-marketing-surajkund-green-field-colony.html
 - [x] solar leads from justdial and indiamart | Solar | are paid directory leads worth it for NCR installers: how to test, filter and track them (angle: Justdial local homeowner directory vs IndiaMART B2B marketplace table, Justdial Aug 2025 data 173% YoY solar dealer searches + Delhi ~11x, IndiaMART help-page plans Oct 2026 ~₹40k–₹85k/yr with weekly BuyLead quotas + green-tick verification + non-exclusive leads, 60-day test with dedicated number/source tags/5-minute callback/day-30-60 review, five call filters + two BuyLead filters, channel ownership/exclusivity table vs Google/Meta/referrals, listing fixes, DPDP phased rollout, when to drop directories; deeper than LSA-alternatives FAQ) → blog/solar-leads-justdial-indiamart.html
 - [x] solar marketing in greater noida alpha beta gamma sectors | Solar | plotted authority sectors on NPCL: independent homes and RWA outreach (angle: GNIDA plotted Greek-letter sectors vs GN West societies, four-buyer table owner-occupier/multi-floor family/landlord/sector RWA, NPCL net metering ~30-45 days + system capped at sanctioned load per installer guides, UPERC 2026-27 slabs ₹5.50-₹7.00 so solar removes top units, PM Surya Ghar registrations stopped 10 Dec 2026 + 15/45-day archiving + 31 Mar 2027 two-script approach, UPNEDA ₹15,000/kW up to 2 kW, non-promotional RWA bill-reading talk + roof-check desk + no resident lists, sector-name search with property negatives, Alpha II/Jagat Farm market kiosks, five WhatsApp checks, sector KPIs; sharper than solar-installer-marketing-greater-noida) → blog/solar-marketing-greater-noida-alpha-beta-gamma.html
 - [x] solar marketing in tronica city | Solar | Loni-side industrial area in Ghaziabad: small factories, sheds and net billing → blog/solar-marketing-tronica-city.html
