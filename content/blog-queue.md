@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar leads from justdial and indiamart | Solar | are paid directory leads worth it for NCR installers: how to test, filter and track them
 - [ ] solar marketing in surajkund and faridabad green field colony | Solar | villas and farmhouses near the Aravallis: shade, approvals and premium homes
 - [ ] solar marketing for ice plants and water bottling units ncr | Solar | summer-peaking loads that match solar months
 - [ ] solar marketing in najafgarh and dwarka villages | Solar | Delhi village homes and godowns: lal dora papers and BRPL process
@@ -21,6 +20,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
 
 ## Published
+- [x] solar leads from justdial and indiamart | Solar | are paid directory leads worth it for NCR installers: how to test, filter and track them (angle: Justdial local homeowner directory vs IndiaMART B2B marketplace table, Justdial Aug 2025 data 173% YoY solar dealer searches + Delhi ~11x, IndiaMART help-page plans Oct 2026 ~₹40k–₹85k/yr with weekly BuyLead quotas + green-tick verification + non-exclusive leads, 60-day test with dedicated number/source tags/5-minute callback/day-30-60 review, five call filters + two BuyLead filters, channel ownership/exclusivity table vs Google/Meta/referrals, listing fixes, DPDP phased rollout, when to drop directories; deeper than LSA-alternatives FAQ) → blog/solar-leads-justdial-indiamart.html
 - [x] solar marketing in greater noida alpha beta gamma sectors | Solar | plotted authority sectors on NPCL: independent homes and RWA outreach (angle: GNIDA plotted Greek-letter sectors vs GN West societies, four-buyer table owner-occupier/multi-floor family/landlord/sector RWA, NPCL net metering ~30-45 days + system capped at sanctioned load per installer guides, UPERC 2026-27 slabs ₹5.50-₹7.00 so solar removes top units, PM Surya Ghar registrations stopped 10 Dec 2026 + 15/45-day archiving + 31 Mar 2027 two-script approach, UPNEDA ₹15,000/kW up to 2 kW, non-promotional RWA bill-reading talk + roof-check desk + no resident lists, sector-name search with property negatives, Alpha II/Jagat Farm market kiosks, five WhatsApp checks, sector KPIs; sharper than solar-installer-marketing-greater-noida) → blog/solar-marketing-greater-noida-alpha-beta-gamma.html
 - [x] solar marketing in tronica city | Solar | Loni-side industrial area in Ghaziabad: small factories, sheds and net billing → blog/solar-marketing-tronica-city.html
 - [x] solar marketing for textile dyeing units panipat | Solar | process heat vs power: what solar PV can and cannot cut → blog/solar-marketing-textile-dyeing-units-panipat.html
