@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in tronica city | Solar | Loni-side industrial area in Ghaziabad: small factories, sheds and net billing (skipped 18 Dec 2026, 15:47 run: Ghaziabad wholesale markets post already published today) (skipped 18 Dec 2026, 17:47 run: Ghaziabad wholesale markets post already published today) (skipped 19 Dec 2026, 13:47 run: Ghaziabad Crossings Republik post already published today) (skipped 19 Dec 2026, 15:47 run: Ghaziabad Crossings Republik post already published today) (skipped 19 Dec 2026, 17:47 run: Ghaziabad Crossings Republik post already published today)
 - [ ] solar marketing in greater noida alpha beta gamma sectors | Solar | plotted authority sectors on NPCL: independent homes and RWA outreach
 - [ ] solar leads from justdial and indiamart | Solar | are paid directory leads worth it for NCR installers: how to test, filter and track them
 - [ ] solar marketing in surajkund and faridabad green field colony | Solar | villas and farmhouses near the Aravallis: shade, approvals and premium homes
@@ -23,6 +22,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
 
 ## Published
+- [x] solar marketing in tronica city | Solar | Loni-side industrial area in Ghaziabad: small factories, sheds and net billing → blog/solar-marketing-tronica-city.html
 - [x] solar marketing for textile dyeing units panipat | Solar | process heat vs power: what solar PV can and cannot cut → blog/solar-marketing-textile-dyeing-units-panipat.html
 - [x] solar marketing in baghpat and baraut | Solar | western UP towns: homes, jaggery units and farm feeders on PVVNL → blog/solar-marketing-baghpat-baraut.html
 - [x] solar marketing for coworking and small office buildings ncr | Solar | leased floors, landlord approval and weekday-only load (angle: CBRE Q2 2026 flex 45% of NCR ~3.6 msf leasing, 1.6 msf vs 0.3 msf + C&W H1 2026 21,970 NCR seats vs 8,693, four set-up buyer table owner-occupied/landlord common meter/straight-lease coworking/managed revenue-share, meter-map first incl. BYPL FAQ tenant-with-owner-permission + Delhi VNM from 20 Jan 2026, weekday/Saturday sizing + Delhi/DHBVN/UP metering table, landlord kit incl. RESCO + tenant-exit lease clause, cost-per-seat operator pitch with Table Space–CleanMax 2.7 MWp Karnataka group captive Jul 2026 as category proof only, desk-seeker negatives, five form questions, stage KPIs; sharper than bank-branches and commercial posts) → blog/solar-marketing-coworking-small-office-buildings-ncr.html
