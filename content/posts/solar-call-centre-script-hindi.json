@@ -1,0 +1,103 @@
+{
+  "slug": "solar-call-centre-script-hindi",
+  "seo_title": "Solar Company Call Centre Script in Hindi (Hinglish)",
+  "description": "A solar company call centre script in Hindi for Delhi NCR telecallers: opening, five questions, subsidy-pause answers, objections and site visit booking.",
+  "headline": "Solar company call centre script in Hindi: book site visits without overpromising",
+  "card_title": "Solar call centre script in Hindi",
+  "card_text": "Hinglish first-call scripts for NCR solar telecallers: opening, five questions, honest subsidy and price answers, visit booking and TRAI calling rules.",
+  "category": "Solar",
+  "kicker": "Solar marketing",
+  "crumb": "Solar call script in Hindi",
+  "date": "2026-12-21",
+  "llms_section": "Guides",
+  "cover_labels": [
+    "Call connected",
+    "Site visit booked"
+  ],
+  "accent": "#0F9D58",
+  "intro": "<p>A good solar company call centre script in Hindi does one job: it moves a homeowner from \"maine form bhara tha\" to a confirmed site visit. It doesn't close the sale on the phone, and it doesn't make promises your engineer has to take back on the terrace.</p><p>The scripts below are in Hinglish, in Roman letters, because that is how most Delhi NCR telecallers read and speak. They are written for December 2026, when new PM Surya Ghar applications are on hold, so the usual \"₹78,000 subsidy milegi\" opening needs to go. Change the names and areas, then practise them aloud before the first live call.</p>",
+  "sections": [
+    {
+      "id": "s1",
+      "h2": "Before the script: who can you call, and from which number?",
+      "html": "<p>Most calling scripts online skip this part. TRAI's rules on commercial calls apply to solar companies too, so sort these out before you hand anyone a list:</p><ul><li><strong>Don't run sales calling from ordinary mobile numbers.</strong> <a href=\"https://cms.trai.gov.in/sites/default/files/2025-02/PR_No.11of2025.pdf\" rel=\"noopener\" target=\"_blank\">TRAI's February 2025 amendment</a> restricts normal 10-digit numbers for telemarketing and keeps the 140 series for promotional calls. When a sender crosses the violation threshold, the first penalty is a 15-day bar on outgoing services across all its telecom resources.</li><li><strong>Treat an enquiry as fresh for seven days.</strong> <a href=\"https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf\" rel=\"noopener\" target=\"_blank\">TRAI's September 2026 amendment</a> says a business may contact a customer on the basis of an enquiry only for seven days from that enquiry. The enquiry must be in writing or digital, and you must keep a verifiable record of it.</li><li><strong>Declare auto-diallers.</strong> The same amendment asks businesses using auto-dialled, robo or artificial-voice calls to declare them to their telecom provider first.</li><li><strong>Avoid bought lists.</strong> Those people never asked you to call.</li></ul><p>The September changes take effect in stages. Ask your telecom provider which parts apply now, and how your enquiry callbacks should be set up. This is general information, not legal advice.</p>"
+    },
+    {
+      "id": "s2",
+      "h2": "The opening: 20 seconds in Hinglish",
+      "html": "<p>Say who you are, why you're calling and how long it will take. Then stop and let them answer.</p><blockquote><p>\"Namaste, kya meri baat Sharma ji se ho rahi hai? Main Neha bol rahi hoon, [company] se. Aapne aaj Facebook par rooftop solar ke liye form bhara tha. Do minute baat kar sakte hain?\"</p></blockquote><p><strong>If they're busy:</strong> \"Koi baat nahi. Aaj shaam 6 baje call karun ya kal subah 11 baje?\"</p><p><strong>If they don't remember the form:</strong> \"Aapke number se [date] ko [area] ke liye enquiry aayi thi. Agar aapko solar mein interest nahi hai, to main aapka number list se hata deti hoon.\"</p><p>For older homeowners, switch to simpler Hindi: \"solar lagwana\" rather than \"installation\", and \"bijli ka bill\" rather than \"consumption\". If your callers read Devanagari more easily, print the same lines that way: \"नमस्ते, क्या मेरी बात शर्मा जी से हो रही है?\"</p><p>Never open with \"Main PM Surya Ghar se bol raha hoon\" or \"bijli vibhag se\". You are a private company. Say so.</p>"
+    },
+    {
+      "id": "s3",
+      "h2": "Five questions that decide if a visit makes sense",
+      "html": "<p>Ask one question at a time and note the answer before moving on.</p><div class=\"tablewrap\"><table><thead><tr><th>Ask</th><th>What you learn</th><th>If the answer is a problem</th></tr></thead><tbody><tr><td>\"Ghar aapka apna hai, ya rent par hai?\"</td><td>Who can decide</td><td>\"Kya makaan malik se baat ho sakti hai?\"</td></tr><tr><td>\"Chhat sirf aapki hai, ya baaki floors ki bhi?\"</td><td>Roof rights in a builder floor</td><td>Ask for the other owners' consent before sending an engineer</td></tr><tr><td>\"Garmiyon mein bill lagbhag kitna aata hai?\"</td><td>Likely system size</td><td>For a very low bill, say honestly that savings may be small</td></tr><tr><td>\"Bijli ka connection kiske naam par hai?\"</td><td>Paperwork risk</td><td>Note it, because a name change may be needed first</td></tr><tr><td>\"Aap kis area mein hain, aur bill kis company ka aata hai?\"</td><td>Service area and DISCOM</td><td>Politely decline if you don't work there</td></tr></tbody></table></div><p>The last question matters in NCR because the process changes across the border. The bill may come from BRPL, BYPL or Tata Power-DDL in most of Delhi, DHBVN in Gurugram and Faridabad, PVVNL in Noida and Ghaziabad, or NPCL in Greater Noida. A caller who says \"sab jagah same process hai\" will be wrong often. For a longer list, see our <a href=\"solar-lead-qualification-questions.html\">solar lead qualification questions</a>.</p>"
+    },
+    {
+      "id": "s4",
+      "h2": "What to say about the subsidy right now",
+      "html": "<p>On 18 December 2026 the ministry confirmed that <a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351419\" rel=\"noopener\" target=\"_blank\">new PM Surya Ghar applications have been stopped</a> as active applications reached the one crore target. It says any new slots will be announced with a date and time on the national portal. Check pmsuryaghar.gov.in each morning and update this part of the script the day it changes.</p><p><strong>Customer:</strong> \"Subsidy kitni milegi?\"</p><blockquote><p>\"Sir, abhi PM Surya Ghar mein naye application band hain. Sarkar ne kaha hai ki naye slot ki date portal par aayegi. Isliye main aapko subsidy ka vaada nahi karungi. Hum quote bina subsidy ke denge, taaki aap asli kharcha dekh kar faisla karein.\"</p></blockquote><p><strong>If they have already applied:</strong></p><blockquote><p>\"Aapka application number hai? Portal par status dekh lijiye. Agar application active hai, to aage ka step hamare engineer samjha denge.\"</p></blockquote><p>Don't say \"jaldi kariye, scheme khatam ho rahi hai\", and don't take a booking amount to \"reserve\" a subsidy. If someone would rather wait, note it and ask whether they'd like a message when applications reopen.</p>"
+    },
+    {
+      "id": "s5",
+      "h2": "Book the visit, not the sale",
+      "html": "<p>Once the answers fit, explain why the visit helps them and offer two slots:</p><blockquote><p>\"Sahi size aur price chhat dekh kar hi pata chalega. Hamare engineer aakar chhaya, jagah aur meter check karenge. Lagbhag [30–45] minute lagenge, aur visit ka koi charge nahi hai. Kal shaam 5 baje theek rahega ya Shanivaar subah 11 baje?\"</p></blockquote><p>Only say the visit is free if it is, and use your team's real visit time. Then confirm four things:</p><ol><li><strong>Decision-maker:</strong> \"Ghar mein aur kaun faisla karega? Kya wo bhi us samay honge?\"</li><li><strong>Address:</strong> \"WhatsApp par location bhej dijiye.\"</li><li><strong>Bill:</strong> \"Pichhla bijli ka bill ready rakhiye.\"</li><li><strong>Roof access:</strong> \"Chhat ki chaabi aapke paas hai?\"</li></ol><p>Close with: \"Engineer ka naam aur number main abhi WhatsApp kar rahi hoon. Hamari team phone par OTP ya bank details kabhi nahi maangti.\" That last line reassures people who are wary of scam calls. Our guide to <a href=\"get-site-visits-solar-installation.html\">getting more solar site visits</a> covers reminders and no-shows.</p>"
+    },
+    {
+      "id": "s6",
+      "h2": "Hindi answers to six common objections",
+      "html": "<div class=\"tablewrap\"><table><thead><tr><th>They say</th><th>Your caller says</th></tr></thead><tbody><tr><td>\"Price bata do bas.\"</td><td>\"[X] se [Y] ki range hoti hai. Final price chhat, structure aur panel par depend karta hai, isliye visit ke baad likhit quote denge.\"</td></tr><tr><td>\"Bill zero ho jayega?\"</td><td>\"Zero ka vaada nahi kar sakte. Bill kitna kam hoga, ye aapke use, chhat aur system size par hai. Fixed charges bhi aa sakte hain.\"</td></tr><tr><td>\"Light jaane par chalega?\"</td><td>\"Normal on-grid system light jaane par band ho jata hai. Backup chahiye to battery wala hybrid system dekhna hoga.\"</td></tr><tr><td>\"Doosri company sasta de rahi hai.\"</td><td>\"Zaroor compare kijiye. Panel ka brand, structure, warranty aur net metering ka kaam quote mein likha hai ya nahi, ye dekh lijiye.\"</td></tr><tr><td>\"Ghar mein baat karke bataunga.\"</td><td>\"Bilkul. Main WhatsApp par details bhej deti hoon. Kya parson shaam call karun?\"</td></tr><tr><td>\"Mujhe call mat karo.\"</td><td>\"Ji, maaf kijiye. Aapka number abhi hata rahi hoon.\" Then remove it.</td></tr></tbody></table></div><p>Fill the price range with your own current figures. If the range depends on something the caller doesn't know, let the engineer answer.</p>"
+    },
+    {
+      "id": "s7",
+      "h2": "Lines to ban from your solar call centre script in Hindi",
+      "html": "<ul><li>\"Free solar\" or \"muft mein lagega\"</li><li>\"Subsidy guaranteed hai\"</li><li>\"Zindagi bhar bill zero\"</li><li>\"Aaj hi last date hai\", unless an official notice says so</li><li>\"Hum sarkar ki taraf se hain\"</li><li>\"Net metering ho jayegi, tension mat lo\", because the DISCOM approves it, not you</li></ul><p>Print this list and keep it beside every phone. Your ads should follow it too, since callers inherit whatever the ad promised. Our post on <a href=\"hindi-ads-for-solar-companies.html\">Hindi ads for solar companies</a> has honest copy to match.</p>"
+    },
+    {
+      "id": "s8",
+      "h2": "Train callers and score the right numbers",
+      "html": "<p>Give new callers two days of role play, with one person acting as a hurried homeowner in Rohini or a sceptical shop owner in Ghaziabad. After that, review five calls per caller each week. If you record calls, tell people at the start. Score each call on five yes-or-no points: introduced the company clearly, asked all five questions, gave the current subsidy line, avoided banned lines, and offered two slots.</p><p>Track these weekly:</p><ul><li><strong>Connect rate:</strong> calls answered out of leads called.</li><li><strong>Visits booked</strong> out of qualified conversations.</li><li><strong>Visits completed</strong> out of visits booked. A caller with many bookings and few completed visits is probably pushing too hard.</li><li><strong>Surprises on site:</strong> visits where the engineer found a tenant, a shared roof or a wrong expectation.</li></ul><p>Pay incentives on completed, qualified visits rather than bookings. For context, our solar clients typically get 20–30 leads a day and 5–10 site visits a week at scale, so one well-trained caller can make a visible difference. If you want the ads, form and calling script planned together, talk to our <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> or see our <a href=\"../solar-portfolio.html\">solar case studies</a>.</p>"
+    }
+  ],
+  "faqs": [
+    [
+      "What should a solar telecaller say first in Hindi?",
+      "Give your name, company and the reason for the call: \"Namaste, main Neha bol rahi hoon, [company] se. Aapne rooftop solar ke liye form bhara tha. Do minute baat kar sakte hain?\" Asking for time politely works better than starting with an offer."
+    ],
+    [
+      "Should a solar calling script be in Hindi or Hinglish?",
+      "For most Delhi NCR homeowners, Hinglish is the natural choice. Use simpler Hindi for older homeowners and nearby towns, and switch to English if the customer does. Follow the language the customer answers in."
+    ],
+    [
+      "Can telecallers promise the PM Surya Ghar subsidy?",
+      "No. As of 18 December 2026 the ministry has stopped taking new applications, and any new slots will be announced on the national portal. Quote the full price without subsidy and check pmsuryaghar.gov.in before each calling day."
+    ],
+    [
+      "Can a solar company make sales calls from a normal mobile number?",
+      "TRAI restricts ordinary 10-digit numbers for telemarketing, and promotional calls belong on the 140 series after registration. Ask your telecom provider how to handle callbacks to people who sent you an enquiry."
+    ],
+    [
+      "How many questions should the first solar call include?",
+      "Five are usually enough: ownership, roof rights, summer bill, connection name, and area with DISCOM. Leave technical questions about shade, load and wiring for the engineer's visit."
+    ]
+  ],
+  "related": [
+    [
+      "solar-marketing-agency-delhi-ncr.html",
+      "Service",
+      "Solar marketing agency"
+    ],
+    [
+      "blog/solar-crm-lead-follow-up.html",
+      "Guide",
+      "Solar CRM and lead follow-up"
+    ],
+    [
+      "blog/get-site-visits-solar-installation.html",
+      "Guide",
+      "Get more solar site visits"
+    ]
+  ],
+  "cta_h2": "Want solar leads your callers can actually book?",
+  "cta_p": "Book a free call. We'll review your ads, lead form and first-call script, and share a 90-day plan for more qualified site visits.",
+  "wa_text": "Hi Performance and Pixel, I read your Hindi call script for solar companies and I'd like a free review of my solar leads and calling process."
+}

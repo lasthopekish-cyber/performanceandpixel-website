@@ -8,8 +8,7 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in mundka and nangloi | Solar | West Delhi godowns and workshops: long sheds, rented space and Tata Power-DDL or BRPL checks
-- [ ] solar company call centre script hindi | Solar | first-call scripts for NCR telecallers that book site visits without overpromising
+- [ ] solar marketing in mundka and nangloi | Solar | West Delhi godowns and workshops: long sheds, rented space and Tata Power-DDL or BRPL checks (skipped 21 Dec 2026: Delhi post for Najafgarh already published that day; take next day)
 - [ ] solar marketing in greater kailash and cr park | Solar | South Delhi builder floors: four owners, one terrace and consent papers
 - [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
 - [ ] solar marketing in lajpat nagar and defence colony | Solar | South-Central Delhi builder floors and market shops: BRPL, terrace rights and premium homes
@@ -34,6 +33,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar festive season offers ncr | Solar | Diwali and Navratri promotions that stay accurate on prices, subsidy and timelines
 
 ## Published
+- [x] solar company call centre script hindi | Solar | first-call scripts for NCR telecallers that book site visits without overpromising (angle: Hinglish line-by-line first-call script, TRAI 140-series + 7-day enquiry window, PM Surya Ghar pause answers, five questions with DISCOM check, objection table, banned lines, caller scorecard; sharper than solar-crm-lead-follow-up) → blog/solar-call-centre-script-hindi.html
 - [x] solar marketing in vasundhara and kaushambi | Solar | Ghaziabad housing-board flats and builder floors: roof rights and PVVNL process (angle: roof papers and written consent first, 14-property inspection order reported Dec 2026, UP Apartment Act common roofs, three-floor terrace split, no UP virtual net metering found, PM Surya Ghar pause scripts; sharper than indirapuram-vaishali post) → blog/solar-marketing-vasundhara-kaushambi.html
 - [x] solar marketing in noida sector 18 and atta market | Solar | commercial market buildings: shared roofs, signage and net billing (angle: weekly-off + net billing worked example, multi-roof landlords, signboard survey, subsidy-pause wording) → blog/solar-marketing-noida-sector-18-atta-market.html
 - [x] solar pergola and elevated structure marketing | Solar | selling usable-terrace designs to NCR homeowners: photos, pricing and structural safety (angle: three-design table, photo shot list, structure as its own price line + two-option quote, Delhi UBBL / UP Oct 2026 model regs 4.5 m / Haryana height-rule table, pergola vs solar structure wording, IS 875 safety page, PM Surya Ghar pause wording) → blog/solar-pergola-elevated-structure-marketing.html
