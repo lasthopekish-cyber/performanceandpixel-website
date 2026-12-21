@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in vasundhara and kaushambi | Solar | Ghaziabad housing-board flats and builder floors: roof rights and PVVNL process
 - [ ] solar marketing in mundka and nangloi | Solar | West Delhi godowns and workshops: long sheds, rented space and Tata Power-DDL or BRPL checks
 - [ ] solar company call centre script hindi | Solar | first-call scripts for NCR telecallers that book site visits without overpromising
 - [ ] solar marketing in greater kailash and cr park | Solar | South Delhi builder floors: four owners, one terrace and consent papers
@@ -35,6 +34,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar festive season offers ncr | Solar | Diwali and Navratri promotions that stay accurate on prices, subsidy and timelines
 
 ## Published
+- [x] solar marketing in vasundhara and kaushambi | Solar | Ghaziabad housing-board flats and builder floors: roof rights and PVVNL process (angle: roof papers and written consent first, 14-property inspection order reported Dec 2026, UP Apartment Act common roofs, three-floor terrace split, no UP virtual net metering found, PM Surya Ghar pause scripts; sharper than indirapuram-vaishali post) → blog/solar-marketing-vasundhara-kaushambi.html
 - [x] solar marketing in noida sector 18 and atta market | Solar | commercial market buildings: shared roofs, signage and net billing (angle: weekly-off + net billing worked example, multi-roof landlords, signboard survey, subsidy-pause wording) → blog/solar-marketing-noida-sector-18-atta-market.html
 - [x] solar pergola and elevated structure marketing | Solar | selling usable-terrace designs to NCR homeowners: photos, pricing and structural safety (angle: three-design table, photo shot list, structure as its own price line + two-option quote, Delhi UBBL / UP Oct 2026 model regs 4.5 m / Haryana height-rule table, pergola vs solar structure wording, IS 875 safety page, PM Surya Ghar pause wording) → blog/solar-pergola-elevated-structure-marketing.html
 - [x] solar marketing in najafgarh and dwarka villages | Solar | Delhi village homes and godowns: lal dora papers and BRPL process (angle: four-buyer table village home/colony home/godown/farmhouse, polite lal dora paper check + SVAMITVA 31-village Apr 2026 report without naming villages, BRPL Dec 2024 net-metering form declarations as qualification script incl. bill-name mismatch, PM Surya Ghar paused 10 Dec 2026 two-script approach + Delhi top-up ₹26,000/kW cap ₹78,000 tied to central scheme, godown land-pooling/lease/roof order, chaupal demos, Haryana border exclusion, paperwork KPIs; sharper than dwarka-delhi and uttam-nagar posts) → blog/solar-marketing-najafgarh-dwarka-villages.html
