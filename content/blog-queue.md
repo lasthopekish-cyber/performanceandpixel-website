@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in greater kailash and cr park | Solar | South Delhi builder floors: four owners, one terrace and consent papers
 - [ ] solar installer recruitment and training content marketing | Solar | using team and safety content to win trust and hire installers in NCR
 - [ ] solar marketing in lajpat nagar and defence colony | Solar | South-Central Delhi builder floors and market shops: BRPL, terrace rights and premium homes
 - [ ] solar marketing in karol bagh and patel nagar | Solar | Central-West Delhi mixed-use buildings: shops below, homes above and two-meter quotes
@@ -32,6 +31,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar festive season offers ncr | Solar | Diwali and Navratri promotions that stay accurate on prices, subsidy and timelines
 
 ## Published
+- [x] solar marketing in greater kailash and cr park | Solar | South Delhi builder floors: four owners, one terrace and consent papers → blog/solar-marketing-greater-kailash-cr-park.html
 - [x] solar marketing in mundka and nangloi | Solar | West Delhi godowns and workshops: long sheds, rented space and Tata Power-DDL or BRPL checks (angle: three-property table godown/workshop/colony home along Rohtak Road Green Line, lease-years-left offer table incl. dismantle-reinstall clause and landlord-owned option, BRPL Mundka/Nangloi divisions bill check with Tikri/Bahadurgarh exclusion + name/category/sanctioned load/12 months, group & virtual net metering under DERC, shed roof survey offer (structure, leaks, fire/DC safety, dust), PM Surya Ghar registrations stopped Dec 2026 + Delhi policy 2023 C&I GBI ₹1/kWh first 200 MW, locality search + association talks, survey/signature KPIs; sharper than najafgarh, narela-bawana and warehouses posts) → blog/solar-marketing-mundka-nangloi.html
 - [x] solar company call centre script hindi | Solar | first-call scripts for NCR telecallers that book site visits without overpromising (angle: Hinglish line-by-line first-call script, TRAI 140-series + 7-day enquiry window, PM Surya Ghar pause answers, five questions with DISCOM check, objection table, banned lines, caller scorecard; sharper than solar-crm-lead-follow-up) → blog/solar-call-centre-script-hindi.html
 - [x] solar marketing in vasundhara and kaushambi | Solar | Ghaziabad housing-board flats and builder floors: roof rights and PVVNL process (angle: roof papers and written consent first, 14-property inspection order reported Dec 2026, UP Apartment Act common roofs, three-floor terrace split, no UP virtual net metering found, PM Surya Ghar pause scripts; sharper than indirapuram-vaishali post) → blog/solar-marketing-vasundhara-kaushambi.html
