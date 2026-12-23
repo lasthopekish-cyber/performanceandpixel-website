@@ -1,0 +1,89 @@
+{
+ "slug": "meta-ads-account-structure-d2c",
+ "seo_title": "Meta Ads Account Structure for D2C Brands in India",
+ "description": "A simple Meta ads account structure for D2C brands in India: Advantage+ sales campaigns, how many ad sets your budget supports and the creative volume to test.",
+ "headline": "Meta ads account structure for D2C brands in India: Advantage+, ad sets and creative volume",
+ "card_title": "Meta ads account structure for D2C brands",
+ "card_text": "How many campaigns and ad sets your budget can feed, when to use Advantage+ sales, and how many new ads to test each week.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "Meta account structure",
+ "date": "2026-12-23",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "New order",
+  "Winning creative"
+ ],
+ "accent": "#7A5CFF",
+ "intro": "<p>Most <strong>Meta ads for D2C brands in India</strong> do not fail because of bad targeting. They fail because the account is split into too many campaigns and ad sets, each with too little budget to learn, while the same handful of creatives runs for months. Getting the <strong>Meta ads account structure for D2C brands</strong> right fixes both problems.</p><p>This guide covers how Advantage+ sales campaigns changed the setup, how to work out how many ad sets your budget can support, and how much creative you need to keep results steady. It builds on our broader <a href=\"d2c-brand-meta-ads-playbook.html\">D2C Meta ads playbook</a>, which covers break-even ROAS, COD and retention.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "What changed with Advantage+ sales campaigns",
+   "html": "<p>In 2025 Meta replaced Advantage+ shopping campaigns with a single Advantage+ campaign experience for sales, leads and app promotion. When you create a sales campaign, Advantage+ stays on as long as you keep three settings broad: Advantage+ campaign budget, Advantage+ audience and Advantage+ placements. Narrow any of them significantly and the campaign becomes a manual one, as explained in this guide by <a href=\"https://www.jonloomer.com/advantage-plus-campaign/\" rel=\"nofollow noopener\" target=\"_blank\">Jon Loomer</a>.</p><p>For D2C brands the practical changes were:</p><ul><li><strong>Ad sets are back.</strong> You can run more than one ad set inside an Advantage+ sales campaign.</li><li><strong>Exclusions are possible.</strong> You can exclude custom audiences, such as recent buyers, and add audience suggestions.</li><li><strong>The existing-customer budget cap is gone</strong>, so you control new versus returning buyers through exclusions and separate campaigns.</li><li><strong>Ads per ad set are capped at 50</strong>, down from the 150 creative combinations Advantage+ shopping allowed.</li></ul><p>Meta's interface keeps changing, so check the current options in Ads Manager before you rebuild an account.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "How many ad sets can your budget support?",
+   "html": "<p>Meta's delivery system needs enough purchases per ad set to learn. In an October 2026 post reported by <a href=\"https://ppc.land/meta-says-ad-sets-under-50-weekly-conversions-cost-28-more-per-purchase/\" rel=\"nofollow noopener\" target=\"_blank\">PPC Land</a>, Meta said ad sets under roughly 50 conversions a week ran about 28% more expensive per purchase in its analysis, and gave a simple formula: total weekly budget ÷ (cost per result × 50) = the most ad sets your budget can support. Meta did not publish its method, so treat the figure as directional, but the logic matches what most D2C accounts see.</p><div class=\"tablewrap\"><table><thead><tr><th>Weekly budget</th><th>Cost per purchase</th><th>Purchases per week</th><th>Ad sets it supports</th></tr></thead><tbody><tr><td>₹70,000</td><td>₹700</td><td>100</td><td>2</td></tr><tr><td>₹1,40,000</td><td>₹700</td><td>200</td><td>4</td></tr><tr><td>₹1,40,000</td><td>₹1,400</td><td>100</td><td>2</td></tr><tr><td>₹3,50,000</td><td>₹700</td><td>500</td><td>10</td></tr></tbody></table></div><p><em>Illustrative numbers.</em> If you spend ₹2 lakh a month with a ₹900 cost per purchase, you can feed about one ad set properly. Splitting that budget across six interest-based ad sets means none of them ever learns.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "A simple Meta ads account structure for D2C brands",
+   "html": "<p>For most Indian D2C brands spending ₹1 lakh to ₹20 lakh a month, three campaigns are enough:</p><div class=\"tablewrap\"><table><thead><tr><th>Campaign</th><th>Purpose</th><th>Setup</th><th>Share of budget</th></tr></thead><tbody><tr><td>1. Scale (Advantage+ sales)</td><td>Find new buyers with proven creatives</td><td>Broad audience, past buyers excluded, winning ads only</td><td>60–75%</td></tr><tr><td>2. Testing</td><td>Find new winning creatives and offers</td><td>Manual sales campaign, one ad set per concept or batch, fixed budget</td><td>15–25%</td></tr><tr><td>3. Retention and remarketing</td><td>Bring back cart abandoners and past buyers</td><td>Custom audiences, catalogue ads, reorder offers</td><td>5–15%</td></tr></tbody></table></div><p>The split is a starting point; shift it based on your margins and repeat purchase rate. Graduate creatives from testing to scale when they beat your break-even cost per purchase for at least a week. If you do not know that number yet, our guide to <a href=\"d2c-roas-mer-contribution-margin.html\">ROAS, MER and contribution margin</a> shows how to work it out.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Creative volume: how many ads to test",
+   "html": "<p>With broad audiences, the creative does most of the targeting. Different hooks, faces and formats reach different buyers. Meta's own help guidance on ad volume suggests six or fewer creatives per ad set, because there is little extra benefit beyond that, so more ads do not help unless they are genuinely different.</p><ul><li><strong>Test concepts, not tiny edits.</strong> A founder story, a UGC review, a demo, a comparison and a static offer are five concepts. Five colour versions of one static are one concept.</li><li><strong>Volume by spend.</strong> As a rule of thumb, brands spending up to ₹5 lakh a month can test 4 to 8 new concepts a month; larger accounts need several new concepts a week to fight fatigue.</li><li><strong>Give each batch a fair read.</strong> Judge a test on cost per purchase and hook rate after it has had enough spend to buy a few orders, not after one day.</li><li><strong>Kill and refresh.</strong> When a scale-campaign winner's cost per purchase rises for a week while frequency climbs, bring in the next winner from testing.</li></ul><p>AI-assisted editing makes variations of a winning hook quick to produce, but the original idea still has to come from your buyer's real questions.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Tracking comes before structure",
+   "html": "<p>No structure works if Meta cannot see your purchases. Before you rebuild the account, check that the pixel and Conversions API both send purchase events with the order value, that duplicate events are removed, and that COD orders are handled consistently. Many Indian brands send the purchase event at checkout for COD orders and then see Meta optimise towards buyers who later refuse delivery. Compare Meta-reported purchases with your Shopify or backend orders every week; a big gap means the structure is learning from bad data.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Mistakes that break D2C Meta accounts",
+   "html": "<ul><li><strong>One campaign per product</strong> with tiny budgets, none of which exits learning.</li><li><strong>Editing daily.</strong> Every big change to budget, audience or creative can reset learning. Make changes in planned weekly batches.</li><li><strong>Scaling budgets in huge jumps</strong> instead of steady increases while watching cost per purchase.</li><li><strong>Not excluding recent buyers</strong> from prospecting, so you pay to reach people who would have reordered anyway.</li><li><strong>Judging on platform ROAS alone</strong> instead of total revenue against total marketing spend.</li></ul><p>We have used this kind of simple structure across D2C accounts, including Biogetica's campaigns for the US and Canada. If you want us to audit your account, our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency</a> team starts with tracking and structure before adding spend.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "How many campaigns should a D2C brand run on Meta?",
+   "Most brands need only three: a scale campaign for proven creatives, a testing campaign for new ones and a retention campaign for past visitors and buyers. Add more only when budget supports around 50 purchases a week per ad set."
+  ],
+  [
+   "Are Advantage+ sales campaigns good for D2C brands in India?",
+   "They usually work well for scaling once tracking is accurate and you have proven creatives, because they use broad audiences and Meta's automation. Keep a separate manual campaign for structured creative tests."
+  ],
+  [
+   "How many ads should be in one Meta ad set?",
+   "Meta allows up to 50 ads per ad set but its guidance suggests six or fewer, since extra ads add little. Use fewer, clearly different concepts rather than many small variations."
+  ],
+  [
+   "What budget do I need to run Meta ads for a D2C brand?",
+   "Work it out from your cost per purchase. Meta's rule of thumb is about 50 conversions a week per ad set, so weekly budget divided by cost per purchase times 50 tells you how many ad sets you can support."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/d2c-brand-meta-ads-playbook.html",
+   "Guide",
+   "The D2C Meta ads playbook"
+  ],
+  [
+   "blog/d2c-roas-mer-contribution-margin.html",
+   "Guide",
+   "ROAS, MER and contribution margin"
+  ]
+ ],
+ "cta_h2": "Is your Meta account built to scale?",
+ "cta_p": "Share your store and monthly ad spend. We'll send a free review of your account structure, tracking and creative pipeline.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on Meta ads account structure for D2C brands and I'd like a free account review."
+}
