@@ -1,0 +1,103 @@
+{
+  "slug": "solar-call-tracking-setup-installers",
+  "seo_title": "Solar Call Tracking Setup for Installers in Delhi NCR",
+  "description": "Solar call tracking setup for installers: track calls and WhatsApp clicks back to each ad, then judge Google and Meta by cost per site visit, not cost per lead.",
+  "headline": "Solar call tracking setup for installers: from ad click to site visit",
+  "card_title": "Solar call tracking setup for installers",
+  "card_text": "How NCR solar installers can trace every call and WhatsApp chat back to the ad that caused it, and judge campaigns by cost per site visit instead of cost per lead.",
+  "category": "Solar",
+  "kicker": "Solar marketing",
+  "crumb": "Solar call tracking",
+  "date": "2026-12-23",
+  "llms_section": "Guides",
+  "cover_labels": [
+    "Call traced to ad",
+    "Site visit booked"
+  ],
+  "accent": "#0E9F6E",
+  "intro": "<p>Ask most rooftop solar installers in Delhi NCR which campaign booked last month's site visits and you'll hear a guess. Forms are easy to count, but a large share of solar buyers never fill one. They tap the call button, message on WhatsApp or ring the number they saw on a Google Business Profile. A proper solar call tracking setup for installers ties each of those calls and chats back to the ad, keyword or post that caused it, so you can see what a site visit really costs on each channel.</p><p>This guide covers the setup we use when we audit solar accounts: what to track, which tools fit an Indian installer's budget, how to record outcomes in a sheet or CRM, and how to send those outcomes back to Google and Meta so their bidding learns from site visits instead of cheap clicks. Platform features change often, so check the current help pages before you switch anything on.</p>",
+  "sections": [
+    {
+      "id": "s1",
+      "h2": "Why form-only tracking misleads solar installers",
+      "html": "<p>If your reports only count form submissions, three things go wrong at once:</p><ul><li><strong>You undercount the best channel.</strong> People searching \"solar installer near me\" or \"5 kw solar price noida\" are often ready to talk. They call from the ad or the Maps listing, and that enquiry never shows up as a form lead.</li><li><strong>You overrate cheap leads.</strong> A Meta instant form can show a low cost per lead while half the numbers belong to tenants or people outside your service area. Without outcomes attached, the cheapest campaign looks like the best one.</li><li><strong>The platforms learn the wrong lesson.</strong> Google and Meta optimise for whatever you tell them is a conversion. Tell them a form fill is success and they will find more form fillers, not more homeowners who book a survey.</li></ul><p>The fix is not a fancy tool. It's agreeing on one chain of events, enquiry to connected call to site visit booked to order, and tracking every enquiry through it, whatever door it came in by.</p>"
+    },
+    {
+      "id": "s2",
+      "h2": "What a solar call tracking setup should capture",
+      "html": "<p>Before choosing tools, decide what you need to see. For a rooftop solar business in NCR this is usually enough:</p><div class=\"tablewrap\"><table><thead><tr><th>Enquiry type</th><th>How to trace the source</th><th>What to record</th></tr></thead><tbody><tr><td>Call from a Google ad</td><td>Call asset with Google's call reporting, or a tracking number on the ad</td><td>Campaign, keyword, call length, answered or missed</td></tr><tr><td>Call from your website</td><td>Click-to-call event in Google Analytics 4 or Tag Manager, or a different number per traffic source</td><td>Page, traffic source, call length</td></tr><tr><td>Call from Google Business Profile</td><td>A dedicated number on the profile, or UTM tags on the website link</td><td>Profile calls as their own source</td></tr><tr><td>WhatsApp chat from a click-to-WhatsApp ad</td><td>Ad referral data passed into your WhatsApp Business Platform tool</td><td>Ad and campaign, first message, qualified or not</td></tr><tr><td>WhatsApp click from the website</td><td>Click event plus a prefilled message that names the page, e.g. \"Hi, I saw your Dwarka solar page\"</td><td>Page and source</td></tr></tbody></table></div><p>Every row ends in the same place: a line in your lead sheet or CRM with the source, the locality, whether the person owns the roof, and what happened next.</p>"
+    },
+    {
+      "id": "s3",
+      "h2": "Tracking calls from Google Ads and your website",
+      "html": "<p>Google's call reporting uses Google forwarding numbers on call assets, and India is on Google's list of supported countries. Google's help page notes one India-specific limit: on some calls the caller ID shows a Google number instead of the customer's own, so your team may not always see who called. Plan for that by asking every caller for their WhatsApp number early in the call.</p><p>Set the call conversion to count only calls above a length you choose. For solar, a 10-second call is rarely a real enquiry; many installers start around 60–90 seconds and adjust after listening to a sample of calls. Our guide to <a href=\"google-ads-for-solar-companies.html\">Google Ads for solar companies</a> covers the campaign structure this sits inside.</p><p>For calls from the website, you have two options:</p><ol><li><strong>Click-to-call events.</strong> Tag every tel: link in Google Tag Manager and send a GA4 event. It's free, but it counts taps, not completed calls.</li><li><strong>Dynamic or source-level numbers.</strong> A call tracking provider shows a different virtual number to visitors from Google Ads, Meta, organic search and your profile, and logs which number rang. Indian cloud telephony providers such as MyOperator, Exotel and Knowlarity sell virtual numbers with IVR, call recording and missed-call alerts. Compare current plans yourself; pricing and features change.</li></ol><p>For most small installers, one tracking number per major source (Google Ads, Meta, website organic, Google Business Profile, offline print) gives most of the insight without the cost of per-visitor dynamic numbers.</p>"
+    },
+    {
+      "id": "s4",
+      "h2": "Tracking WhatsApp enquiries back to the ad",
+      "html": "<p>In NCR, WhatsApp often beats calls for solar enquiries, especially from working homeowners who message after office hours. If your team uses the free WhatsApp Business app, you lose the link between chat and ad the moment the message lands. Two practical fixes:</p><ul><li><strong>Prefilled messages per ad or page.</strong> Use a different opening message for each campaign or landing page, such as \"Hi, I want a solar quote for my Gurugram house\". When the chat arrives, your team tags the source from the first line. It's manual, but it works from day one.</li><li><strong>WhatsApp Business Platform with ad referral data.</strong> When someone starts a chat from a click-to-WhatsApp ad, the platform passes a referral object that includes a click ID (Meta calls it ctwa_clid). A platform partner or CRM can store it with the conversation and later report a qualified lead or a purchase back to Meta through the Conversions API for business messaging. Meta's documentation lists events such as LeadSubmitted, QualifiedLead and Purchase.</li></ul><p>Our guide to <a href=\"whatsapp-marketing-for-solar-companies.html\">WhatsApp marketing for solar companies</a> covers auto-replies and follow-up once the chat is in.</p>"
+    },
+    {
+      "id": "s5",
+      "h2": "Record outcomes so cost per site visit is real",
+      "html": "<p>Tracking the source is half the job. The other half is recording what happened. Your sheet or CRM needs these columns, filled in the same day:</p><ol><li>Date and time of enquiry</li><li>Source and campaign (from the tracking number, GA4, referral data or the prefilled message)</li><li>Locality and DISCOM area, such as BSES Rajdhani, TPDDL, DHBVN, PVVNL or NPCL</li><li>Roof owner? (yes, no, family member)</li><li>Connected within 15 minutes? (yes or no)</li><li>Site visit booked and date</li><li>Quote sent, order won and system size</li></ol><p>With that in place, the useful numbers fall out of a simple pivot table: cost per connected call, cost per site visit and cost per order for each source. A channel with a higher cost per lead often wins on cost per site visit because its enquiries are real homeowners. Our breakdown of <a href=\"cost-per-lead-solar-ads-india.html\">cost per lead for solar ads in India</a> explains how to read those numbers, and the <a href=\"solar-crm-lead-follow-up.html\">solar CRM and follow-up guide</a> covers the callback rhythm that keeps the connected rate high.</p>"
+    },
+    {
+      "id": "s6",
+      "h2": "Send site visits back to Google and Meta",
+      "html": "<p>Once outcomes are recorded, feed them back so the ad platforms optimise for what you actually want:</p><ul><li><strong>Google Ads:</strong> enhanced conversions for leads matches hashed email or phone numbers from your leads with Google's data, and you can mark which leads became site visits or orders. Google has been moving offline conversion uploads to its Data Manager, and new developer access through the Google Ads API was closed in June 2026, so use the upload options shown in your account or your CRM's built-in Google integration rather than building a custom API link.</li><li><strong>Meta:</strong> the Conversions API (or your CRM's Meta integration) can send \"qualified lead\" and \"site visit booked\" events for form leads, and the business messaging version does the same for WhatsApp chats. Meta does not deduplicate these for you, so send each outcome once.</li></ul><p>Start by sending one deeper event, usually site visit booked, and keep reporting the lead count alongside it while the platforms gather enough data.</p><p>This is the same measurement setup we put in place as a <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> for installers across NCR, and you can see how it fits into full campaigns in our <a href=\"../solar-portfolio.html\">solar case studies</a>.</p>"
+    },
+    {
+      "id": "s7",
+      "h2": "Call recording, consent and common mistakes",
+      "html": "<p>Recorded calls are the fastest way to coach telecallers, but tell callers when calls are recorded, through an IVR line or at the start of the call, and keep recordings only as long as you need them. India's Digital Personal Data Protection Rules were notified in November 2025 with a phased rollout, so check what applies to your business now and ask your legal adviser if you're unsure.</p><p>Mistakes we see most often in solar accounts:</p><ul><li>Counting every call as a conversion, including two-second hang-ups and existing customers asking about service.</li><li>Putting the same mobile number on ads, website, profile and pamphlets, so every source looks identical.</li><li>Changing the profile phone number without updating it across directories, which can hurt local search consistency. Add tracking numbers carefully and keep your main number listed.</li><li>Tracking perfectly but never filling the outcome columns, so the data stops at \"lead\".</li><li>Judging a campaign after a week. Solar decisions take time; review cost per site visit over 30–60 days.</li></ul>"
+    }
+  ],
+  "faqs": [
+    [
+      "What is call tracking for solar companies?",
+      "It's a way of linking each phone call or WhatsApp enquiry to the ad, keyword, page or listing that produced it, usually with tracking numbers, call reporting in Google Ads and source tags in your CRM. It lets installers compare channels by cost per site visit instead of guessing."
+    ],
+    [
+      "Does Google Ads call tracking work in India?",
+      "Yes. Google lists India among the countries where Google forwarding numbers and call reporting are available. Google notes that on some Indian calls the caller ID shows a Google number, so ask callers for their WhatsApp number during the call."
+    ],
+    [
+      "How do I know which Facebook ad a WhatsApp lead came from?",
+      "The simplest way is a different prefilled message per ad. For automatic tracking, use a WhatsApp Business Platform tool that captures the click-to-WhatsApp referral data and stores it with each conversation."
+    ],
+    [
+      "Is a call tracking tool worth it for a small solar installer?",
+      "If you spend on more than one channel, usually yes. Even three or four virtual numbers, one each for Google Ads, Meta, Google Business Profile and offline print, show which source books site visits. Compare current provider plans before you commit."
+    ],
+    [
+      "What call length should count as a solar lead?",
+      "There's no fixed rule. Many installers start by counting calls above 60–90 seconds, then listen to a sample of calls and adjust the threshold so it matches real enquiries."
+    ]
+  ],
+  "related": [
+    [
+      "solar-marketing-agency-delhi-ncr.html",
+      "Service",
+      "Solar marketing agency"
+    ],
+    [
+      "blog/google-ads-for-solar-companies.html",
+      "Guide",
+      "Google Ads for solar companies"
+    ],
+    [
+      "blog/whatsapp-marketing-for-solar-companies.html",
+      "Guide",
+      "WhatsApp marketing for solar companies"
+    ],
+    [
+      "blog/cost-per-lead-solar-ads-india.html",
+      "Guide",
+      "Cost per lead for solar ads in India"
+    ]
+  ],
+  "cta_h2": "Not sure which campaign books your site visits?",
+  "cta_p": "Book a free call. We'll review how you track calls and WhatsApp enquiries today and share a 90-day plan to judge every channel by cost per site visit.",
+  "wa_text": "Hi Performance and Pixel, I read your guide on solar call tracking and I'd like a free review of how we track calls and WhatsApp leads."
+}
