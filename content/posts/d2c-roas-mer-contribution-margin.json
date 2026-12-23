@@ -1,0 +1,94 @@
+{
+ "slug": "d2c-roas-mer-contribution-margin",
+ "seo_title": "D2C ROAS, MER and Contribution Margin Explained",
+ "description": "How D2C brands in India should measure Meta and Google ads: ROAS, MER, break-even ROAS and contribution margin, with a worked ₹1,000 order example.",
+ "headline": "ROAS, MER and contribution margin: how D2C brands should measure ads",
+ "card_title": "D2C ROAS, MER and contribution margin explained",
+ "card_text": "A worked ₹1,000 order example that shows why a 3x ROAS can still lose money, and the three numbers to track every week.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "ROAS, MER and margin",
+ "date": "2026-12-23",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Margin positive",
+  "Order shipped"
+ ],
+ "accent": "#3DDC97",
+ "intro": "<p>Every D2C founder has seen a dashboard with a healthy <strong>ROAS</strong> and a bank account that disagrees. The gap usually comes from measuring ads with one number when profit needs three: ROAS, MER and contribution margin.</p><p>This guide explains each one in plain language, shows a worked example on a ₹1,000 order, and gives you a weekly routine to check whether your Meta and Google spend is actually making money. It is written for D2C brands in Delhi NCR and across India, but the maths works anywhere.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "ROAS: useful, but it counts its own sales",
+   "html": "<p><strong>ROAS (return on ad spend) = revenue attributed to ads ÷ ad spend.</strong> If you spent ₹10,000 on Meta and Meta reports ₹30,000 of purchases, ROAS is 3x.</p><p>Two problems. First, Meta, Google and every other platform each claim credit for the same order when a buyer saw ads on more than one. Add their reported revenue together and you will often get more than your store actually sold. Second, ROAS ignores costs. Revenue is not profit.</p><p>Use ROAS to compare campaigns and ads inside one platform. Do not use it alone to decide whether the business is healthy.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "MER: the blended view of all marketing",
+   "html": "<p><strong>MER (marketing efficiency ratio) = total store revenue ÷ total marketing spend.</strong> It does not care which platform claims the order. If your store did ₹6 lakh in a month and you spent ₹2 lakh across Meta, Google, influencers and tools, MER is 3.</p><p>MER is honest because it uses your real revenue. It is also blunt: it will not tell you which ad worked. That is why you need both. Platform ROAS tells you where to move budget; MER tells you whether the total is working.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Contribution margin: what you keep from each order",
+   "html": "<p><strong>Contribution margin = revenue − product cost − shipping and packing − payment, COD and return costs − ad spend.</strong> It is the money left to pay salaries, rent and, eventually, profit.</p><p>Here is a worked example on a ₹1,000 order. Your numbers will be different, so swap in your own.</p><div class=\"tablewrap\"><table><thead><tr><th>Cost line</th><th>Amount</th><th>Running total left</th></tr></thead><tbody><tr><td>Order value</td><td>₹1,000</td><td>₹1,000</td></tr><tr><td>Product cost</td><td>−₹300</td><td>₹700</td></tr><tr><td>Shipping and packing</td><td>−₹120</td><td>₹580</td></tr><tr><td>Payment, COD and returns (averaged)</td><td>−₹80</td><td>₹500</td></tr><tr><td>Ad spend at 3x ROAS</td><td>−₹333</td><td>₹167</td></tr></tbody></table></div><figure style=\"margin:26px 0;padding:20px 22px;border-radius:18px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.03)\"><figcaption style=\"font-weight:700;margin-bottom:4px\">Where the ₹1,000 goes</figcaption><p style=\"font-size:13px;opacity:.7;margin:0 0 10px\">Worked example. All figures are illustrative.</p><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Product</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:90%;background:#4D7CFF;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">₹300</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Shipping</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:36%;background:#9B6BFF;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">₹120</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Fees and returns</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:24%;background:#FF4FB4;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">₹80</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Ads at 3x ROAS</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:100%;background:#FFB547;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">₹333</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Contribution</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:50%;background:#3DDC97;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">₹167</b></div></figure><p>At 3x ROAS this order keeps ₹167. At 2x ROAS, ad spend becomes ₹500 and contribution drops to zero. At 1.5x, you lose money on every order.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Break-even ROAS: your floor",
+   "html": "<p>Once you know your margin before ads, your break-even ROAS is simple: <strong>1 ÷ margin before ads</strong>. In the example, margin before ads is ₹500 on ₹1,000, or 50%, so break-even ROAS is 2x.</p><div class=\"tablewrap\"><table><thead><tr><th>Margin before ads</th><th>Break-even ROAS</th><th>Target ROAS for ~15% contribution</th></tr></thead><tbody><tr><td>60%</td><td>1.7x</td><td>2.2x</td></tr><tr><td>50%</td><td>2.0x</td><td>2.9x</td></tr><tr><td>40%</td><td>2.5x</td><td>4.0x</td></tr><tr><td>30%</td><td>3.3x</td><td>6.7x</td></tr></tbody></table></div><p>The target column is arithmetic too: ROAS = 1 ÷ (margin before ads − target contribution). It shows why low-margin products are so hard to scale on paid ads, and why raising average order value with bundles often matters more than another audience test.</p><p>Remember that 18% GST applies to advertising in India, either on the invoice or under reverse charge depending on how you are billed. If you are GST registered you can usually claim it back as input credit. Ask your CA how it applies to you before you fix your break-even number.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "First order vs repeat customers",
+   "html": "<p>Many D2C categories lose a little on the first order and make it back on repeats. That is fine if you know your repeat rate. Track contribution margin on first orders separately, then look at what the same customers spend in the next 90 days. Supplements, skincare and consumables can often afford a lower first-order ROAS than gifting or one-time products.</p><p>Retention flows on WhatsApp and email, for reorders, reviews and abandoned carts, are what turn that maths in your favour.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Common measurement mistakes D2C brands make",
+   "html": "<ul><li><strong>Adding up platform revenue.</strong> Meta says ₹4 lakh, Google says ₹3 lakh, the store says ₹5 lakh. The store is right; use MER to see the whole picture.</li><li><strong>Ignoring RTO on COD orders.</strong> Returned-to-origin orders cost shipping twice and earn nothing. Use delivered revenue, not booked revenue, for contribution margin.</li><li><strong>Counting GST-inclusive revenue as income.</strong> Calculate margins on revenue net of GST collected, or every ratio will look better than it is.</li><li><strong>Judging new creatives in two days.</strong> Give an ad enough spend to exit early volatility before deciding, but set a clear limit.</li><li><strong>Broken tracking.</strong> If Meta reports far fewer purchases than the store, the platform is optimising blind. Check the pixel, Conversions API and event deduplication first.</li><li><strong>Using one month to decide.</strong> Festive months like Diwali inflate results and January deflates them. Compare like with like.</li></ul><p>None of this needs expensive software. A simple weekly sheet with revenue, spend, orders, delivered orders, returns and costs will tell you more than any dashboard full of platform-reported numbers. Once the sheet is stable, you can decide scaling with confidence: raise budgets on campaigns comfortably above break-even, and only while MER and contribution margin hold.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "A weekly routine for D2C founders",
+   "html": "<ol><li>Pull last week’s store revenue and total marketing spend. Calculate MER.</li><li>Check platform ROAS by campaign against your break-even ROAS.</li><li>Calculate contribution margin for the week, including returns and RTO on COD orders.</li><li>Cut ads below break-even for more than a week; give new creatives a fair test first.</li><li>Check tracking: do Meta and GA4 purchases roughly match the store? If not, fix the pixel and Conversions API before changing budgets.</li></ol><p>This is the scorecard we report on for every brand in our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing</a> work. For hiring help, read <a href=\"best-d2c-marketing-agency-delhi-ncr.html\">how to choose a D2C marketing agency</a>, and for campaign setup, our <a href=\"d2c-brand-meta-ads-playbook.html\">D2C Meta ads playbook</a>.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "What is a good ROAS for a D2C brand in India?",
+   "Any ROAS above your break-even ROAS, which is 1 divided by your margin before ads. A brand with a 50% margin before ads breaks even at 2x; with 30% it needs about 3.3x."
+  ],
+  [
+   "What is the difference between ROAS and MER?",
+   "ROAS uses revenue each ad platform claims for itself. MER uses your total store revenue divided by total marketing spend, so it cannot double-count orders."
+  ],
+  [
+   "How do I calculate contribution margin per order?",
+   "Take the order value and subtract product cost, shipping and packing, payment fees, COD and return costs, and the ad spend needed to get the order."
+  ],
+  [
+   "Should I include GST in my ad cost?",
+   "Advertising in India attracts 18% GST. If you are GST registered and can claim input credit, it usually is not a final cost. If you cannot claim it, add it to your ad spend. Check with your CA."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency"
+  ],
+  [
+   "blog/best-d2c-marketing-agency-delhi-ncr.html",
+   "Guide",
+   "How to choose a D2C agency"
+  ],
+  [
+   "blog/meta-ads-cost-india.html",
+   "Guide",
+   "Meta ads cost in India"
+  ]
+ ],
+ "cta_h2": "Not sure your ads are profitable?",
+ "cta_p": "Send us your store link and last month's spend. We'll work out your break-even ROAS and show where margin is leaking.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on ROAS, MER and contribution margin and I'd like help checking my numbers."
+}

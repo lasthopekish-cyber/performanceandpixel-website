@@ -32,11 +32,11 @@ PAGE_TEMPLATE = ROOT / "local-seo-services-delhi-ncr.html"
 POST_TEMPLATE = ROOT / "blog/how-to-get-solar-leads-delhi-ncr.html"
 CATEGORIES = ["Education", "Healthcare", "Real estate", "Solar", "D2C and ecommerce",
               "Food and hospitality", "Beauty and wellness", "B2B and startups",
-              "Paid ads", "Local SEO"]
+              "Paid ads", "Local SEO", "Interior design"]
 CAT_COLORS = {"Education": "#4D7CFF", "Healthcare": "#1FA070", "Real estate": "#9B6BFF",
               "Solar": "#FFB547", "D2C and ecommerce": "#FF4FB4", "Food and hospitality": "#FF7A45",
               "Beauty and wellness": "#E85AA8", "B2B and startups": "#33D6F2",
-              "Paid ads": "#9B6BFF", "Local SEO": "#3DDC97"}
+              "Paid ads": "#9B6BFF", "Local SEO": "#3DDC97", "Interior design": "#38BDF8"}
 AREAS = ["Delhi", "Gurugram", "Noida", "Greater Noida", "Ghaziabad", "Faridabad"]
 ADDRESS = {"@type": "PostalAddress", "streetAddress": "124, Triveni Heights, Dwarka",
            "addressLocality": "New Delhi", "addressRegion": "Delhi", "addressCountry": "IN"}

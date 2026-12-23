@@ -26,6 +26,36 @@ Rules for city posts, so they help rankings instead of looking like copy-paste p
 - Link every solar post to `../solar-marketing-agency-delhi-ncr.html` and to 1–2 other solar
   posts, so the solar section builds topical authority.
 
+## Second focus (from 23 Dec 2026): interior design, real estate and D2C
+A separate scheduled task publishes 2 posts a day for EACH of these three niches (one run in
+the morning, one in the afternoon; each run publishes one interior, one real estate and one D2C
+post). Queue: `content/niche-blog-queue.md`. Keyword map: `content/keywords-interior-realestate-d2c.md`.
+Target: Delhi NCR (Delhi, Noida, Gurugram/Gurgaon, Ghaziabad, Faridabad, Greater Noida), e.g.
+"best D2C marketing agency in Delhi NCR", "real estate marketing agency in Gurugram",
+"interior design marketing agency in Noida".
+
+Pages each post must link to (plus 1–2 related posts in the same niche):
+- Interior design (category "Interior design") → `../interior-design-marketing-agency-delhi-ncr.html`
+- Real estate (category "Real estate") → `../real-estate-marketing-agency-delhi-ncr.html`
+- D2C (category "D2C and ecommerce") → `../d2c-marketing-agency-delhi-ncr.html`
+
+Facts allowed for these niches (in addition to the general list below):
+- Real estate: Performance and Pixel has run digital marketing for real estate brands including
+  Godrej Properties, Heliconia and Suhana Group (Kota). For Suhana Group: website and SEO
+  (suhanagroup.com), Meta ads for Suhana Housing flats and shops, and instant-form and WhatsApp
+  lead ads for the Green Aalyam project on Mala Road, Kota. Do NOT invent results, budgets,
+  project names or details for Godrej Properties or Heliconia.
+- D2C: Biogetica (US-based wellness supplement brand; Google Performance Max for the US and
+  Canada, Meta ads, AdRoll display, MGID native, GTM + GA4), BoneVeda (doctor-led ortho Ayurvedic
+  e-commerce store built from scratch: frontend, backend, payments, delivery partners),
+  Kidinthestory (personalised children's books on Shopify, custom theme, automated book
+  generation) and Viral Product India (performance marketing). No invented ROAS or revenue.
+- Interior design: no client names. Use third-party market facts only with a cited source and
+  verify them first.
+- Mention brand names sparingly (at most once or twice per post, where relevant); posts are
+  guides first, not case-study ads.
+- Real estate ads: verify RERA rules per state before stating them (UP RERA QR code, HRERA).
+
 ## How to publish a blog post
 1. Take the first unchecked keyword in `content/blog-queue.md`.
 2. Check the existing posts (`ls blog/`) so the new post doesn't repeat one. If it overlaps
@@ -61,7 +91,7 @@ Rules for city posts, so they help rankings instead of looking like copy-paste p
   Indian spelling (optimise, enquiry). Sentence case headings. No hype words
   ("revolutionary", "game-changer", "unlock", "in today's digital landscape").
 - **Facts — strict:**
-  - Only use these Performance and Pixel results: rooftop solar leads at ₹60–80 per
+  - Only use these Performance and Pixel results (plus the niche facts above): rooftop solar leads at ₹60–80 per
     qualified enquiry; solar clients typically get 20–30 leads a day and 5–10 site visits a
     week at scale; work with 30+ solar EPCs and manufacturers across India; 120+ brands
     scaled; four solar case studies (Solarxp website, Sungrid Google reviews + local SEO,
