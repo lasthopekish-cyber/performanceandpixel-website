@@ -1,0 +1,98 @@
+{
+ "slug": "google-ads-for-real-estate-developers",
+ "seo_title": "Google Ads for Real Estate Developers in Delhi NCR",
+ "description": "Google Ads for real estate developers in Delhi NCR: project, locality and BHK keywords, negative lists, RERA-safe ads and call tracking that counts site visits.",
+ "headline": "Google Ads for real estate developers: project, locality and BHK keywords, negatives and call tracking",
+ "card_title": "Google Ads for real estate developers",
+ "card_text": "How to structure campaigns by project, locality and configuration, which negatives save budget, and how to track calls and site visits.",
+ "category": "Real estate",
+ "kicker": "Real estate marketing",
+ "crumb": "Google Ads for developers",
+ "date": "2026-12-24",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Site visit booked",
+  "Call from ad"
+ ],
+ "accent": "#3B82F6",
+ "intro": "<p><strong>Google Ads for real estate developers</strong> works differently from Meta. On Facebook and Instagram you interrupt people who may buy one day. On Google you meet people who are already typing a project name, a sector or “3 BHK in Dwarka Expressway” into the search bar. That intent is valuable, and in Delhi NCR it is also expensive, because every developer and channel partner bids on the same words.</p><p>This guide shows how to structure campaigns for a project launch or an ongoing project in Gurugram, Noida, Greater Noida, Ghaziabad or Faridabad: which keywords to group together, which negatives stop waste, how to keep ads RERA-safe and how to track calls and site visits so Google’s bidding learns from buyers, not form-fillers.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "How to structure Google Ads for real estate developers",
+   "html": "<p>Build campaigns around how buyers search, and give each type of search its own budget so expensive generic terms do not starve your best keywords:</p><div class=\"tablewrap\"><table><thead><tr><th>Campaign</th><th>Example searches</th><th>Why it is separate</th></tr></thead><tbody><tr><td>Project name</td><td>“[project name]”, “[project name] price”, “[project name] floor plan”</td><td>Highest intent; protect your own name from brokers and portals</td></tr><tr><td>Locality + configuration</td><td>“3 BHK flats in Sector 150 Noida”, “2 BHK Dwarka Expressway”</td><td>Core volume; ad groups per locality and BHK</td></tr><tr><td>Developer brand</td><td>“[developer] new launch Gurugram”, “[developer] projects”</td><td>Buyers who trust the brand but do not know the project</td></tr><tr><td>Generic city</td><td>“new launch flats in Gurgaon”, “luxury apartments Noida”</td><td>Expensive and broad; run only with tight negatives and budget caps</td></tr><tr><td>Remarketing / YouTube</td><td>Visitors to the project page, video of the sample flat</td><td>Bring back people who did not enquire</td></tr></tbody></table></div><p>Within each campaign, keep ad groups narrow: one locality and one configuration per ad group, so the ad and landing page can repeat what the buyer typed. Use phrase and exact match for most keywords at the start; open up to broad match only once conversion tracking is reliable and you have enough conversions for Smart Bidding to learn from.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Keywords: project, locality and BHK",
+   "html": "<p>Start your keyword list from the buyer’s side, not the brochure. A buyer in Gurugram rarely searches for a project tagline; they search for a sector, a road and a flat size. Useful building blocks:</p><ul><li><strong>Localities and roads:</strong> Dwarka Expressway, Southern Peripheral Road, Golf Course Extension Road, New Gurugram sectors; Noida Expressway, Sector 150, Noida Extension; Raj Nagar Extension in Ghaziabad; Neharpar in Faridabad.</li><li><strong>Configuration:</strong> 2 BHK, 3 BHK, 3 BHK + servant, 4 BHK, penthouse, builder floor, plot.</li><li><strong>Stage and status:</strong> new launch, under construction, ready to move, possession 2027.</li><li><strong>Price modifiers:</strong> “under 1.5 crore”, “price”, “price list”. These bring researchers, but also buyers checking fit.</li></ul><p>Be careful with competitor project names. Bidding on them is allowed in many cases, but you cannot use another company’s trademark in your ad text without permission, and the leads are often lower quality. Test them in a separate campaign with its own budget.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Negative keywords that save real estate budgets",
+   "html": "<p>Real estate search terms attract a lot of people who will never buy a new flat from you. Add a shared negative list to every campaign from day one, then review the search terms report every week:</p><div class=\"tablewrap\"><table><thead><tr><th>Group</th><th>Example negatives</th></tr></thead><tbody><tr><td>Renters</td><td>rent, rental, on rent, PG, lease, sharing</td></tr><tr><td>Job seekers</td><td>jobs, vacancy, career, salary, sales executive</td></tr><tr><td>Resale and secondary market</td><td>resale (unless you sell resale), second hand, owner</td></tr><tr><td>Researchers and complainers</td><td>news, delay, complaint, case, NCLT, review (test carefully)</td></tr><tr><td>Free and document hunters</td><td>pdf, brochure download free, map image, wallpaper</td></tr><tr><td>Out-of-area places</td><td>cities and states you do not sell in</td></tr></tbody></table></div><p>Do not over-block. Words like “price” and “possession date” look like research but often come from serious buyers. Judge them by what happens after the click, not by how they sound.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Ads, assets and landing pages that stay RERA-safe",
+   "html": "<p>Every ad and landing page for a registered project should show its RERA registration number and the authority’s website, and in Uttar Pradesh the project QR code issued by UP RERA as well. Our guide to <a href=\"rera-compliant-real-estate-ads-delhi-ncr.html\">RERA-compliant real estate ads</a> covers the UP and Haryana rules in detail. Check the current directions of the relevant authority before each launch, because they change.</p><p>For the ads themselves:</p><ul><li>Put the locality and configuration in the first headline, and the RERA number in the landing page’s first screen.</li><li>Use sitelinks for floor plans, price on request, location map and site visit booking.</li><li>Avoid claims you cannot back up: “guaranteed returns”, “assured appreciation”, “last few units” when they are not.</li><li>Send each ad group to the matching section of a fast project page, with a short form and a call button.</li></ul><p>Google also asks advertisers to complete advertiser verification, so keep your company documents ready before launch week rather than discovering the check on day one.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Targeting NRIs? Google’s housing ad rules apply",
+   "html": "<p>Many Delhi NCR developers target NRI buyers in the US, Canada, the UK and the Gulf. Google’s personalised advertising policy for housing applies to ads serving in the United States and Canada, whoever the advertiser is. For those countries Google restricts targeting by gender, age, parental status, marital status and ZIP or postal code, while still allowing city, state and radius targeting, according to its Housing in personalised advertising policy.</p><p>In practice, build separate campaigns for the US and Canada without demographic targeting or bid adjustments, and use time-zone-aware call and WhatsApp follow-up. For India-only campaigns these specific restrictions do not apply, but keep targeting broad and let keywords do the work.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Call tracking and site-visit conversions",
+   "html": "<p>In real estate, many of the best leads call instead of filling a form. If you only track forms, Google’s bidding will optimise for form-fillers, who are often the least serious buyers.</p><ol><li><strong>Track calls from ads</strong> with call assets, and calls from the website with a tracking number from a cloud telephony provider if Google forwarding numbers are not available in your account.</li><li><strong>Track WhatsApp clicks and form submits</strong> as separate conversions so you can see which ad groups prefer which.</li><li><strong>Import offline conversions:</strong> mark leads as “qualified”, “site visit done” and “booking” in your CRM and import them into Google Ads with the click ID. This is what lets bidding learn who actually turns up on Sunday.</li><li><strong>Report cost per site visit</strong> every week, by campaign and locality.</li></ol><figure style=\"margin:26px 0;padding:20px 22px;border-radius:18px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.03)\"><figcaption style=\"font-weight:700;margin-bottom:4px\">Where cost per lead misleads (illustrative numbers)</figcaption><p style=\"font-size:13px;opacity:.7;margin:0 0 10px\">Illustrative only. Campaign A looks cheaper per lead, but campaign B is cheaper per site visit.</p><div class=\"tablewrap\"><table><thead><tr><th>Campaign</th><th>Cost per lead</th><th>Lead to site visit</th><th>Cost per site visit</th></tr></thead><tbody><tr><td>A: generic city keywords</td><td>₹600</td><td>3%</td><td>₹20,000</td></tr><tr><td>B: locality + BHK keywords</td><td>₹1,100</td><td>9%</td><td>₹12,200</td></tr></tbody></table></div></figure>"
+  },
+  {
+   "id": "s7",
+   "h2": "Budget, bidding and the first 45 days",
+   "html": "<p>Start with manual or Maximise Clicks bidding with a bid cap for a week or two while tracking is checked, then move to Maximise Conversions once you have steady conversions, and to a target cost per lead only when site-visit data has been flowing back for a few weeks. Keep project-name campaigns always on; scale locality campaigns that produce site visits; pause generic campaigns that only produce cheap leads.</p><p>Performance Max can help for projects with good video and image assets, but run it alongside Search, not instead of it, and exclude your brand terms so it does not take credit for searches you would have won anyway.</p><p>Performance and Pixel has run digital marketing for real estate brands including Godrej Properties, Heliconia and Suhana Group. If you want a second pair of eyes on your account, our <a href=\"../real-estate-marketing-agency-delhi-ncr.html\">real estate marketing agency</a> team and <a href=\"../google-ads-agency-delhi-ncr.html\">Google Ads agency</a> team can audit your structure, negatives and tracking. For Gurugram-specific tactics, see our <a href=\"real-estate-lead-generation-gurgaon.html\">Gurgaon lead generation playbook</a>.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "Are Google Ads good for real estate developers in India?",
+   "Yes, for capturing buyers who already search for a project name, locality or flat size. Leads are usually more expensive than Meta leads but often more serious. Track calls and site visits, not just forms, to see the real cost."
+  ],
+  [
+   "What keywords should a real estate developer bid on?",
+   "Start with your project name, locality plus configuration searches such as ‘3 BHK in Sector 150 Noida’, and your developer brand. Add generic city terms only with tight negatives and a capped budget."
+  ],
+  [
+   "Do I need to show the RERA number in Google ads?",
+   "Every ad and landing page for a registered project should carry the RERA registration number and the authority’s website, and UP RERA projects should show the project QR code. Check the latest directions of your state authority before launch."
+  ],
+  [
+   "How do I track site visits from Google Ads?",
+   "Record each lead’s Google click ID in your CRM, mark leads when they visit the site or book, and import those events into Google Ads as offline conversions. Then report cost per site visit by campaign."
+  ],
+  [
+   "Can I target NRIs with Google Ads for property?",
+   "Yes. Ads that serve in the US and Canada fall under Google’s housing personalised advertising policy, which restricts targeting by age, gender, parental status, marital status and postal code. Use separate campaigns for those countries and follow up in their time zones."
+  ]
+ ],
+ "related": [
+  [
+   "real-estate-marketing-agency-delhi-ncr.html",
+   "Service",
+   "Real estate marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/rera-compliant-real-estate-ads-delhi-ncr.html",
+   "Guide",
+   "RERA-compliant real estate ads"
+  ],
+  [
+   "blog/real-estate-lead-generation-gurgaon.html",
+   "Guide",
+   "Real estate lead generation in Gurgaon"
+  ]
+ ],
+ "cta_h2": "Want a Google Ads audit for your project?",
+ "cta_p": "Share your project and current campaigns. We’ll send a free review of keywords, negatives and call and site-visit tracking.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on Google Ads for real estate developers and I'd like a free audit."
+}

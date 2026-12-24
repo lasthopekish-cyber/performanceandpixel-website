@@ -12,7 +12,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] modular kitchen lead generation noida | Interior design | showroom visits vs measurement visits, and forms that filter price shoppers
 - [ ] instagram marketing for interior designers | Interior design | Reels formats that win trust: walkthroughs, before/after, cost explainers
 - [ ] interior designer website design | Interior design | portfolio pages by locality and budget that rank and get cited by AI assistants
 - [ ] interior design marketing in noida extension | Interior design | Greater Noida West high-rise handovers and society-level outreach
@@ -32,7 +31,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] interior designer referral program | Interior design | turning past clients, brokers and builders into a steady referral source
 
 ## Real estate queue
-- [ ] google ads for real estate developers | Real estate | project-name, locality and BHK keywords, negatives and call tracking
 - [ ] real estate landing page best practices | Real estate | first screen, floor plans, RERA strip, price on request and one form
 - [ ] real estate marketing for channel partners | Real estate | brokers running compliant campaigns with developer-approved creatives
 - [ ] real estate site visit conversion | Real estate | from lead to Sunday visit: call scripts, reminders and pickup offers
@@ -53,7 +51,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns)
 
 ## D2C queue
-- [ ] d2c website conversion rate optimisation | D2C and ecommerce | product page, trust, COD/prepaid and checkout fixes that lift conversion
 - [ ] ugc video ads for d2c brands | D2C and ecommerce | hooks, formats and AI-assisted variations tested weekly
 - [ ] google shopping and performance max for d2c | D2C and ecommerce | Merchant Center feeds, PMax structure and brand vs non-brand
 - [ ] cod vs prepaid for d2c brands india | D2C and ecommerce | RTO costs, COD confirmation and prepaid incentives
@@ -73,6 +70,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] d2c marketing agency in delhi | D2C and ecommerce | brands in Okhla, Kirti Nagar and Mayapuri: local shoots and fast iteration
 
 ## Published
+- [x] modular kitchen lead generation noida | Interior design | showroom visits vs measurement visits, and forms that filter price shoppers → blog/modular-kitchen-lead-generation-noida.html
+- [x] google ads for real estate developers | Real estate | project-name, locality and BHK keywords, negatives and call tracking → blog/google-ads-for-real-estate-developers.html
+- [x] d2c website conversion rate optimisation | D2C and ecommerce | product page, trust, COD/prepaid and checkout fixes that lift conversion (angle sharpened to funnel diagnosis and testing, since blog/shopify-marketing-agency-delhi-ncr.html covers the pre-ads Shopify setup) → blog/d2c-website-conversion-rate-optimisation.html
 - [x] google ads for interior designers | Interior design | search keywords, negative keywords and call tracking for studios in Delhi NCR → blog/google-ads-for-interior-designers.html
 - [x] real estate whatsapp marketing | Real estate | click-to-WhatsApp ads, catalogues, auto-replies and routing to sales → blog/real-estate-whatsapp-marketing.html
 - [x] shopify marketing agency delhi ncr | D2C and ecommerce | what a Shopify-focused agency should fix before running ads → blog/shopify-marketing-agency-delhi-ncr.html
