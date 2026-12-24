@@ -1,0 +1,94 @@
+{
+ "slug": "shopify-marketing-agency-delhi-ncr",
+ "seo_title": "Shopify Marketing Agency in Delhi NCR: What to Fix First",
+ "description": "Hiring a Shopify marketing agency in Delhi NCR? What it should fix before running ads: tracking, payments and COD, product pages, feeds and profit metrics.",
+ "headline": "Shopify marketing agency in Delhi NCR: what it should fix before running ads",
+ "card_title": "What a Shopify marketing agency should fix first",
+ "card_text": "Tracking, payments, COD, product pages and feeds: the store work that decides whether your Meta and Google ads make money.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "Shopify marketing agency",
+ "date": "2026-12-24",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Prepaid order",
+  "Checkout completed"
+ ],
+ "accent": "#5E8E3E",
+ "intro": "<p>Most brands look for a <strong>Shopify marketing agency in Delhi NCR</strong> when sales stall and they want someone to “run ads better”. But on Shopify, the ads are only as good as the store behind them. If purchases do not reach Meta, if COD orders come back as returns, or if product pages load slowly on a ₹12,000 Android phone, more ad spend just makes the losses bigger.</p><p>A good Shopify-focused agency starts with the store, not the campaign. This guide lists what it should check and fix in the first few weeks: tracking, payments and COD, product pages, product feeds and the profit numbers that decide how much you can spend. Use it to brief an agency, or to audit your own store before you hire one.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "The pre-ads audit a Shopify marketing agency should run",
+   "html": "<p>Before touching your ad accounts, an agency should walk through your store as a customer and as a data engineer. Here is the checklist we use:</p><div class=\"tablewrap\"><table><thead><tr><th>Area</th><th>What to check</th><th>Why it matters for ads</th></tr></thead><tbody><tr><td>Tracking</td><td>Meta pixel plus Conversions API, GA4, Google Ads conversions, no duplicate purchase events</td><td>Ad platforms optimise on the purchases they can see</td></tr><tr><td>Checkout</td><td>Payment gateway, COD rules, shipping charges, number of steps</td><td>Every failed or abandoned checkout is paid-for traffic lost</td></tr><tr><td>Product pages</td><td>Mobile speed, images, price clarity, reviews, delivery dates, return policy</td><td>Decides conversion rate, and so your cost per purchase</td></tr><tr><td>Feed</td><td>Merchant Center and Meta catalogue sync, titles, GTINs, disapprovals</td><td>Shopping, Performance Max and catalogue ads depend on it</td></tr><tr><td>Apps</td><td>Number of apps, scripts they add, monthly app cost</td><td>Too many apps slow pages and quietly eat margin</td></tr><tr><td>Unit economics</td><td>Product cost, shipping, gateway fees, RTO and returns per order</td><td>Sets your break-even ROAS</td></tr></tbody></table></div><p>If an agency proposes a media plan without asking for most of this, it is guessing.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Fix tracking: Meta pixel, Conversions API and GA4",
+   "html": "<p>Missing purchases are the most common reason Shopify ads look worse than they are. Browser pixels get blocked by ad blockers, in-app browsers and privacy settings, so Meta also needs server-side events through the Conversions API.</p><p>On Shopify, the simplest route is the official Facebook &amp; Instagram app. According to <a href=\"https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing\" rel=\"nofollow noopener\" target=\"_blank\">Shopify’s help centre</a>, the old Standard, Enhanced and Maximum data-sharing options were retired from 11 November 2026, and connecting a Meta pixel now shares data through both the pixel and the Conversions API. Stores that had picked Standard earlier were not sending Conversions API events, so check yours in Meta Events Manager.</p><ol><li>Confirm Purchase events arrive from both the browser and the server, and that Meta deduplicates them.</li><li>Check Event Match Quality and fix low scores by passing more customer details through the official integration.</li><li>Connect Google through the Google &amp; YouTube app for Merchant Center, and set up GA4 and Google Ads purchase conversions without double counting.</li><li>Compare the last 30 days of Shopify orders with what each platform reports. Some gap is normal; a huge one means something is broken.</li></ol>"
+  },
+  {
+   "id": "s3",
+   "h2": "Payments, COD and checkout for Indian Shopify stores",
+   "html": "<p>Shopify’s own payment service, Shopify Payments, is not available in India, as <a href=\"https://razorpay.com/blog/cheapest-payment-gateway-for-shopify-india/\" rel=\"nofollow noopener\" target=\"_blank\">Razorpay’s December 2026 guide</a> notes, so Indian stores use a third-party gateway for cards, UPI and net banking. Shopify then charges its own third-party transaction fee on top of the gateway’s fee, and the rate depends on your plan, so check Shopify’s current India pricing page when you compare plans. That fee is part of your cost per order and belongs in your break-even maths.</p><p>COD needs the most attention. It lifts conversion in many categories, but every refused COD parcel costs you forward and return shipping with no sale. An agency should help you:</p><ul><li>Confirm COD orders by WhatsApp or call before dispatch, and cancel the ones nobody confirms.</li><li>Offer a small, honest prepaid incentive, such as free shipping or a modest discount on prepaid orders.</li><li>Block or limit COD for pin codes or order values with high refusal rates.</li><li>Reduce checkout friction: fewer fields, address autofill where your checkout supports it, and clear delivery dates.</li></ul><p>Track RTO (return to origin) rate by campaign. A campaign with cheap orders and 35% RTO can lose more than one with costlier orders that actually get delivered.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Product pages and speed that earn the click",
+   "html": "<p>Ads bring people to product pages, so product pages decide your cost per purchase. Most Indian shoppers arrive on mobile, often from an Instagram in-app browser, so test on a mid-range Android phone, not a MacBook.</p><ul><li><strong>First screen:</strong> real product photos or a short video, the price, any offer and the add-to-cart button, without scrolling.</li><li><strong>Trust:</strong> genuine reviews with photos, clear return and refund policy, delivery dates by pin code, and contact details.</li><li><strong>Answer objections:</strong> size charts, ingredients, how to use, what is in the box, and an FAQ written from real customer questions.</li><li><strong>Speed:</strong> remove apps you no longer use, compress images and avoid stacking pop-ups.</li></ul><p>Sometimes the fix is bigger than a tweak. For Kidinthestory, a personalised children’s book brand, the store needed a custom Shopify theme and automated book generation before marketing could scale, because the product itself is built from what the customer enters.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Feeds and catalogues for Google Shopping and Meta",
+   "html": "<p>Google Shopping, Performance Max and Meta’s catalogue ads all read your product feed. A messy feed means disapproved products, irrelevant searches and weak dynamic ads. Ask your agency to:</p><ol><li>Fix Merchant Center errors and warnings, including price and availability mismatches.</li><li>Rewrite product titles in the words people search for: brand, product type, key attribute and size, not internal names.</li><li>Add GTINs where your products have them, and correct categories and product types.</li><li>Split products into groups by margin and best-sellers, so budget follows profit.</li><li>Keep the Meta catalogue in sync, with clean images that work in carousel and collection ads.</li></ol><p>A clean feed is not glamorous, but it often improves Shopping results before any bid change.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "When to scale ads, and what to measure",
+   "html": "<p>Once tracking, checkout and pages are fixed, ads can scale on solid ground. Agree the numbers first. Break-even ROAS is 1 divided by your margin before ad spend, after product, shipping, gateway fees and expected returns. With a 40% margin before ads, you need 2.5x just to break even. Our guide to <a href=\"d2c-roas-mer-contribution-margin.html\">ROAS, MER and contribution margin</a> works through a full example.</p><div class=\"tablewrap\"><table><thead><tr><th>Metric</th><th>What it tells you</th><th>Review</th></tr></thead><tbody><tr><td>Platform ROAS</td><td>How each campaign performs in the platform’s own view</td><td>Daily or every few days</td></tr><tr><td>MER</td><td>Total revenue ÷ total marketing spend, across channels</td><td>Weekly</td></tr><tr><td>Delivered-order contribution margin</td><td>Profit left after ads, shipping, fees and RTO</td><td>Weekly</td></tr><tr><td>New vs returning customers</td><td>Whether ads are finding new buyers or retargeting old ones</td><td>Monthly</td></tr></tbody></table></div><p>For account structure once you scale on Meta, see <a href=\"meta-ads-account-structure-d2c.html\">Meta ads account structure for D2C brands</a>.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "How to choose a Shopify marketing agency in Delhi NCR",
+   "html": "<p>Delhi NCR has many Shopify developers and many ad agencies, but fewer teams that do both well. Ask each one:</p><ul><li>Who fixes store and checkout issues, and how quickly? Do you have Shopify developers in-house?</li><li>Will you audit tracking before spending, and show us the before and after in Events Manager?</li><li>How do you handle COD, RTO and delivered-order profit in reporting?</li><li>How many new ad creatives will you produce and test each month?</li><li>Will the Shopify store, ad accounts and Merchant Center stay in our name?</li><li>What apps will you add, and what will they cost us each month?</li></ul><p>We build and market stores ourselves: BoneVeda’s e-commerce store, for example, was built from scratch, including payments and delivery partners. If you want an agency that owns the store and the ads together, see our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency</a> page, or read <a href=\"best-d2c-marketing-agency-delhi-ncr.html\">how to choose the best D2C marketing agency in Delhi NCR</a>.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "What does a Shopify marketing agency do?",
+   "It runs ads for a Shopify store and also fixes the store issues that decide whether the ads make money: tracking through the Meta pixel and Conversions API, checkout and payments, COD rules, product pages, product feeds and profit reporting."
+  ],
+  [
+   "Is Shopify Payments available in India?",
+   "No. Indian Shopify stores use a third-party payment gateway for cards, UPI and net banking, and Shopify charges its own third-party transaction fee that depends on the plan. Check Shopify's current India pricing before choosing a plan."
+  ],
+  [
+   "How do I set up Meta Conversions API on Shopify?",
+   "Install Shopify's official Facebook and Instagram app and connect your Meta pixel. Shopify now shares data through both the pixel and the Conversions API by default. Then check in Meta Events Manager that Purchase events arrive from browser and server and are deduplicated."
+  ],
+  [
+   "How much does a Shopify marketing agency cost in Delhi NCR?",
+   "Most agencies charge a monthly fee, a percentage of ad spend or a mix, plus separate fees for store development work. Ad spend itself is extra, with 18% GST on ads bought from Google India or Meta. Ask exactly what is included before comparing quotes."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/best-d2c-marketing-agency-delhi-ncr.html",
+   "Guide",
+   "Choosing a D2C marketing agency"
+  ],
+  [
+   "blog/d2c-roas-mer-contribution-margin.html",
+   "Guide",
+   "ROAS, MER and contribution margin"
+  ]
+ ],
+ "cta_h2": "Want your Shopify store ready before you scale ads?",
+ "cta_p": "Share your store link and monthly ad spend. We'll send a free audit of your tracking, checkout and product pages.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on Shopify marketing agencies and I'd like a free store audit."
+}

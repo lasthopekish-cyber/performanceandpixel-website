@@ -12,7 +12,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] google ads for interior designers | Interior design | search keywords, negative keywords and call tracking for studios in Delhi NCR
 - [ ] modular kitchen lead generation noida | Interior design | showroom visits vs measurement visits, and forms that filter price shoppers
 - [ ] instagram marketing for interior designers | Interior design | Reels formats that win trust: walkthroughs, before/after, cost explainers
 - [ ] interior designer website design | Interior design | portfolio pages by locality and budget that rank and get cited by AI assistants
@@ -33,8 +32,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] interior designer referral program | Interior design | turning past clients, brokers and builders into a steady referral source
 
 ## Real estate queue
-- [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns
-- [ ] real estate whatsapp marketing | Real estate | click-to-WhatsApp ads, catalogues, auto-replies and routing to sales
 - [ ] google ads for real estate developers | Real estate | project-name, locality and BHK keywords, negatives and call tracking
 - [ ] real estate landing page best practices | Real estate | first screen, floor plans, RERA strip, price on request and one form
 - [ ] real estate marketing for channel partners | Real estate | brokers running compliant campaigns with developer-approved creatives
@@ -53,8 +50,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] real estate marketing during festive season | Real estate | Navratri and Diwali offers that stay accurate and RERA-compliant
 - [ ] resale property broker marketing delhi | Real estate | local brokers: Google profile, listings, WhatsApp and locality ads
 
+- [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns)
+
 ## D2C queue
-- [ ] shopify marketing agency delhi ncr | D2C and ecommerce | what a Shopify-focused agency should fix before running ads
 - [ ] d2c website conversion rate optimisation | D2C and ecommerce | product page, trust, COD/prepaid and checkout fixes that lift conversion
 - [ ] ugc video ads for d2c brands | D2C and ecommerce | hooks, formats and AI-assisted variations tested weekly
 - [ ] google shopping and performance max for d2c | D2C and ecommerce | Merchant Center feeds, PMax structure and brand vs non-brand
@@ -75,6 +73,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] d2c marketing agency in delhi | D2C and ecommerce | brands in Okhla, Kirti Nagar and Mayapuri: local shoots and fast iteration
 
 ## Published
+- [x] google ads for interior designers | Interior design | search keywords, negative keywords and call tracking for studios in Delhi NCR → blog/google-ads-for-interior-designers.html
+- [x] real estate whatsapp marketing | Real estate | click-to-WhatsApp ads, catalogues, auto-replies and routing to sales → blog/real-estate-whatsapp-marketing.html
+- [x] shopify marketing agency delhi ncr | D2C and ecommerce | what a Shopify-focused agency should fix before running ads → blog/shopify-marketing-agency-delhi-ncr.html
 - [x] interior designer marketing in gurugram | Interior design | Dwarka Expressway and New Gurugram possessions: timing campaigns to handover dates → blog/interior-designer-marketing-gurugram.html
 - [x] real estate marketing agency in gurugram | Real estate | Dwarka Expressway, SPR and New Gurugram launches: HRERA details and lead quality (angle: agency choice and launch-stage checklist, since blog/real-estate-lead-generation-gurgaon.html covers micro-market tactics) → blog/real-estate-marketing-agency-gurugram.html
 - [x] meta ads for d2c brands in india | D2C and ecommerce | account structure, Advantage+ and creative volume for steady scale (primary keyword sharpened to "meta ads account structure for d2c brands", since blog/d2c-brand-meta-ads-playbook.html targets the broad keyword) → blog/meta-ads-account-structure-d2c.html

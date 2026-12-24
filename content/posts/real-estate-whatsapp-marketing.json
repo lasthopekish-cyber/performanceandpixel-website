@@ -1,0 +1,94 @@
+{
+ "slug": "real-estate-whatsapp-marketing",
+ "seo_title": "Real Estate WhatsApp Marketing in Delhi NCR: A Guide",
+ "description": "Real estate WhatsApp marketing for Delhi NCR developers and brokers: click-to-WhatsApp ads, current pricing, auto-replies, RERA details and routing leads to sales.",
+ "headline": "Real estate WhatsApp marketing: click-to-WhatsApp ads, auto-replies and routing to sales",
+ "card_title": "Real estate WhatsApp marketing in Delhi NCR",
+ "card_text": "How developers and brokers can turn WhatsApp chats into site visits: ads, pricing, qualifying flows, RERA details and fast handoff to sales.",
+ "category": "Real estate",
+ "kicker": "Real estate marketing",
+ "crumb": "Real estate WhatsApp marketing",
+ "date": "2026-12-24",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Site visit booked",
+  "Brochure sent"
+ ],
+ "accent": "#25D366",
+ "intro": "<p>Ask any sales manager at a Noida or Gurugram project where buyers actually talk, and the answer is WhatsApp. A buyer who ignores three calls will still reply to a floor plan, a location pin or a Sunday site-visit slot. <strong>Real estate WhatsApp marketing</strong> uses that habit on purpose: ads that open a chat instead of a form, automatic replies that qualify the buyer, and a quick handoff to a salesperson who can book the visit.</p><p>Done badly, it becomes another channel full of unanswered chats and blocked broadcasts. This guide covers how WhatsApp pricing works now, how to run click-to-WhatsApp ads for a project, what your auto-replies should ask, how to keep RERA details in every message, and how to measure what matters: site visits, not chat counts.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "Why WhatsApp works for property buyers in Delhi NCR",
+   "html": "<p>Buying a flat in NCR is a long, family decision. Buyers compare Dwarka Expressway with New Gurugram, or Noida Extension with Raj Nagar Extension, and they share everything with a spouse or parents before visiting. WhatsApp fits that process:</p><ul><li><strong>Easy to share:</strong> brochures, price sheets and walkthrough videos get forwarded to family in one tap.</li><li><strong>Less pressure:</strong> buyers who will not take a cold call will answer a chat at 10 pm.</li><li><strong>Rich content:</strong> floor plans, location pins, construction photos and payment plans all fit in one thread.</li><li><strong>Reminders that get seen:</strong> a site-visit reminder on WhatsApp is far harder to miss than an SMS.</li></ul><p>The catch is that WhatsApp only works if someone replies fast and the conversation leads somewhere. That needs the WhatsApp Business Platform (the API), not a salesperson’s personal phone.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "How WhatsApp Business pricing works now",
+   "html": "<p>Meta’s pricing has changed several times, so check it before you plan a budget. According to <a href=\"https://developers.facebook.com/docs/whatsapp/pricing\" rel=\"nofollow noopener\" target=\"_blank\">Meta’s WhatsApp pricing documentation</a>, the platform has charged per message since 1 July 2025, and Meta says it may update rates only on the first day of each quarter. The main rules:</p><div class=\"tablewrap\"><table><thead><tr><th>Message type</th><th>Example in real estate</th><th>How it is charged</th></tr></thead><tbody><tr><td>Free-form reply inside the 24-hour window</td><td>Answering a buyer who asked for the 3 BHK price</td><td>Free, as long as the buyer messaged you in the last 24 hours</td></tr><tr><td>Utility template</td><td>Site-visit confirmation, payment reminder</td><td>Charged, but free inside an open 24-hour window</td></tr><tr><td>Marketing template</td><td>New tower launch, festive offer broadcast</td><td>Charged per message at the India marketing rate</td></tr><tr><td>Chat started from a click-to-WhatsApp ad</td><td>Buyer taps your Instagram ad</td><td>If you reply within 24 hours, a 72-hour free window opens for any message type</td></tr></tbody></table></div><p>Your WhatsApp provider (the business solution provider you use to access the API) may add its own platform fee on top. Ask for both numbers in writing, and look up the current India rate card on Meta’s site rather than relying on old blog posts.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Running click-to-WhatsApp ads for a project",
+   "html": "<p>Click-to-WhatsApp ads on Facebook and Instagram open a chat with your business number instead of a lead form. They usually bring fewer contacts than instant forms, but the contacts are real people who chose to talk. A setup that works for most NCR projects:</p><ol><li><strong>One campaign per project</strong>, with the objective set to engagement or leads and WhatsApp as the conversion location.</li><li><strong>A prefilled message</strong> that tells you what they want, such as “I want the price list for 3 BHK”.</li><li><strong>Creatives that show the RERA details.</strong> In Uttar Pradesh, UP RERA expects the registration number and project QR code in ads; in Haryana, show the HRERA registration number clearly. Our guide to <a href=\"rera-compliant-real-estate-ads-delhi-ncr.html\">RERA-compliant real estate ads</a> covers the details.</li><li><strong>Location targeting</strong> around where buyers live and work, not only around the site.</li><li><strong>Run instant forms in parallel</strong> for a few weeks and compare cost per site visit, not cost per lead.</li></ol><p>We have run this mix ourselves: for Suhana Group in Kota, we ran instant-form and WhatsApp lead ads side by side for the Green Aalyam project, so the sales team could follow up on whichever route the buyer picked.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Auto-replies that qualify buyers before a call",
+   "html": "<p>The first reply should arrive in seconds, even at midnight. Use buttons and lists rather than open questions, so the buyer can answer with one tap:</p><ol><li><strong>Welcome:</strong> project name, RERA number and one line on what you will send.</li><li><strong>Configuration:</strong> 2 BHK / 3 BHK / 4 BHK / Not sure yet.</li><li><strong>Budget band:</strong> three or four ranges that match the project’s actual prices.</li><li><strong>Timeline:</strong> Ready to move / Within 6 months / Just exploring.</li><li><strong>Content:</strong> send the brochure PDF, floor plan, location pin and a short walkthrough video.</li><li><strong>Next step:</strong> offer site-visit slots (“Saturday 11 am, Sunday 11 am, Sunday 4 pm”) or a call back.</li></ol><p>Keep it short. Every extra question loses some buyers, so only ask what your sales team will use. Always include a “Talk to a person” button, and make sure a person actually picks it up during working hours.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Routing chats to sales without losing buyers",
+   "html": "<p>Most real estate teams lose WhatsApp leads in the handoff, not in the ads. A buyer finishes the bot flow, asks a question and waits two days. Build the routing before you spend on ads:</p><ul><li><strong>Shared inbox:</strong> every chat in one place, visible to the sales manager, not spread across personal phones.</li><li><strong>Round-robin assignment</strong> to available salespeople, with the bot’s answers attached so nobody asks the same questions again.</li><li><strong>Alerts for hot leads:</strong> anyone who picks a site-visit slot or a ready-to-move timeline gets flagged for a call within minutes.</li><li><strong>CRM sync:</strong> chats, answers and visit status flow into your CRM so marketing can see which ads produced visits.</li><li><strong>Out-of-hours handling:</strong> the bot books a callback slot and the team calls first thing next morning.</li></ul><p>Our <a href=\"../whatsapp-automation-agency-delhi-ncr.html\">WhatsApp automation</a> work covers flows, inbox set-up and CRM routing for sales teams.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Broadcasts and follow-ups that do not get you blocked",
+   "html": "<p>WhatsApp is not a free SMS blaster. Meta watches how people react to your messages, and if many buyers block or report you, your number’s quality rating drops and your sending limits can shrink. To stay safe:</p><ul><li>Message only people who have opted in, such as buyers who started a chat or ticked a WhatsApp consent box on your form.</li><li>Use the right template category. Do not dress a launch offer up as a “utility” update.</li><li>Send fewer, more useful messages: construction progress photos, possession timelines, a new tower opening, or a weekend visit slot.</li><li>Segment by what the buyer told you. A 2 BHK buyer with a lower budget should not get the penthouse launch.</li><li>Make it easy to stop: add a “Stop updates” button and honour it.</li></ul><p>Keep every promise in your messages accurate. Possession dates, prices and amenities must match what is registered with RERA, and a broadcast counts as an advertisement just as much as an Instagram post does.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "What to measure in real estate WhatsApp marketing",
+   "html": "<p>Chat volume looks good in a report and says little about sales. Track the funnel from ad to visit every week:</p><div class=\"tablewrap\"><table><thead><tr><th>Stage</th><th>Metric</th><th>Why it matters</th></tr></thead><tbody><tr><td>Ad</td><td>Cost per conversation started</td><td>Shows whether creatives and targeting work</td></tr><tr><td>Bot</td><td>Share of chats that answer the qualifying questions</td><td>Shows whether the flow is too long or confusing</td></tr><tr><td>Sales</td><td>Time to first human reply</td><td>Slow replies kill site visits</td></tr><tr><td>Visit</td><td>Site visits booked and site visits done</td><td>The number that predicts bookings</td></tr><tr><td>Booking</td><td>Bookings traced back to WhatsApp</td><td>Needs CRM tagging from day one</td></tr></tbody></table></div><p>Compare these against your instant-form campaigns and Google leads, so you put budget where visits come from. If you want help setting this up for a launch, see our work as a <a href=\"../real-estate-marketing-agency-delhi-ncr.html\">real estate marketing agency in Delhi NCR</a>, or read our guide to <a href=\"real-estate-lead-generation-delhi-ncr.html\">real estate lead generation in Delhi NCR</a>.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "Is WhatsApp marketing effective for real estate in India?",
+   "Yes, when it is used for fast, useful conversations: instant replies, brochures, floor plans and site-visit slots, followed by a quick call from sales. It works poorly when chats sit unanswered or buyers are spammed with broadcasts."
+  ],
+  [
+   "How much does WhatsApp Business API cost for real estate?",
+   "Meta charges per message. Free-form replies within 24 hours of a buyer's message are free, utility templates are free inside that window, and marketing templates are charged at the India rate. Your provider may add a platform fee, so check Meta's current rate card and your provider's pricing."
+  ],
+  [
+   "Do I need to show the RERA number in WhatsApp messages?",
+   "Treat WhatsApp ads, catalogues and broadcasts as advertisements. Show the project's RERA registration number and, for UP projects, the RERA QR code, and keep prices and possession dates in line with what is registered."
+  ],
+  [
+   "Are click-to-WhatsApp ads better than lead forms for property?",
+   "They usually bring fewer but more engaged contacts, while instant forms bring more volume. Many developers run both for a few weeks and keep the one with the lower cost per site visit."
+  ]
+ ],
+ "related": [
+  [
+   "real-estate-marketing-agency-delhi-ncr.html",
+   "Service",
+   "Real estate marketing agency"
+  ],
+  [
+   "blog/rera-compliant-real-estate-ads-delhi-ncr.html",
+   "Guide",
+   "RERA-compliant real estate ads"
+  ],
+  [
+   "blog/real-estate-marketing-agency-gurugram.html",
+   "Guide",
+   "Hiring a real estate agency in Gurugram"
+  ]
+ ],
+ "cta_h2": "Want WhatsApp chats that turn into site visits?",
+ "cta_p": "Tell us about your project and sales team. We'll map a click-to-WhatsApp and auto-reply plan, free.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on real estate WhatsApp marketing and I'd like a plan for our project."
+}
