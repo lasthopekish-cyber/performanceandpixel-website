@@ -1,0 +1,94 @@
+{
+ "slug": "google-shopping-performance-max-d2c",
+ "seo_title": "Google Shopping and Performance Max for D2C Brands",
+ "description": "Google Shopping and Performance Max for D2C brands in India: Merchant Center feed fixes, PMax structure, brand vs non-brand control and the reports to check weekly.",
+ "headline": "Google Shopping and Performance Max for D2C brands: feeds, structure and brand vs non-brand",
+ "card_title": "Google Shopping and Performance Max for D2C",
+ "card_text": "Fix the Merchant Center feed first, split campaigns by margin, keep brand searches separate and read the new PMax reports every week.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "Google Shopping and PMax for D2C",
+ "date": "2026-12-25",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Shopping ad click",
+  "New customer order"
+ ],
+ "accent": "#FF4FB4",
+ "intro": "<p>For most Indian D2C brands, Meta finds new buyers and Google catches them when they search. <strong>Google Shopping and Performance Max for D2C</strong> brands is where that second half happens: product listings with price and image, shown to people already typing what you sell. Done badly, Performance Max spends most of its budget on people searching your brand name, reports a lovely ROAS and adds very few new customers.</p><p>This guide is for D2C founders and marketers in Delhi NCR and across India selling on Shopify or their own store. It covers the Merchant Center feed, how to structure Performance Max, how to keep brand and non-brand traffic apart, and which reports to read now that Google has opened up more PMax data.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "How Google Shopping and Performance Max fit together",
+   "html": "<p>Shopping ads are product listings fed from Google Merchant Center. Today, most brands run them through Performance Max (PMax), a campaign type that uses one budget across Search, Shopping, YouTube, Display, Discover, Gmail and Maps, and lets Google’s automation decide where each rupee goes. Standard Shopping campaigns still exist and give more manual control, which some brands keep for specific product groups.</p><p>Merchant Center also powers free listings. According to Google’s Merchant Center help, products can appear at no cost on Google Search, the Shopping tab, Images, Lens, YouTube, Maps and Gemini, and new accounts are opted in by default. So a clean feed pays off even before you spend on ads.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Fix the Merchant Center feed before you spend",
+   "html": "<p>PMax can only be as good as the product data you give it. Google’s product data specification lists the required attributes; the ones that cause most problems for Indian D2C stores are below.</p><div class=\"tablewrap\"><table><thead><tr><th>Attribute</th><th>What Google requires</th><th>Common D2C mistake</th></tr></thead><tbody><tr><td>title</td><td>Required, up to 150 characters, no promotional text</td><td>Brand name only, or “SALE 50% OFF” in the title</td></tr><tr><td>description</td><td>Required, up to 5,000 characters</td><td>Copied from Instagram captions with emojis and no specs</td></tr><tr><td>image_link</td><td>Required; Google says images of at least 500 × 500 pixels will be enforced from 31 January 2027</td><td>Lifestyle images with text overlays or watermarks</td></tr><tr><td>price</td><td>Required, with currency; in India include GST</td><td>Feed price differs from the product page price</td></tr><tr><td>availability</td><td>Required: in stock, out of stock, preorder or backorder</td><td>Sold-out variants still listed as in stock</td></tr><tr><td>brand, gtin, mpn</td><td>Brand required for most new products; GTIN strongly recommended where it exists</td><td>Made-up GTINs, or identifier_exists left wrong</td></tr></tbody></table></div><p>Write titles the way people search: brand, product type, key attribute, size or pack. “Ayurvedic joint pain oil 100 ml, cold-pressed” beats “Relief Oil”. Use custom labels to tag products by margin band, best-seller status and season; you will need them for campaign structure. Shopify’s Google and YouTube app syncs the feed, but check Merchant Center diagnostics every week for disapprovals and price mismatches.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Performance Max structure for D2C brands",
+   "html": "<p>One PMax campaign with every product and one ROAS target is the most common setup and usually the weakest. Products with a 70% margin and products with a 30% margin need different targets. A simple structure that works for most brands under a few lakh a month:</p><ol><li><strong>Hero products campaign:</strong> your best sellers with good margin, using the custom label, with a target ROAS set from break-even.</li><li><strong>Rest of catalogue campaign:</strong> everything else, with a stricter or looser target depending on margin.</li><li><strong>New customer focus:</strong> turn on the new customer acquisition goal where your data supports it. Google’s 2026 updates also let you exclude your own customer lists from PMax, so spend leans towards new buyers.</li><li><strong>Asset groups by theme,</strong> not one per product: for example “joint care” and “sleep”, each with its own images, videos and search themes. Google raised the limit to 50 search themes per asset group in 2025.</li></ol><p>Do not split too far. Each campaign needs enough conversions to learn; many thin campaigns usually do worse than two or three well-fed ones. Use our guide to <a href=\"d2c-roas-mer-contribution-margin.html\">ROAS, MER and contribution margin</a> to set break-even targets before choosing ROAS goals.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Brand vs non-brand: stop paying for buyers you already had",
+   "html": "<p>People searching your brand name would mostly have found you anyway. If PMax spends heavily there, its ROAS looks great while new-customer growth stalls. Google now gives you real controls:</p><ul><li><strong>Brand exclusions:</strong> according to Google Ads help, brand exclusions in PMax apply to Search, Shopping and YouTube search inventory, with an option to still allow Shopping ads on brand searches.</li><li><strong>Campaign-level negative keywords:</strong> since August 2025, all PMax campaigns accept campaign-level negative keywords and negative keyword lists, applied to Search and Shopping inventory.</li><li><strong>A separate brand Search campaign</strong> with a low budget and exact-match brand terms, so you control what brand traffic costs and see it on its own line.</li></ul><p>Then judge PMax on non-brand performance and on new customers, not blended ROAS. If total revenue does not move when PMax spend rises, it was mostly harvesting demand you already had.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "The reports to read every week",
+   "html": "<p>PMax used to be a black box. Google has since added search terms reporting for all PMax campaigns, full asset reporting with conversions and cost, device and age targeting, and a channel performance report showing how spend splits across Search, Shopping, YouTube and other surfaces. Its 2026 updates add audience breakdowns by age and gender and network segmentation in placement reports.</p><div class=\"tablewrap\"><table><thead><tr><th>Report</th><th>Question it answers</th><th>Action</th></tr></thead><tbody><tr><td>Search terms</td><td>Which searches are we paying for?</td><td>Add irrelevant or brand terms as negatives</td></tr><tr><td>Channel performance</td><td>How much went to Shopping vs YouTube vs Display?</td><td>Fix weak video or image assets if one channel eats budget without sales</td></tr><tr><td>Products (Shopping)</td><td>Which products get spend and which sell?</td><td>Move winners to the hero campaign, pause loss-makers</td></tr><tr><td>Assets</td><td>Which images and videos convert?</td><td>Replace the weakest assets monthly</td></tr><tr><td>Merchant Center diagnostics</td><td>Are products disapproved or mismatched?</td><td>Fix feed errors before they cost reach</td></tr></tbody></table></div>"
+  },
+  {
+   "id": "s6",
+   "h2": "Tracking that PMax can trust",
+   "html": "<p>PMax optimises towards whatever you tell it is a conversion, so count purchases once and correctly. Use the Google Ads purchase tag with enhanced conversions, pass order value with GST treatment kept consistent, and do not import duplicate purchase actions from GA4 as primary goals. Exclude test orders and, where COD is a big share of orders, consider feeding back only confirmed or delivered orders so the algorithm learns from real buyers rather than orders that come back as RTO.</p><p>The same approach works for brands selling abroad. For Biogetica, a US-based wellness brand, we run Performance Max for the US and Canada alongside Meta, display and native, with GTM and GA4 underneath; the feed and tracking checks above come first in any market.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "A 30-day launch plan",
+   "html": "<ol><li><strong>Week 1:</strong> audit Merchant Center, fix titles, images, prices and identifiers; set custom labels by margin.</li><li><strong>Week 2:</strong> check purchase tracking and enhanced conversions; build a brand Search campaign and brand exclusions.</li><li><strong>Week 3:</strong> launch two PMax campaigns (hero and rest) with themed asset groups and at least one real video.</li><li><strong>Week 4:</strong> read search terms and channel reports, add negatives, replace weak assets and adjust targets only after the learning period settles.</li></ol><p>Results depend on product, price and margin, and no one can guarantee a ROAS. If you want a hand, our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency</a> and <a href=\"../google-ads-agency-delhi-ncr.html\">Google Ads</a> teams can audit your feed and campaigns, and our guide on <a href=\"meta-ads-account-structure-d2c.html\">Meta ads account structure for D2C</a> covers the other half of the mix.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "Is Performance Max good for D2C brands in India?",
+   "It can be, if the Merchant Center feed is clean, tracking counts real purchases once and brand searches are controlled with exclusions or negatives. Judge it on new customers and non-brand sales, not blended ROAS."
+  ],
+  [
+   "What is the difference between Google Shopping and Performance Max?",
+   "Shopping ads are product listings from your Merchant Center feed. Performance Max is a campaign type that runs those listings plus ads on Search, YouTube, Display and other Google surfaces from one budget, with Google deciding where to spend."
+  ],
+  [
+   "Can you add negative keywords to Performance Max?",
+   "Yes. Since August 2025 Google lets all Performance Max campaigns use campaign-level negative keywords and negative keyword lists, which apply to Search and Shopping inventory."
+  ],
+  [
+   "How do I list my products on Google Shopping for free?",
+   "Create a Merchant Center account, verify your website, add shipping and return settings and upload a product feed, for example through Shopify’s Google app. Free listings are on by default for most new accounts, though Google does not guarantee products will be shown."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/d2c-roas-mer-contribution-margin.html",
+   "Guide",
+   "ROAS, MER and contribution margin"
+  ],
+  [
+   "blog/meta-ads-account-structure-d2c.html",
+   "Guide",
+   "Meta ads account structure for D2C"
+  ]
+ ],
+ "cta_h2": "Is Performance Max spending on the right buyers?",
+ "cta_p": "Share your store and monthly Google spend. We’ll send a free audit of your feed, PMax structure and brand vs non-brand split.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on Google Shopping and Performance Max for D2C brands and I'd like a free audit."
+}
