@@ -1,0 +1,94 @@
+{
+ "slug": "real-estate-landing-page-best-practices",
+ "seo_title": "Real Estate Landing Page Best Practices for Delhi NCR",
+ "description": "Real estate landing page best practices: first screen, RERA strip, floor plans, price on request, one short form and fast mobile pages for Delhi NCR projects.",
+ "headline": "Real estate landing page best practices: what to put on the page that gets site visits",
+ "card_title": "Real estate landing page best practices",
+ "card_text": "The first screen, RERA strip, floor plans, pricing and form choices that turn ad clicks into verified leads and site visits.",
+ "category": "Real estate",
+ "kicker": "Real estate marketing",
+ "crumb": "Real estate landing pages",
+ "cover_labels": [
+  "Floor plan request",
+  "Site visit booked"
+ ],
+ "accent": "#2F80ED",
+ "intro": "<p>Developers and channel partners in Delhi NCR spend heavily on Google and Meta ads, then send that traffic to a slow microsite with a slideshow, six menus and a form buried at the bottom. Following a few <strong>real estate landing page best practices</strong> often does more for cost per site visit than any change to the ads.</p><p>This guide covers what a project landing page should show, in what order, and how to handle the tricky parts: RERA details, floor plans, price on request and lead forms. It applies to launches in Gurugram, Noida, Greater Noida, Ghaziabad, Faridabad and Delhi.</p>",
+ "sections": [
+  {
+   "h2": "The first screen decides most of your leads",
+   "html": "<p>Most real estate ad traffic is on mobile, and many visitors never scroll. The first screen, before any scrolling, should answer five questions at a glance:</p><ol><li><strong>What is it?</strong> Project name and type: 3 and 4 BHK apartments, plots, SCO, retail.</li><li><strong>Where is it?</strong> Sector or locality and one or two true, checkable connectivity points.</li><li><strong>What does it cost?</strong> A starting price, or \"price on request\" if the developer won't publish one.</li><li><strong>Is it legitimate?</strong> The RERA registration number, the authority's website and, where required, the QR code.</li><li><strong>What do I do next?</strong> One button: \"Get floor plans and price\" or \"Book a site visit\".</li></ol><p>A hero image of the actual project or sample flat works better than a stock skyline. Keep the headline factual: \"3 &amp; 4 BHK residences in Sector X, Gurugram\" beats \"Live the life you deserve\".</p>",
+   "id": "s1"
+  },
+  {
+   "h2": "Real estate landing page best practices for RERA details",
+   "html": "<p>Under the Real Estate (Regulation and Development) Act, 2016, a registered project's registration number and the authority's website must appear on its advertisements, and the safest approach is to treat the landing page an ad points to as part of that ad. Put them in a visible strip near the top and repeat them in the footer, not only in fine print.</p><ul><li><strong>Uttar Pradesh (Noida, Greater Noida, Ghaziabad):</strong> UP RERA said in July 2024 that each new project gets a unique QR code that promoters must publish in brochures and advertisements. Show the UP RERA number, QR code and website.</li><li><strong>Haryana (Gurugram, Faridabad):</strong> show the HRERA Gurugram or HRERA Panchkula registration number and website. A QR code is good practice even where it is not mandated.</li><li><strong>Phases:</strong> if the project has several registrations, the page must show the one for the phase you are selling.</li></ul><p>Rules and circulars change, so check the current position with the state authority before launch. Our guide to <a href=\"rera-compliant-real-estate-ads-delhi-ncr.html\">RERA-compliant real estate ads</a> covers the channel-by-channel checklist.</p>",
+   "id": "s2"
+  },
+  {
+   "h2": "The section order that works",
+   "html": "<p>After the first screen, each section should answer the next question a buyer has, in roughly the order they have it.</p><div class=\"tablewrap\"><table><thead><tr><th>Section</th><th>Purpose</th><th>Common mistake</th></tr></thead><tbody><tr><td>Key highlights</td><td>Four to six facts: land area, towers, density, possession date as declared on RERA</td><td>Vague claims like \"world-class\" with no numbers</td></tr><tr><td>Configurations and sizes</td><td>BHK types with carpet area</td><td>Only super area, or areas that don't match the brochure</td></tr><tr><td>Floor plans</td><td>Plan images or a request button per BHK</td><td>Blurry plans that can't be read on a phone</td></tr><tr><td>Location</td><td>Map plus real travel times to offices, schools, metro and expressway</td><td>\"5 minutes from\" distances that aren't true</td></tr><tr><td>Amenities and specifications</td><td>Clubhouse, specs, sample flat photos</td><td>Renders with no label saying they are artist's impressions</td></tr><tr><td>Developer track record</td><td>Delivered projects with years</td><td>No information about the builder</td></tr><tr><td>Form and contact</td><td>Short form, click-to-call, WhatsApp</td><td>Form only at the very bottom</td></tr></tbody></table></div><p>Put a sticky \"Enquire\" or WhatsApp button on mobile so the next step is always one tap away.</p>",
+   "id": "s3"
+  },
+  {
+   "h2": "Floor plans and price on request: gate or show?",
+   "html": "<p>Developers often ask whether to hide floor plans and prices behind a form. Both choices have a cost:</p><ul><li><strong>Gating</strong> (\"Download floor plans\") produces more leads, but more of them are people who wanted a PDF and never answer the call.</li><li><strong>Showing</strong> produces fewer leads, but those who enquire have already seen the layout and price band, so more of them visit.</li></ul><p>A middle path works well for many launches: show a small floor plan image and a starting price on the page, and offer the full-size plans, payment plan and price sheet on WhatsApp after the form. Then judge both versions on cost per site visit, not cost per lead. If the developer insists on \"price on request\", state the configuration and carpet area clearly so buyers can still self-qualify.</p>",
+   "id": "s4"
+  },
+  {
+   "h2": "One form, three fields, and fast follow-up",
+   "html": "<p>Every extra field lowers form completion, but a form that is too easy fills your CRM with junk. A practical balance:</p><ol><li>Name, mobile number with OTP verification, and one qualifying question (configuration or budget band).</li><li>A clear consent line saying you will call and message about the project, with a link to your privacy policy. India's Digital Personal Data Protection Act, 2023 and its rules are being phased in, so build this in now.</li><li>A WhatsApp button and a tracked click-to-call number as alternatives to the form.</li><li>An instant thank-you message on WhatsApp with the brochure, and a call from the sales team within minutes, not the next day.</li></ol><p>Send every lead to the CRM with its campaign source so you can see which ad, keyword and page produced site visits. We have built pages and lead flows like this for real estate brands including Suhana Group, where WhatsApp and instant-form lead ads ran alongside the website.</p>",
+   "id": "s5"
+  },
+  {
+   "h2": "Speed and mobile: the silent lead killer",
+   "html": "<p>A page that takes several seconds to load loses visitors before they see anything. Google's Core Web Vitals guidance treats a Largest Contentful Paint of 2.5 seconds or less, an Interaction to Next Paint of 200 milliseconds or less and a Cumulative Layout Shift of 0.1 or less as \"good\". Real estate pages usually fail on the first because of heavy renders and auto-playing videos.</p><ul><li>Compress images and serve them in modern formats at the size they are shown.</li><li>Replace an auto-playing walkthrough with a thumbnail that loads the video on tap.</li><li>Avoid sliders in the first screen; use one strong image.</li><li>Test on a mid-range Android phone on mobile data, not only on office Wi-Fi.</li></ul><figure style=\"margin:26px 0;padding:20px 22px;border-radius:18px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.03)\"><figcaption style=\"font-weight:700;margin-bottom:4px\">How landing page changes can shift cost per site visit</figcaption><p style=\"font-size:13px;opacity:.7;margin:0 0 10px\">Illustrative index (original page = 100) for explanation only, not client results.</p><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Original slow microsite</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:100%;background:#3DDC97;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">100</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Faster page, same layout</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:82%;background:#4D7CFF;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">82</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">+ clear first screen</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:70%;background:#9B6BFF;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">70</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">+ OTP form and WhatsApp</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:61%;background:#FF4FB4;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">61</b></div></figure>",
+   "id": "s6"
+  },
+  {
+   "h2": "Test one change at a time and measure site visits",
+   "html": "<p>Build one landing page per project and, for bigger launches, one per audience: end-users looking for a 3 BHK and investors looking at commercial units need different first screens. Change one thing at a time, such as the headline, gated vs open floor plans or form length, and give each version enough traffic before deciding.</p><p>Report on cost per verified lead and cost per site visit every week, alongside the ad metrics. For keyword and campaign set-up, read our guide to <a href=\"google-ads-for-real-estate-developers.html\">Google Ads for real estate developers</a>. If you want the page, ads and lead flow handled together, see our <a href=\"../real-estate-marketing-agency-delhi-ncr.html\">real estate marketing agency</a> page.</p>",
+   "id": "s7"
+  }
+ ],
+ "faqs": [
+  [
+   "What should a real estate landing page include?",
+   "Project name, location, configurations with carpet area, a starting price or price on request, the RERA number and website (and QR code where required), floor plans, a map with real travel times, developer track record and one short form with WhatsApp and call options."
+  ],
+  [
+   "Is the RERA number mandatory on a real estate landing page?",
+   "Under the RERA Act, a registered project's ads must carry its registration number and the authority's website, and a landing page that an ad sends traffic to should carry them too. UP RERA also requires the project QR code on ads. Check the latest state circulars before launch."
+  ],
+  [
+   "Should I show the price on a property landing page?",
+   "Showing a starting price usually brings fewer but better leads who are more likely to visit. If the developer prefers price on request, show the configuration and carpet area clearly and send the price sheet on WhatsApp after the form."
+  ],
+  [
+   "Landing page or Meta instant form: which is better for real estate leads?",
+   "Instant forms are cheaper per lead but often lower intent. Landing pages cost more per lead but give buyers more information before they enquire. Many projects run both and compare cost per site visit."
+  ]
+ ],
+ "related": [
+  [
+   "real-estate-marketing-agency-delhi-ncr.html",
+   "Service",
+   "Real estate marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/rera-compliant-real-estate-ads-delhi-ncr.html",
+   "Guide",
+   "RERA-compliant real estate ads"
+  ],
+  [
+   "blog/google-ads-for-real-estate-developers.html",
+   "Guide",
+   "Google Ads for real estate developers"
+  ]
+ ],
+ "cta_h2": "Want a landing page that books more site visits?",
+ "cta_p": "Send us your project page and current ad spend. We'll review the first screen, RERA details, form and speed and send you a free fix list.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on real estate landing pages and I'd like a free review of my project page.",
+ "date": "2026-12-25",
+ "llms_section": "Industry guides"
+}
