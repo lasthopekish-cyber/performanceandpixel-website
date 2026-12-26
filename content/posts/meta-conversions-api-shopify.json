@@ -1,0 +1,89 @@
+{
+ "slug": "meta-conversions-api-shopify",
+ "seo_title": "Meta Conversions API for Shopify: Fix Missing Purchases",
+ "description": "Meta Conversions API for Shopify, explained for Indian D2C brands: why purchases go missing, how deduplication works, and a step-by-step pixel plus CAPI audit.",
+ "headline": "Meta Conversions API for Shopify: why purchases go missing and how to fix pixel plus CAPI",
+ "card_title": "Meta Conversions API for Shopify",
+ "card_text": "Why Meta shows fewer purchases than Shopify, what changed in Shopify's data sharing in November 2026, and a step-by-step audit to fix it.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "Meta CAPI for Shopify",
+ "date": "2026-12-26",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Purchase tracked",
+  "Match quality up"
+ ],
+ "accent": "#4D7CFF",
+ "intro": "<p>Say Shopify shows 120 orders this week and Meta Ads Manager shows 70: your campaigns are learning from little more than half of what actually sold. Setting up the <strong>Meta Conversions API for Shopify</strong> properly is the fix most D2C brands skip, because the Shopify app says \"connected\" and everyone assumes the job is done.</p><p>This guide is for Indian Shopify brands running Meta ads. It explains what the pixel and Conversions API (CAPI) each do, what changed in Shopify's data-sharing settings in November 2026, why purchases still go missing with third-party checkouts and COD, and a step-by-step audit you can run in an afternoon. If you have not yet sorted the basics of your store, start with our <a href=\"shopify-marketing-agency-delhi-ncr.html\">pre-ads Shopify checklist</a> and come back here.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "Pixel vs Conversions API: what each one does",
+   "html": "<p>The Meta pixel runs in the shopper's browser. It fires events such as ViewContent, AddToCart, InitiateCheckout and Purchase as people move through the store. It is fast and catches browsing behaviour well, but ad blockers, browser privacy settings and slow mobile connections stop some events from ever reaching Meta.</p><p>The Conversions API sends the same events from server to server. Shopify's help centre notes that data sent this way cannot be blocked by browser-based ad blockers, and it can include customer details such as email and phone number that help Meta match the event to a person.</p><div class=\"tablewrap\"><table><thead><tr><th></th><th>Meta pixel</th><th>Conversions API</th></tr></thead><tbody><tr><td>Where it runs</td><td>Shopper's browser</td><td>Shopify's servers</td></tr><tr><td>Blocked by ad blockers</td><td>Often</td><td>No</td></tr><tr><td>Customer details for matching</td><td>Limited (cookies, browser data)</td><td>Email, phone, name, location, plus browser IDs</td></tr><tr><td>Main risk</td><td>Missing events</td><td>Double counting if not deduplicated</td></tr></tbody></table></div><p>Meta recommends running both, sending the same events through each, and letting it deduplicate. That redundancy is the point.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "What changed in Shopify's Meta data sharing in November 2026",
+   "html": "<p>Shopify used to offer three data-sharing levels in the Facebook and Instagram channel: Standard, Enhanced and Maximum. Its help centre now says these options are no longer available from 11 November 2026. Customer data sharing turns on when you connect a Meta pixel, and the channel sends events through both the pixel and the Conversions API.</p><p>There is a catch for older stores. According to Shopify, a store that had saved the Standard setting, or turned data sharing off, before that date does not send Conversions API events. Shopify says reinstalling the channel is the way to start sending them, and that this can affect your Facebook Shop, Instagram Shopping and catalogue, so plan it carefully rather than clicking through in the middle of a sale.</p><p>If your store was set up years ago by a different agency or developer, check this first. It is the single most common reason we see brands with no server events at all.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Why purchases still go missing on Indian Shopify stores",
+   "html": "<p>Even with CAPI switched on, several India-specific set-ups break Purchase tracking:</p><ul><li><strong>Third-party checkouts.</strong> Many Indian brands use one-click checkout apps for COD and UPI. Shopify Community threads report that Shopify's checkout_completed pixel event does not fire for some third-party checkouts, which means the Purchase may never reach Meta through Shopify's channel. Ask your checkout provider exactly how Purchase reaches Meta, through its own Meta integration or yours, and test it.</li><li><strong>Duplicate pixels.</strong> An old pixel pasted into theme code plus the Shopify channel plus a tracking app can send two or three Purchase events with different IDs. Meta cannot deduplicate those, so reported purchases look inflated and optimisation gets confused.</li><li><strong>COD and RTO.</strong> A COD order fires Purchase when it is placed, not when it is delivered. If a large share comes back as RTO, Meta is optimising towards buyers who never pay. Our guide to <a href=\"cod-vs-prepaid-d2c-india.html\">COD vs prepaid for D2C brands</a> covers confirmation flows that reduce this.</li><li><strong>Custom thank-you pages or post-purchase upsell apps</strong> that move the buyer away from Shopify's order status page before the event fires.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "h2": "How deduplication works, and why it matters",
+   "html": "<p>When the pixel and CAPI both send a Purchase, Meta needs to know they are the same order. Its developer documentation describes two methods:</p><ol><li><strong>event_id plus event_name (recommended):</strong> the browser event's eventID must match the server event's event_id, and the event names must match exactly.</li><li><strong>fbp or external_id plus event_name:</strong> works mainly when the browser event arrives first and the server event follows.</li></ol><p>Meta only deduplicates events received within 48 hours of the first event with a given event_id. Shopify's native channel handles event IDs for you. Problems start when a developer or app sends extra server events with its own IDs.</p><p>To check, open Events Manager, select the Purchase event and look at the deduplication and \"received from\" details. You want to see events arriving from both browser and server, with a high share deduplicated.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Event Match Quality: help Meta recognise your buyers",
+   "html": "<p>Meta scores each web event's Event Match Quality (EMQ) out of 10, based on how well the customer details sent with it let Meta match the event to an account. Its Conversions API best-practice page lists email, phone number, first and last name and IP address among the high-value parameters, alongside browser IDs such as fbp and fbc.</p><p>Ways to lift it on Shopify:</p><ul><li>Collect phone and email early in checkout, which Indian shoppers expect anyway for delivery updates.</li><li>Avoid tracking apps that strip customer details from server events.</li><li>Make sure the fbc click ID survives from the ad click to checkout; aggressive redirects and link shorteners can drop it.</li></ul><p>Treat EMQ as a health check, not a target to chase decimal by decimal. A steady Purchase EMQ with full event coverage matters more than a perfect score on PageView.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "A step-by-step pixel plus CAPI audit",
+   "html": "<p>Run this before you raise budgets or blame creatives:</p><ol><li><strong>Count your pixels.</strong> Search the theme code and installed apps for pixel IDs. Keep one pixel, connected through Shopify's channel.</li><li><strong>Confirm server events.</strong> In Events Manager, Purchase should show both browser and server as sources. If server is missing, check the November 2026 data-sharing note above.</li><li><strong>Place test orders</strong> using Test Events: one prepaid, one COD and one through your third-party checkout if you have it. Each should appear once, deduplicated.</li><li><strong>Compare weekly totals.</strong> Meta will never match Shopify exactly because of attribution windows and people who never saw an ad, but a gap that suddenly widens points to broken tracking.</li><li><strong>Check consent and privacy.</strong> Shopify reminds merchants that data sharing is their choice and their privacy policy must explain it. India's DPDP Rules, notified in November 2025, are being phased in over 18 months, so review consent wording with your legal adviser.</li><li><strong>Set up GA4 as a second view</strong> so you are not relying on Meta's own numbers to judge Meta.</li></ol><p>When we take over accounts, including for D2C brands like Biogetica where we manage Google Tag Manager and GA4 alongside paid media, tracking is always the first week's work. Our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency</a> page explains how that first audit fits into a 90-day plan.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "Does Shopify automatically use the Meta Conversions API?",
+   "For most stores, yes. Shopify says that from 11 November 2026 customer data sharing turns on when you connect a Meta pixel, sending events through the pixel and the Conversions API. Older stores that had saved the Standard setting or turned sharing off may need to reinstall the channel."
+  ],
+  [
+   "Why does Meta show fewer purchases than Shopify?",
+   "Common causes are ad blockers stopping the pixel, missing server events, third-party checkouts that don't pass Purchase to Meta, and attribution windows. Orders from people who never saw or clicked an ad will never appear in Meta either."
+  ],
+  [
+   "How do I stop duplicate purchase events on Shopify?",
+   "Keep one Meta pixel connected through Shopify's channel, remove old pixel code from the theme, and make sure any extra server integration uses the same event_id and event_name as the browser event. Meta deduplicates events received within 48 hours."
+  ],
+  [
+   "What is a good Event Match Quality score?",
+   "Meta scores EMQ out of 10 and does not publish a pass mark. Aim for a steady, reasonably high score on Purchase by sending email and phone with server events, and treat sudden drops as a sign something broke."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/shopify-marketing-agency-delhi-ncr.html",
+   "Guide",
+   "What a Shopify marketing agency should fix first"
+  ],
+  [
+   "blog/meta-ads-account-structure-d2c.html",
+   "Guide",
+   "Meta ads account structure for D2C brands"
+  ]
+ ],
+ "cta_h2": "Not sure Meta is seeing all your orders?",
+ "cta_p": "Share your Shopify store and checkout set-up. We'll run a free pixel and Conversions API audit and show you where purchases are going missing.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on Meta Conversions API for Shopify and I'd like a free tracking audit."
+}
