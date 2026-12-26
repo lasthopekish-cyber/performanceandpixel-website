@@ -1,0 +1,94 @@
+{
+ "slug": "cod-vs-prepaid-d2c-india",
+ "seo_title": "COD vs Prepaid for D2C Brands in India: Cut RTO, Keep Sales",
+ "description": "COD vs prepaid for D2C brands in India: the real cost of an RTO, COD confirmation, prepaid incentives that work and ad tracking based on delivered orders.",
+ "headline": "COD vs prepaid for D2C brands in India: cut RTO without losing sales",
+ "card_title": "COD vs prepaid for D2C brands in India",
+ "card_text": "The real cost of a returned COD order, how to confirm COD, nudge prepaid honestly and stop your ads optimising for orders that never get delivered.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "COD vs prepaid",
+ "date": "2026-12-26",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Prepaid order",
+  "Delivered"
+ ],
+ "accent": "#3DDC97",
+ "intro": "<p>Every D2C founder in India eventually asks the same question: should we keep cash on delivery, push customers to pay online, or switch COD off? The honest answer on <strong>COD vs prepaid for D2C brands in India</strong> is that turning COD off usually costs sales, and leaving it unmanaged usually costs profit. The goal is to keep the customers COD brings in while cutting the orders that come back.</p><p>This guide explains what a returned COD order really costs, how to confirm COD orders before they ship, which prepaid incentives work without annoying customers, and how to make sure Meta and Google learn from delivered orders rather than placed ones.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "COD vs prepaid for D2C brands in India: why COD still matters",
+   "html": "<p>Cash on delivery is still how a large share of Indians shop online. Razorpay, citing ET Prime Research (2024), says 60 to 65% of e-commerce orders in India are placed with COD. Many first-time buyers will not pay in advance to a brand they found on Instagram yesterday.</p><p>The problem is what happens after the order. Meesho's IPO prospectus, as summarised by ClickPost, showed delivery success of about 76% for COD orders against about 96% for prepaid orders in the first half of FY26. ClickPost's own D2C network data for FY2026 put RTO (return to origin) at 37.51% for COD orders against 5.28% for prepaid. Rates differ widely by category, price point and region, so measure your own, but the gap is consistent: COD orders come back far more often.</p><p>An RTO is not a customer return after use. It is an order that never reached the customer: refused at the door, not reachable, wrong address or ordered on impulse and forgotten.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "What a returned COD order really costs",
+   "html": "<p>RTO cost is more than return shipping. ClickPost estimates the loaded cost of one RTO at about ₹350 on a ₹1,200 order (a range of ₹285 to ₹490), including two-way shipping, the ad cost of acquiring that order, packaging and stock held up in transit.</p><p>Here is how that changes the economics of one order. The RTO rates below are illustrative, to show the method; use your own numbers.</p><div class=\"tablewrap\"><table><thead><tr><th>Per ₹1,200 order (illustrative)</th><th>COD</th><th>Prepaid</th></tr></thead><tbody><tr><td>RTO rate</td><td>30%</td><td>5%</td></tr><tr><td>Cost per RTO</td><td>₹350</td><td>₹350</td></tr><tr><td>Expected RTO cost per order placed</td><td>₹105</td><td>₹17.50</td></tr><tr><td>Payment gateway fee (example 2%)</td><td>₹0</td><td>₹24</td></tr><tr><td>COD handling charged by courier (example)</td><td>₹40</td><td>₹0</td></tr><tr><td>Approximate extra cost per order</td><td>₹145</td><td>₹41.50</td></tr></tbody></table></div><p>In this example a COD order costs about ₹100 more than a prepaid one. That is the budget you can spend on a prepaid incentive and still come out ahead. Plug the result into your break-even ROAS, as explained in our guide to <a href=\"d2c-roas-mer-contribution-margin.html\">ROAS, MER and contribution margin</a>.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Confirm COD orders before they ship",
+   "html": "<p>The cheapest RTO is the one you never ship. A confirmation step catches fake, impulse and wrong-address orders.</p><ol><li><strong>Send a WhatsApp confirmation within minutes</strong> of a COD order, with buttons to confirm, change the address or cancel.</li><li><strong>Follow up unconfirmed orders</strong> with an IVR or agent call after a few hours.</li><li><strong>Hold, do not ship, orders that stay unconfirmed</strong> after your cut-off (for example 24 hours), then cancel politely.</li><li><strong>Check the address</strong> for missing flat numbers, landmarks and mismatched pincodes before the label is printed.</li><li><strong>Offer a switch to prepaid</strong> in the confirmation message, with a small reason to do it.</li></ol><p>Track how many COD orders are confirmed, cancelled and delivered each week. If confirmation cancels a lot of orders from one ad set, the problem is the ad or audience, not logistics.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Prepaid incentives that don't feel like a penalty",
+   "html": "<p>Customers respond better to a reward for paying online than a punishment for choosing COD.</p><ul><li><strong>Prepaid discount or cashback:</strong> a small percentage off, shown clearly on the product page and at checkout.</li><li><strong>Free shipping or a free sample on prepaid orders.</strong></li><li><strong>Partial COD:</strong> a small advance paid by UPI, with the rest on delivery. It filters out casual orders while keeping customers who want to pay at the door.</li><li><strong>UPI first at checkout:</strong> many shoppers who pick COD simply find card payment slow. A one-tap UPI option converts some of them.</li><li><strong>Trust signals:</strong> clear return policy, real reviews and a support number reduce the fear that drives COD.</li></ul><p>Be careful with extra COD fees. In 2025 the Department of Consumer Affairs said it was examining extra charges on cash-on-delivery orders by e-commerce platforms as a possible dark pattern, according to reports in The Tribune and Inc42. If you charge for COD, show the fee upfront on the product page and in the cart, never as a surprise at the last step, and check the current consumer protection rules before you launch.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "COD rules by pincode, product and customer",
+   "html": "<p>You do not have to offer COD to everyone. Use your own delivery data to set rules.</p><div class=\"tablewrap\"><table><thead><tr><th>Rule</th><th>When to use it</th></tr></thead><tbody><tr><td>Disable COD for pincodes with very high RTO</td><td>When a pincode's COD RTO stays far above your average for several weeks</td></tr><tr><td>Cap the COD order value</td><td>For expensive orders where one RTO wipes out the margin of several orders</td></tr><tr><td>Prepaid only for personalised or made-to-order products</td><td>When a returned item cannot be resold</td></tr><tr><td>Prepaid only for repeat refusers</td><td>When a phone number or address has refused deliveries before</td></tr><tr><td>Keep COD open for first orders in strong pincodes</td><td>When COD clearly brings new customers who later buy prepaid</td></tr></tbody></table></div><p>Review these rules monthly. A pincode can improve once a better courier serves it.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Tell your ad platforms which orders count",
+   "html": "<p>Meta and Google optimise for whatever you call a purchase. If you send every COD order as a full-value purchase the moment it is placed, the algorithms will find more people who place orders, including people who refuse them.</p><ul><li><strong>Send confirmed or delivered orders back</strong> through the Conversions API or offline conversion uploads where possible.</li><li><strong>Adjust conversion value</strong> for unconfirmed COD orders, or value prepaid purchases at their full amount and COD at a lower expected value.</li><li><strong>Compare ad sets on delivered revenue</strong>, not placed revenue. An ad set with a high ROAS on placed orders can lose money once RTO is counted.</li></ul><p>This fits naturally with a clean <a href=\"meta-ads-account-structure-d2c.html\">Meta ads account structure</a>: fewer campaigns, each judged on delivered orders. For checkout and product page fixes that lift prepaid share, see our guide to <a href=\"d2c-website-conversion-rate-optimisation.html\">D2C conversion rate optimisation</a>.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "A weekly COD dashboard",
+   "html": "<p>Review these numbers every week, by channel and campaign:</p><ul><li>Prepaid share of orders</li><li>COD confirmation and cancellation rates</li><li>RTO rate for COD and for prepaid, by pincode and courier</li><li>Delivered revenue and contribution margin after RTO</li><li>Cost per delivered order from ads</li></ul><p>If you want a team that looks at ads, checkout and delivery data together, our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency</a> in Delhi NCR starts every engagement with this audit.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "Should a D2C brand in India stop offering cash on delivery?",
+   "Usually not entirely. COD still brings in many first-time buyers. Most brands do better by confirming COD orders, rewarding prepaid payments and restricting COD only where their own data shows very high RTO."
+  ],
+  [
+   "What is a normal RTO rate for COD orders in India?",
+   "It varies widely by category, price and region. ClickPost's FY2026 D2C network data showed 37.51% RTO for COD orders against 5.28% for prepaid, but your own rate is the one to plan around."
+  ],
+  [
+   "How can I convert COD orders to prepaid?",
+   "Offer a small prepaid discount, free shipping or partial COD with a UPI advance, make UPI the fastest option at checkout, and offer a switch to prepaid in the WhatsApp confirmation message."
+  ],
+  [
+   "Is it legal to charge an extra fee for cash on delivery in India?",
+   "The Department of Consumer Affairs examined extra COD charges as a possible dark pattern in 2025. If you charge one, disclose it clearly upfront and check the current consumer protection rules or take legal advice."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/d2c-website-conversion-rate-optimisation.html",
+   "Guide",
+   "D2C website conversion rate optimisation"
+  ],
+  [
+   "blog/d2c-roas-mer-contribution-margin.html",
+   "Guide",
+   "ROAS, MER and contribution margin"
+  ]
+ ],
+ "cta_h2": "Losing margin to RTO?",
+ "cta_p": "Share your COD share and RTO rate. We'll send a free review of your checkout, confirmation flow and ad tracking.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on COD vs prepaid and I'd like a review of our RTO and checkout."
+}
