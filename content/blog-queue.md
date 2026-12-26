@@ -14,8 +14,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing in sonia vihar and karawal nagar | Solar | North-East Delhi dense colonies: small roofs, Tata Power-DDL process and Hindi WhatsApp selling (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today)
 - [ ] solar marketing in sangam vihar and devli | Solar | South Delhi's dense unplanned belt: affordability, roof strength and BRPL paperwork (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today)
 - [ ] solar marketing in preet vihar and anand vihar | Solar | East Delhi builder floors and shop-houses on BYPL: shared terraces and commercial meters (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today)
-- [ ] solar marketing in greater noida west gaur city | Solar | flat-owner champions and AOA common-area plants in NPCL's high-rise belt
-- [ ] solar marketing for car washes and auto detailing studios ncr | Solar | pumps, pressure washers and daytime loads in small leased sites
+- [ ] solar marketing in greater noida west gaur city | Solar | flat-owner champions and AOA common-area plants in NPCL's high-rise belt (skipped 26 Dec 2026: overlaps heavily with blog/solar-marketing-noida-extension.html, which already covers AOA common-area solar in Greater Noida West; needs a different angle)
 - [ ] solar marketing for laundries and dry-cleaning plants ncr | Solar | daytime machine loads, hot-water limits and honest PV sizing
 - [ ] solar marketing for gaushalas and charitable trusts ncr | Solar | donor-funded systems, trust paperwork and community trust
 - [ ] solar marketing for old age homes and ngo buildings delhi ncr | Solar | round-the-clock care loads, donors and CSR partners
@@ -29,6 +28,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing in noida sector 50 and 51 | Solar | plotted Noida sectors with independent homes: PVVNL Noida process and RWA talks
 
 ## Published
+- [x] solar marketing for car washes and auto detailing studios ncr | Solar | pumps, pressure washers and daytime loads in small leased sites → blog/solar-marketing-car-washes-detailing-studios-ncr.html
 - [x] solar marketing in meerut road industrial area ghaziabad | Solar | older Ghaziabad factory belt: PVVNL net billing and owner-run units → blog/solar-marketing-meerut-road-industrial-area-ghaziabad.html
 - [x] solar marketing in faridabad sector 31 and 37 | Solar | Faridabad's older plotted sectors and small units: DHBVN feasibility and two-meter homes (taken 26 Dec 2026 after the six Delhi locality lines above were skipped for today's Mahipalpur post; angle: builder-floor/two-meter buyer table incl. landlord of let-out floors and Anangpur Dairy shops/dairies, net-metering credit stays with the connection so owner meter first, Delhi-border leaks (Delhi ₹26,000/kW top-up not for Faridabad, Badarpur on BRPL vs DHBVN, exclude 110044), DHBVN bill checks, central subsidy + Haryana Antyodaya PPP note, PM Surya Ghar reopening 4 Jan 2027 4 pm + 7/30-day + 25% cap + loans stop 28 Feb 2027 + 31 Mar 2027, hybrid for summer cuts, six form questions; sharper than old-faridabad and NIT posts) → blog/solar-marketing-faridabad-sector-31-37.html
 - [x] solar marketing in sector 56 and 57 gurugram | Solar | HUDA plotted homes and group housing on Golf Course Extension: DHBVN and society approvals → blog/solar-marketing-sector-56-57-gurugram.html
