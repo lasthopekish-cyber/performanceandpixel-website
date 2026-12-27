@@ -1,0 +1,94 @@
+{
+ "slug": "real-estate-crm-lead-routing",
+ "seo_title": "Real Estate CRM and Lead Routing for Delhi NCR Sales Teams",
+ "description": "Real estate CRM and lead routing for Delhi NCR developers: speed to lead, round-robin rules, missed-call alerts and reports that stop paid leads going cold.",
+ "headline": "Real estate CRM and lead routing: speed to lead, round-robin rules and missed-call alerts",
+ "card_title": "Real estate CRM and lead routing",
+ "card_text": "Set up routing rules, response targets and alerts so every Meta, Google and portal lead gets a call in minutes, not hours.",
+ "category": "Real estate",
+ "kicker": "Real estate marketing",
+ "crumb": "Real estate CRM and lead routing",
+ "date": "2026-12-27",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Lead called in 4 min",
+  "Site visit booked"
+ ],
+ "accent": "#4F7CFF",
+ "intro": "<p>Most real estate marketing budgets in Delhi NCR are not wasted in the ad account. They are wasted after the lead arrives: a form fill from a Meta ad on a Saturday night sits in a spreadsheet until Monday, two sales executives call the same buyer, and a third lead never gets called at all. A good <strong>real estate CRM and lead routing</strong> setup fixes this before you spend another rupee on ads.</p><p>This guide explains how to route leads from every source to the right person in minutes, which rules to use for pre-sales and sales teams, how to handle missed calls and after-hours enquiries, and which reports tell you whether your marketing is really producing site visits. It applies to developers, channel partners and large broker teams in Gurugram, Noida, Ghaziabad, Faridabad and Delhi.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "Why speed to lead decides site visits",
+   "html": "<p>A property buyer who fills a form usually fills two or three more for competing projects within the hour. The first developer to call with a clear answer on price, possession and a visit slot tends to get the Sunday visit. A widely cited 2011 Harvard Business Review study, “The Short Life of Online Sales Leads” by James Oldroyd, Kristina McElheran and David Elkington, found that most companies respond far too slowly, and that firms contacting a lead within an hour were much more likely to qualify it than those who waited longer.</p><p>In practice, set a target that your team can actually meet: for example, a first call within five minutes during working hours and a WhatsApp acknowledgement within one minute at any time. Then build the CRM rules to make that target the default, not a matter of who happens to check their phone.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Get every lead source into one CRM",
+   "html": "<p>Routing only works if leads land in one place automatically. List every source and how it connects:</p><div class=\"tablewrap\"><table><thead><tr><th>Source</th><th>How to connect it</th><th>What to capture</th></tr></thead><tbody><tr><td>Meta instant forms</td><td>Native CRM integration or a webhook connector</td><td>Project, BHK interest, budget answer, ad and campaign name</td></tr><tr><td>Google Ads lead forms and landing pages</td><td>Lead form webhook; website form posting to the CRM API</td><td>Keyword or campaign, GCLID for offline conversion upload</td></tr><tr><td>Property portals</td><td>Portal email parser or API, depending on the portal</td><td>Listing, portal name, buyer message</td></tr><tr><td>Calls to tracking numbers</td><td>IVR or call tracking tool linked to the CRM</td><td>Number called, call recording, missed or answered</td></tr><tr><td>Click-to-WhatsApp ads</td><td>WhatsApp Business Platform provider linked to the CRM</td><td>First message, ad referral, chat transcript</td></tr><tr><td>Walk-ins and channel partners</td><td>Mobile app or a simple form for site staff</td><td>Partner name, so attribution and brokerage disputes are clear</td></tr></tbody></table></div><p>Use the same project and source names everywhere. If Meta calls it “Sector 150 Launch” and the portal calls it “S150 Towers”, your reports will never add up.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Lead routing rules for pre-sales and sales teams",
+   "html": "<p>There is no single best rule. Pick the one that fits your team size and how many projects you sell.</p><ol><li><strong>Round-robin:</strong> leads go to each available executive in turn. Simple and fair for a small team selling one project.</li><li><strong>Weighted round-robin:</strong> better performers or full-time staff get a larger share. Useful once you have conversion data per person.</li><li><strong>Project or location based:</strong> Dwarka Expressway leads go to the Gurugram team, Noida Expressway leads to the Noida team. Essential when you sell several projects.</li><li><strong>Language or market based:</strong> NRI leads go to the person who handles international time zones and documentation.</li><li><strong>Claim-based with a timer:</strong> a lead is offered to the team; whoever claims it must call within a set time or it moves on automatically.</li></ol><p>Most developers in NCR use a two-step setup: a pre-sales team calls and qualifies every new lead, then hands qualified buyers to a sales manager who books the visit. Make the handover a CRM status change with a required note, so the sales manager never calls a buyer cold.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Missed calls, after-hours leads and reassignment",
+   "html": "<p>Plenty of leads arrive when nobody is at a desk: late evenings, Sundays at the site, festival weekends. Plan for them:</p><ul><li><strong>Instant acknowledgement:</strong> an automatic WhatsApp message with the project name, a brochure link that carries the RERA registration number, and a choice of call-back times.</li><li><strong>Missed-call alerts:</strong> when a buyer calls a tracking number and nobody answers, the CRM should create a task and alert the assigned executive and their manager.</li><li><strong>Escalation timers:</strong> if a lead is not called within your target time, reassign it and notify the team lead. Review these escalations weekly; repeated ones are a coaching or staffing issue.</li><li><strong>Attempt rules:</strong> set a minimum number of call attempts over several days, at different times, before a lead can be marked “not reachable”.</li></ul><p>For the conversation that follows the first call, our guide to <a href=\"real-estate-site-visit-conversion.html\">real estate site visit conversion</a> covers call scripts, reminders and pickup offers.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Statuses and reports that show real lead quality",
+   "html": "<p>Keep lead statuses short and clear, for example: new, contacted, qualified, visit scheduled, visit done, negotiation, booked, lost (with a reason). Then report these numbers by source, campaign and project every week:</p><ul><li>Median time to first call, not the average, which hides the leads called days later.</li><li>Contact rate: the share of leads reached at least once.</li><li>Qualified rate and cost per qualified lead.</li><li>Site visits and cost per site visit.</li><li>Lost reasons, such as wrong budget, wrong location, already bought or fake number.</li></ul><p>Send qualified and visited statuses back to Meta and Google as offline conversions where your setup allows it. The platforms then learn to find more buyers like those who visited, not just people who fill forms. This is the single biggest step most NCR developers skip.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Consent and data rules to keep in mind",
+   "html": "<p>Buyer phone numbers are personal data. India's Digital Personal Data Protection Act, 2023 now has rules in place: the government notified the Digital Personal Data Protection Rules in November 2025, with most obligations phased in over 18 months, as set out in the <a href=\"https://pib.gov.in/PressReleasePage.aspx?PRID=2190655\" rel=\"noopener\" target=\"_blank\">PIB backgrounder</a>. In practical terms, tell people on your forms why you are collecting their number and that you will call and message them about the project, restrict CRM exports to the people who need them, and remove access when staff or channel partners leave. Take legal advice on your exact obligations; we are not lawyers.</p><p>Your WhatsApp templates and brochures also need to carry the correct RERA details for each project. Our guide to <a href=\"rera-compliant-real-estate-ads-delhi-ncr.html\">RERA-compliant real estate ads in Delhi NCR</a> lists what UP RERA and HRERA expect.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "A 30-day plan to fix real estate CRM and lead routing",
+   "html": "<ol><li><strong>Week 1:</strong> list every lead source, connect each to the CRM and standardise project and source names.</li><li><strong>Week 2:</strong> set routing rules, the first-call target, escalation timers and the after-hours WhatsApp reply.</li><li><strong>Week 3:</strong> clean up statuses and lost reasons, train the team, and start the weekly report.</li><li><strong>Week 4:</strong> switch on offline conversion uploads to Meta and Google and compare cost per site visit by campaign.</li></ol><p>We have run real estate campaigns for brands including Godrej Properties, Heliconia and Suhana Group, and we treat the CRM as part of the campaign, not an afterthought. See our <a href=\"../real-estate-marketing-agency-delhi-ncr.html\">real estate marketing agency in Delhi NCR</a> page for how we work. We do not promise a fixed number of bookings, but a tight routing setup is usually the cheapest improvement a sales team can make.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "What is lead routing in real estate CRM?",
+   "Lead routing is the set of rules a CRM uses to assign each new enquiry to a salesperson automatically, for example in turn (round-robin), by project or location, or by language. Good routing makes sure every lead is called quickly and by the right person."
+  ],
+  [
+   "How fast should a real estate lead be called?",
+   "As fast as your team can reliably manage. Many developers aim for a first call within five minutes during working hours and an instant WhatsApp acknowledgement at other times, with automatic reassignment if the target is missed."
+  ],
+  [
+   "Which CRM is best for real estate developers in India?",
+   "Several India-focused real estate CRMs and general CRMs can work. Choose one that connects natively to Meta, Google, portals, call tracking and WhatsApp, supports routing and escalation rules, and can send offline conversions back to ad platforms."
+  ],
+  [
+   "How do I stop real estate leads from going cold?",
+   "Connect all lead sources to one CRM, send an instant acknowledgement, route leads automatically, set escalation timers for uncalled leads, require several call attempts before closing a lead, and review median response time every week."
+  ]
+ ],
+ "related": [
+  [
+   "real-estate-marketing-agency-delhi-ncr.html",
+   "Service",
+   "Real estate marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/real-estate-site-visit-conversion.html",
+   "Guide",
+   "Real estate site visit conversion"
+  ],
+  [
+   "blog/real-estate-whatsapp-marketing.html",
+   "Guide",
+   "Real estate WhatsApp marketing"
+  ]
+ ],
+ "cta_h2": "Are your property leads being called fast enough?",
+ "cta_p": "Share how your leads flow today. We'll map the gaps in routing, follow-up and reporting and suggest fixes, free.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on real estate CRM and lead routing and I'd like help fixing our lead follow-up."
+}

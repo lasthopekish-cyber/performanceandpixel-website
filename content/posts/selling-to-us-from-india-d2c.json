@@ -1,0 +1,94 @@
+{
+ "slug": "selling-to-us-from-india-d2c",
+ "seo_title": "Selling to the US from India: D2C Ads Guide for Brands",
+ "description": "Selling to the US from India as a D2C brand: Google and Meta ads for US and Canada, duties after de minimis, landed cost, claims rules and tracking.",
+ "headline": "Selling to the US from India: how D2C brands run Google and Meta ads for US and Canada customers",
+ "card_title": "Selling to the US from India for D2C brands",
+ "card_text": "Landed cost after the end of de minimis, campaign structure for US and Canada, claims rules and the tracking you need before scaling.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C and ecommerce marketing",
+ "crumb": "Selling to the US from India",
+ "date": "2026-12-27",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "First US order",
+  "Canada repeat buyer"
+ ],
+ "accent": "#2FA37A",
+ "intro": "<p>Plenty of D2C founders in Delhi NCR look at US order values and think the maths is easy: higher prices, bigger baskets, more buyers. <strong>Selling to the US from India</strong> can work well for the right products, but the rules changed sharply in 2025, ad costs are higher, and a campaign that works in Mumbai rarely works in Texas without changes.</p><p>This guide is for Indian D2C brands that want to run Google and Meta ads for US and Canada customers. It covers whether your numbers still work after duties, how to structure campaigns, the claims rules that catch Indian brands out, the tracking you need, and how to test without betting the business.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "What changed for Indian brands shipping to the US",
+   "html": "<p>Until August 2025, most small parcels worth under $800 entered the US duty-free under the “de minimis” exemption. That made shipping individual orders from India to US customers cheap and simple. The US suspended the exemption for all countries from 29 August 2025, as reported by <a href=\"https://www.outlookbusiness.com/economy-and-policy/us-suspends-de-minimis-duty-exemption-what-it-means-for-small-indian-online-sellers\" rel=\"noopener\" target=\"_blank\">Outlook Business</a>, so every shipment now goes through customs and can attract duty, whatever its value.</p><p>Tariffs on Indian-origin goods have also changed several times since 2025. In December 2026, news reports said India and the US had signed an interim trade agreement with a reported 17% tariff on eligible Indian goods, but the final rate and effective date were still to be confirmed. Treat any figure you read as provisional: check the current duty for your product's HS code with your courier or customs broker before you set US prices, and recheck it every quarter.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Work out landed cost and break-even ROAS first",
+   "html": "<p>Before you spend on US ads, build a landed-cost sheet per product. The example below is illustrative, using round numbers, to show the structure.</p><div class=\"tablewrap\"><table><thead><tr><th>Line</th><th>Illustrative amount (US$)</th><th>Notes</th></tr></thead><tbody><tr><td>Selling price</td><td>60.00</td><td>What the US customer pays</td></tr><tr><td>Product cost</td><td>9.00</td><td>Including packaging</td></tr><tr><td>International shipping</td><td>14.00</td><td>Courier rate for the weight and zone</td></tr><tr><td>Duty and clearance</td><td>6.00</td><td>Depends on HS code and the current tariff</td></tr><tr><td>Payment and currency fees</td><td>3.00</td><td>Gateway, cross-border and conversion charges</td></tr><tr><td>Returns and replacements allowance</td><td>3.00</td><td>Returns from the US are rarely worth shipping back</td></tr><tr><td><strong>Contribution before ads</strong></td><td><strong>25.00</strong></td><td>About 42% of the selling price</td></tr></tbody></table></div><p>In this example, break-even ROAS is 60 ÷ 25 = 2.4. If US CPMs mean you can only reach a ROAS of 1.8 on first orders, you need either a higher price, a bundle that raises order value, or strong repeat purchase to make it work. Our guide to <a href=\"d2c-roas-mer-contribution-margin.html\">ROAS, MER and contribution margin for D2C brands</a> explains the method in detail.</p><p>Also decide who pays duty. Charging it at checkout (delivered duty paid) avoids the customer getting a surprise bill from the courier, which is one of the fastest ways to earn refund requests and bad reviews.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Google Ads for US and Canada customers",
+   "html": "<ul><li><strong>Merchant Center:</strong> create a feed with US dollar prices for the US and Canadian dollar prices for Canada, set shipping and returns policies for each country, and make sure the landing page shows the same price and delivery time.</li><li><strong>Separate campaigns by country:</strong> CPCs, conversion rates and delivery times differ, so do not let one Performance Max campaign mix the US, Canada and India.</li><li><strong>Brand and non-brand split:</strong> run brand search separately so Performance Max does not take credit for people who already know you.</li><li><strong>Ad scheduling:</strong> the US East Coast is 9.5 to 10.5 hours behind India depending on daylight saving, and the West Coast more. Review performance in the account's time zone, not IST.</li></ul><p>Our guide to <a href=\"google-shopping-performance-max-d2c.html\">Google Shopping and Performance Max for D2C</a> covers feed and campaign structure in more depth.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Meta ads that work for American buyers",
+   "html": "<p>Meta usually drives most first purchases for new D2C brands in the US. Three things matter more than targeting:</p><ol><li><strong>Creative that feels local.</strong> US buyers respond to plain-spoken benefits, clear prices in dollars and visible delivery times. Indian origin can be a strength for Ayurvedic, textile or craft products, so explain it rather than hide it.</li><li><strong>Social proof that is real.</strong> Use only genuine reviews. The US Federal Trade Commission's rule on fake reviews and testimonials, finalised in 2024, allows penalties for fake or bought reviews.</li><li><strong>Enough budget to learn.</strong> Start with one or two broad ad sets per country and several creatives, rather than many small ad sets that never exit learning.</li></ol><p>Delivery speed is a common objection. If orders ship from India, state realistic delivery times in the ad and on the product page; promising US-style two-day shipping and missing it hurts both reviews and ad account quality.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Claims rules that catch Indian brands out",
+   "html": "<p>Health, wellness and beauty products need the most care. In the US, dietary supplements can make structure-or-function claims only with a disclaimer that the statement has not been evaluated by the Food and Drug Administration and that the product is not intended to diagnose, treat, cure or prevent any disease, as explained on the <a href=\"https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/structurefunction-claims\" rel=\"noopener\" target=\"_blank\">FDA's structure/function claims page</a>. Disease claims are not allowed. Meta and Google have their own health policies on top of this, and will reject or restrict ads that imply medical results or use before-and-after body images.</p><p>We have run Google Performance Max campaigns for the US and Canada, along with Meta, display and native ads, for Biogetica, a US-based wellness supplement brand, so we plan claims review into every launch. Our guide to <a href=\"d2c-marketing-wellness-supplement-brands.html\">D2C marketing for wellness and supplement brands</a> has more on compliant creatives.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Tracking, payments and store setup before you scale",
+   "html": "<ul><li><strong>Server-side tracking:</strong> set up Meta Conversions API and Google enhanced conversions so purchases are recorded despite browser privacy limits. Check that events carry the order currency correctly.</li><li><strong>GA4 and GTM:</strong> separate reports for each country so you can see conversion rate and order value by market.</li><li><strong>Payments:</strong> confirm your gateway accepts international cards and wallets that US shoppers expect, and understand how and when payouts reach your Indian account.</li><li><strong>Store basics:</strong> US-format addresses, dollar pricing without rounding errors, clear duties and returns pages, and a support email that replies within US business hours.</li></ul><p>Taxes are a separate question: US states have their own sales tax rules, and Indian export documentation and GST treatment of exports also need care. Get advice from a CA and a cross-border tax adviser before you scale.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "A 60-day test plan for selling to the US from India",
+   "html": "<ol><li><strong>Weeks 1–2:</strong> landed-cost sheet, duty check, store and tracking setup, three to five hero products only.</li><li><strong>Weeks 3–6:</strong> Meta prospecting with 6–10 creatives per country, brand search and a small Shopping or Performance Max campaign.</li><li><strong>Weeks 7–8:</strong> keep the winners, cut products that cannot reach break-even, and decide whether US demand justifies stocking inventory in a US warehouse.</li></ol><p>If you would like a team that has run US and Canada campaigns from India, see our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency in Delhi NCR</a> page. We do not promise a ROAS figure before seeing your margins, but we will tell you honestly whether the US numbers work.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "Can Indian D2C brands sell directly to US customers?",
+   "Yes. Many Indian brands sell to US customers through their own Shopify or other online store and ship by international courier. Since the US ended its de minimis exemption in August 2025, every shipment goes through customs and may attract duty, so price and landed cost need careful planning."
+  ],
+  [
+   "Is there customs duty on parcels from India to the US?",
+   "Yes. Since 29 August 2025 low-value parcels no longer enter the US duty-free. The duty depends on the product's HS code and the tariff in force at the time, which has changed several times, so check the current rate with your courier or customs broker."
+  ],
+  [
+   "Should I run Google or Meta ads to sell in the US?",
+   "Most new D2C brands use Meta to find first buyers and Google Shopping, Performance Max and brand search to capture people already looking. Run separate campaigns for the US and Canada and measure each against its own break-even ROAS."
+  ],
+  [
+   "What ROAS do I need to sell profitably in the US from India?",
+   "It depends on your landed cost. Divide the selling price by the contribution left after product, shipping, duty, payment fees and returns. That number is your break-even ROAS; you need to beat it on first orders or make it up through repeat purchases."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/d2c-roas-mer-contribution-margin.html",
+   "Guide",
+   "ROAS, MER and contribution margin for D2C"
+  ],
+  [
+   "blog/google-shopping-performance-max-d2c.html",
+   "Guide",
+   "Google Shopping and Performance Max for D2C"
+  ]
+ ],
+ "cta_h2": "Planning to sell in the US or Canada?",
+ "cta_p": "Share your products and margins. We'll check whether US and Canada ads can pay back and suggest a test plan, free.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on selling to the US from India and I'd like help planning US and Canada ads for my brand."
+}
