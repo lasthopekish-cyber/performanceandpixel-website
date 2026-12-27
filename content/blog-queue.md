@@ -15,8 +15,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing in preet vihar and anand vihar | Solar | East Delhi builder floors and shop-houses on BYPL: shared terraces and commercial meters (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today) (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today)
 - [ ] solar marketing in greater noida west gaur city | Solar | flat-owner champions and AOA common-area plants in NPCL's high-rise belt (skipped 26 Dec 2026: overlaps heavily with blog/solar-marketing-noida-extension.html, which already covers AOA common-area solar in Greater Noida West; needs a different angle) (skipped 27 Dec 2026: still overlaps blog/solar-marketing-noida-extension.html)
 - [ ] solar marketing for old age homes and ngo buildings delhi ncr | Solar | round-the-clock care loads, donors and CSR partners (skipped 27 Dec 2026: overlaps today's gaushalas/charitable trusts post on donor funding and trust paperwork; publish on another day)
-- [ ] solar marketing for jewellery workshops delhi | Solar | AC-heavy small workshops in mixed-use buildings: landlord consent and security
-- [ ] solar marketing for private hospitals' staff quarters and hostels ncr | Solar | residential blocks on institutional campuses: metering and approvals
+- [ ] solar marketing for jewellery workshops delhi | Solar | AC-heavy small workshops in mixed-use buildings: landlord consent and security (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today)
 - [ ] solar google ads quality score for installers | Solar | ad relevance, landing pages and expected CTR for NCR solar search campaigns
 - [ ] solar youtube shorts for installers | Solar | 30-second local roof videos that build search demand in Delhi NCR
 - [ ] solar marketing in sector 14 and 15 gurugram | Solar | old HUDA sectors near the city centre: kothis, PGs and DHBVN load checks
@@ -24,6 +23,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing in noida sector 50 and 51 | Solar | plotted Noida sectors with independent homes: PVVNL Noida process and RWA talks
 
 ## Published
+- [x] solar marketing for private hospitals' staff quarters and hostels ncr | Solar | residential blocks on institutional campuses: metering and approvals → blog/solar-marketing-hospital-staff-quarters-hostels-ncr.html
 - [x] solar marketing for steel fabrication and re-rolling units ncr | Solar | welding loads, shift patterns and shed-roof checks → blog/solar-marketing-steel-fabrication-rerolling-ncr.html
 - [x] solar marketing for gaushalas and charitable trusts ncr | Solar | donor-funded systems, trust paperwork and community trust → blog/solar-marketing-gaushalas-charitable-trusts-ncr.html
 - [x] solar marketing for laundries and dry-cleaning plants ncr | Solar | daytime machine loads, hot-water limits and honest PV sizing → blog/solar-marketing-laundries-dry-cleaners-ncr.html
