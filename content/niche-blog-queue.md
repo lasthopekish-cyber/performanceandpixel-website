@@ -12,7 +12,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] google business profile for interior designers | Interior design | categories, photos, service areas and review requests at handover
 - [ ] interior designer marketing in south delhi | Interior design | kothis and builder floors: renovation buyers, premium budgets and referrals
 - [ ] whatsapp marketing for interior designers | Interior design | instant replies, portfolio catalogues and nurture for "later" possessions
 - [ ] interior design marketing in ghaziabad | Interior design | Raj Nagar Extension, Indirapuram and Crossings Republik: budget bands and offers
@@ -27,7 +26,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] interior designer referral program | Interior design | turning past clients, brokers and builders into a steady referral source
 
 ## Real estate queue
-- [ ] real estate video marketing | Real estate | sample-flat tours, drone, construction updates and AI video ads
 - [ ] real estate crm and lead routing | Real estate | speed to lead, round-robin routing and missed-call alerts for sales teams
 - [ ] real estate marketing in faridabad | Real estate | Neharpar and plotted developments: HRERA, budgets and buyer profiles
 - [ ] nri real estate marketing delhi ncr | Real estate | reaching NRI buyers in the Gulf, UK and US with compliant, time-zone-aware follow-up
@@ -43,7 +41,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns)
 
 ## D2C queue
-- [ ] d2c marketing for wellness and supplement brands | D2C and ecommerce | claims, compliance and creatives for health products
 - [ ] selling to the us from india d2c | D2C and ecommerce | running Google and Meta ads for US and Canada customers
 - [ ] d2c retention marketing whatsapp email | D2C and ecommerce | abandoned carts, reorders and review flows
 - [ ] d2c marketing agency in gurugram | D2C and ecommerce | funded consumer brands: what to ask an agency and how to trial it
@@ -58,6 +55,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] d2c marketing agency in delhi | D2C and ecommerce | brands in Okhla, Kirti Nagar and Mayapuri: local shoots and fast iteration
 
 ## Published
+- [x] google business profile for interior designers | Interior design | categories, photos, service areas and review requests at handover → blog/google-business-profile-for-interior-designers.html
+- [x] real estate video marketing | Real estate | sample-flat tours, drone, construction updates and AI video ads → blog/real-estate-video-marketing.html
+- [x] d2c marketing for wellness and supplement brands | D2C and ecommerce | claims, compliance and creatives for health products → blog/d2c-marketing-wellness-supplement-brands.html
 - [x] office interior fit-out lead generation delhi ncr | Interior design | B2B leads from Google and LinkedIn for offices, clinics and retail → blog/office-interior-fit-out-lead-generation-delhi-ncr.html
 - [x] real estate marketing in ghaziabad | Real estate | Raj Nagar Extension and Siddharth Vihar: price-sensitive buyers and UP RERA → blog/real-estate-marketing-ghaziabad.html
 - [x] meta conversions api for shopify | D2C and ecommerce | why purchases go missing and how to fix pixel plus CAPI → blog/meta-conversions-api-shopify.html
