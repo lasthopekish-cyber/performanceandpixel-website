@@ -8,7 +8,6 @@ Categories must be one of: Education, Healthcare, Real estate, Solar, D2C and ec
 Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 
 ## Queue (solar only — the automation works top to bottom)
-- [ ] solar marketing in bijwasan and kapashera | Solar | South-West Delhi farmhouses and godowns near the Gurugram border: BRPL and land papers (skipped 25 Dec 2026: Burari/Sant Nagar Delhi post already published today) (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today) (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today)
 - [ ] solar marketing in paschim vihar and punjabi bagh | Solar | West Delhi kothis and DDA flats: TPDDL vs BRPL checks and premium family homes (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today) (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today)
 - [ ] solar marketing in sonia vihar and karawal nagar | Solar | North-East Delhi dense colonies: small roofs, Tata Power-DDL process and Hindi WhatsApp selling (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today) (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today)
 - [ ] solar marketing in sangam vihar and devli | Solar | South Delhi's dense unplanned belt: affordability, roof strength and BRPL paperwork (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today) (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today)
@@ -23,6 +22,7 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing in noida sector 50 and 51 | Solar | plotted Noida sectors with independent homes: PVVNL Noida process and RWA talks
 
 ## Published
+- [x] solar marketing in bijwasan and kapashera | Solar | South-West Delhi farmhouses and godowns near the Gurugram border: BRPL and land papers (skipped 25 Dec 2026: Burari/Sant Nagar Delhi post already published today) (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today) (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today) → blog/solar-marketing-bijwasan-kapashera.html
 - [x] solar marketing for private hospitals' staff quarters and hostels ncr | Solar | residential blocks on institutional campuses: metering and approvals → blog/solar-marketing-hospital-staff-quarters-hostels-ncr.html
 - [x] solar marketing for steel fabrication and re-rolling units ncr | Solar | welding loads, shift patterns and shed-roof checks → blog/solar-marketing-steel-fabrication-rerolling-ncr.html
 - [x] solar marketing for gaushalas and charitable trusts ncr | Solar | donor-funded systems, trust paperwork and community trust → blog/solar-marketing-gaushalas-charitable-trusts-ncr.html
