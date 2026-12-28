@@ -14,12 +14,32 @@ Food and hospitality, Beauty and wellness, B2B and startups, Paid ads, Local SEO
 - [ ] solar marketing in preet vihar and anand vihar | Solar | East Delhi builder floors and shop-houses on BYPL: shared terraces and commercial meters (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today) (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today) (skipped 28 Dec 2026: Bijwasan/Kapashera Delhi post already published today)
 - [ ] solar marketing in greater noida west gaur city | Solar | flat-owner champions and AOA common-area plants in NPCL's high-rise belt (skipped 26 Dec 2026: overlaps heavily with blog/solar-marketing-noida-extension.html, which already covers AOA common-area solar in Greater Noida West; needs a different angle) (skipped 27 Dec 2026: still overlaps blog/solar-marketing-noida-extension.html) (skipped 28 Dec 2026: still overlaps blog/solar-marketing-noida-extension.html)
 - [ ] solar marketing for jewellery workshops delhi | Solar | AC-heavy small workshops in mixed-use buildings: landlord consent and security (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today) (skipped 28 Dec 2026: Bijwasan/Kapashera Delhi post already published today)
-- [ ] solar youtube shorts for installers | Solar | 30-second local roof videos that build search demand in Delhi NCR
 - [ ] solar marketing in sector 14 and 15 gurugram | Solar | old HUDA sectors near the city centre: kothis, PGs and DHBVN load checks
 - [ ] solar marketing in kundli and rai sonipat | Solar | HSIIDC industrial estates on the Delhi border: UHBVN process and factory rooftops
 - [ ] solar marketing in noida sector 50 and 51 | Solar | plotted Noida sectors with independent homes: PVVNL Noida process and RWA talks
+- [ ] solar marketing in sector 82 to 90 new gurugram | Solar | Dwarka Expressway-adjacent builder floors and low-rise societies: DHBVN process and first-time owners
+- [ ] solar marketing in shalimar bagh and ashok vihar | Solar | North-West Delhi kothis and DDA flats on Tata Power-DDL: rooftop rights and family decision-makers
+- [ ] solar marketing in mehrauli and sultanpur | Solar | South Delhi farmhouses, heritage-zone limits and BRPL paperwork
+- [ ] solar marketing in mukherjee nagar and gtb nagar | Solar | landlords with student PGs and libraries: high daytime loads and TPDDL commercial tariffs
+- [ ] solar marketing in bhajanpura and yamuna vihar | Solar | North-East Delhi builder floors on BYPL: shared roofs and EMI-led selling
+- [ ] solar marketing in noida sector 70 to 78 societies | Solar | mid-rise Noida societies: AOA common-area plants and NPCL vs PVVNL checks
+- [ ] solar marketing in nandgram and pratap vihar ghaziabad | Solar | dense Ghaziabad colonies on PVVNL: small budgets and Hindi WhatsApp selling
+- [ ] solar marketing in imt faridabad | Solar | industrial plots in IMT Faridabad: DHBVN HT connections and plant-head decision chains
+- [ ] solar marketing in kherki daula and sector 37 gurugram | Solar | small factories and godowns along NH-48: rented sheds and owner consent
+- [ ] solar marketing in faridabad sector 46 and charmwood village | Solar | independent homes near the Surajkund belt: DHBVN net metering and premium buyers
+- [ ] solar marketing in paharganj hotels | Solar | budget hotels and guest houses near New Delhi station: AC loads, small roofs and NDMC/BSES checks
+- [ ] solar google ads negative keywords for installers | Solar | the search terms that waste NCR solar budgets and how to block them
+- [ ] solar performance max campaigns for installers | Solar | when PMax helps rooftop solar lead generation in Delhi NCR and when search is safer
+- [ ] solar savings calculator for installer websites | Solar | an honest bill-to-system calculator that turns NCR website visitors into enquiries
+- [ ] solar email marketing for commercial buyers | Solar | nurture sequences for C&I prospects in NCR industrial areas with long decision cycles
+- [ ] solar website speed and core web vitals | Solar | why slow installer sites lose mobile leads in Delhi NCR and what to fix first
+- [ ] solar marketing for hardware and sanitary stores ncr | Solar | shop-owner dealers as a referral channel and their own rooftops
+- [ ] solar marketing for kirana stores and supermarkets ncr | Solar | refrigeration-heavy shops with a terrace: commercial tariffs and shop-front proof
+- [ ] solar marketing for paver block and concrete units ncr | Solar | small manufacturing units on the NCR fringe: daytime motor loads and bank finance
+- [ ] solar marketing for paper and corrugated box units ghaziabad | Solar | packaging units in Ghaziabad industrial areas: PVVNL loads and payback-focused pitches
 
 ## Published
+- [x] solar youtube shorts for installers | Solar | 30-second local roof videos that build search demand in Delhi NCR → blog/solar-youtube-shorts-for-installers.html
 - [x] solar google ads quality score for installers | Solar | ad relevance, landing pages and expected CTR for NCR solar search campaigns → blog/solar-google-ads-quality-score.html
 - [x] solar marketing for old age homes and ngo buildings delhi ncr | Solar | round-the-clock care loads, donors and CSR partners (skipped 27 Dec 2026: overlaps today's gaushalas/charitable trusts post on donor funding and trust paperwork; publish on another day) (taken 28 Dec 2026; angle: three buyer types (paid senior living vs charitable homes vs NGO offices), day vs night care loads with honest grid-tied/hybrid and solar water heater framing, DERC domestic-category list (orphanages, >90% govt-funded charitable homes, DUSIB shelters) vs non-domestic private homes, PM Surya Ghar not applicable, CSR-1 + Schedule VII + Nov 2026 draft, Jan-Mar CSR planning window) → blog/solar-marketing-old-age-homes-ngo-buildings-ncr.html
 - [x] solar marketing in bijwasan and kapashera | Solar | South-West Delhi farmhouses and godowns near the Gurugram border: BRPL and land papers (skipped 25 Dec 2026: Burari/Sant Nagar Delhi post already published today) (skipped 26 Dec 2026: Mahipalpur/Rangpuri Delhi post already published today) (skipped 27 Dec 2026: Kalkaji/Govindpuri Delhi post already published today) → blog/solar-marketing-bijwasan-kapashera.html
