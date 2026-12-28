@@ -1,0 +1,94 @@
+{
+ "slug": "nri-real-estate-marketing-delhi-ncr",
+ "seo_title": "NRI Real Estate Marketing in Delhi NCR: Developer Guide",
+ "description": "NRI real estate marketing in Delhi NCR: reach buyers in the Gulf, UK and US with compliant ads, RBI-aware messaging and time-zone-aware follow-up that books calls.",
+ "headline": "NRI real estate marketing in Delhi NCR: reaching Gulf, UK and US buyers without losing leads to time zones",
+ "card_title": "NRI real estate marketing in Delhi NCR",
+ "card_text": "How developers and brokers reach NRI buyers abroad: rules to respect, channels by country, remote-friendly landing pages and follow-up across time zones.",
+ "category": "Real estate",
+ "kicker": "Real estate marketing",
+ "crumb": "NRI real estate marketing",
+ "date": "2026-12-28",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Video call booked",
+  "NRI enquiry"
+ ],
+ "accent": "#4D7CFF",
+ "intro": "<p><strong>NRI real estate marketing in Delhi NCR</strong> is not the same campaign shown to people in another country. An engineer in Dubai, a doctor in Birmingham and a family in New Jersey are often buying a home for parents, an investment for later or a base for their return. They cannot drop in for a Sunday site visit, they worry about delays and paperwork, and they fill your form at a time when your sales team is asleep.</p><p>This guide is for developers and channel partners selling projects in Gurugram, Noida, Greater Noida, Ghaziabad and Faridabad to buyers abroad. It covers the rules your messaging must respect, the channels that reach each market, what a remote buyer needs on your landing page, and how to follow up across time zones so good leads do not go cold overnight.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "What NRI buyers worry about",
+   "html": "<p>NRI buyers usually have the budget. What slows them down is trust and distance. The same questions tend to come up again and again:</p><ul><li><strong>Is the project real and on track?</strong> They cannot see construction themselves, so they look for registration details, recent site photos and dated construction updates.</li><li><strong>Who will represent me?</strong> Many rely on a parent or sibling in India to visit the site, so the family member becomes part of the sale.</li><li><strong>Can I pay from abroad, and how?</strong> They want a clear payment plan and to know which accounts they can use.</li><li><strong>What happens after possession?</strong> Rental management, interiors and maintenance matter more to an owner who lives abroad.</li></ul><p>Good NRI marketing answers these before the first call, not during it.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Rules your NRI real estate marketing must respect",
+   "html": "<p>Keep your ads and sales scripts accurate on three fronts. This is not legal advice; check the current rules with your legal team before you launch.</p><ol><li><strong>What NRIs can buy.</strong> The Reserve Bank of India's FAQ on purchase of immovable property says NRIs and OCIs can buy property in India other than agricultural land, farmhouses and plantation property. Do not promote farmhouse or farmland projects to NRI audiences as something they can simply purchase.</li><li><strong>How they can pay.</strong> The same RBI FAQ says payment must come into India through banking channels, and can be made from NRE, FCNR(B) or NRO accounts. It also states that payment should not be made through traveller's cheques or foreign currency notes. Say ‘payment through Indian banking channels’ in your FAQ rather than inventing shortcuts.</li><li><strong>RERA details.</strong> Every project ad should carry its RERA registration details as required by the state authority, such as UP RERA for Noida and Ghaziabad projects or HRERA for Gurugram and Faridabad. Our <a href=\"rera-compliant-real-estate-ads-delhi-ncr.html\">RERA-compliant real estate ads guide</a> covers the UP QR code and Haryana requirements.</li></ol><p>On Meta, housing ads fall under the Housing special ad category. Meta's developer documentation says advertisers targeting the US, Canada or Europe must declare it, and those campaigns lose age and gender targeting, ZIP or postcode targeting and lookalike audiences, with a minimum radius around any location. Plan audiences around interests, broad targeting and your own first-party lists instead, and check Meta's current rules for Gulf countries before launch.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Channels and timing by market",
+   "html": "<p>The time difference decides when your ads should run and when your team should call. India runs on IST all year; the UK and US change their clocks, so the gap shifts by an hour in their summer.</p><div class=\"tablewrap\"><table><thead><tr><th>Market</th><th>India is ahead by</th><th>Good call window (IST)</th><th>Channels that usually work</th></tr></thead><tbody><tr><td>UAE</td><td>1 h 30 m</td><td>11:00–21:30</td><td>Meta and Instagram, Google Search, WhatsApp, YouTube walkthroughs</td></tr><tr><td>Saudi Arabia, Qatar, Kuwait</td><td>2 h 30 m</td><td>12:30–22:30</td><td>Meta, Google Search, WhatsApp</td></tr><tr><td>UK</td><td>5 h 30 m (4 h 30 m in UK summer)</td><td>14:30–23:00</td><td>Google Search, YouTube, Meta with Housing category</td></tr><tr><td>US East Coast and Toronto</td><td>10 h 30 m (9 h 30 m in summer)</td><td>06:30–09:30 and 19:00–23:00</td><td>Google Search, YouTube, Meta with Housing category</td></tr></tbody></table></div><p>Google Search is strong across all markets because NRI buyers search specific phrases: ‘3 BHK in Gurgaon for NRI’, ‘ready to move flats Noida Expressway’, a project name plus ‘price’. YouTube works well for long walkthroughs that a family can watch together on a weekend.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Landing pages built for remote buyers",
+   "html": "<p>A domestic buyer will visit the sample flat; an NRI buyer decides from your page and a video call. Add what a remote buyer needs:</p><ul><li>A full video walkthrough of the sample flat or a finished tower, plus dated construction-progress photos or videos.</li><li>RERA number, approvals and the authority link, near the top of the page.</li><li>Floor plans with carpet area, a clear payment plan and a short ‘how NRIs pay’ section that mirrors the RBI guidance above.</li><li>A ‘book a video call’ button with slots shown in the visitor's local time, next to WhatsApp and the form.</li><li>A short section on after-possession support, such as handover, interiors and rental help, only if you actually offer it.</li></ul><p>Keep the form short: name, country, WhatsApp number, BHK interest and preferred call time. Asking for the preferred time in their own time zone saves a lot of missed calls.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Time-zone-aware follow-up",
+   "html": "<p>Many NRI leads go cold within hours, not weeks. A Dubai lead that fills your form at 10 pm IST and hears nothing until noon the next day has already spoken to another developer.</p><ol><li><strong>Instant WhatsApp reply</strong> with a brochure, the walkthrough video and a link to pick a call slot.</li><li><strong>An evening shift</strong> of one or two sales staff covering 7 pm to 11 pm IST for Gulf and UK leads, and early-morning callbacks for North America.</li><li><strong>CRM routing by country</strong>, so NRI leads go to people trained on payment and documentation questions. See our guide to <a href=\"real-estate-crm-lead-routing.html\">real estate CRM and lead routing</a>.</li><li><strong>Bring in the family.</strong> Offer a site visit for parents or siblings in NCR, with pickup if you provide it, and a live video call from the sample flat.</li><li><strong>Nurture for later buyers</strong> with monthly construction updates on WhatsApp or email, not daily sales messages.</li></ol>"
+  },
+  {
+   "id": "s6",
+   "h2": "Measure what actually leads to bookings",
+   "html": "<p>Cost per lead from abroad can look high next to a domestic campaign, so judge NRI campaigns on later steps:</p><div class=\"tablewrap\"><table><thead><tr><th>Metric</th><th>Why it matters</th></tr></thead><tbody><tr><td>Cost per verified lead</td><td>Removes wrong numbers and people who were only browsing</td></tr><tr><td>Video calls held</td><td>The NRI equivalent of a first meeting</td></tr><tr><td>Family site visits in NCR</td><td>Usually the step before a booking decision</td></tr><tr><td>Bookings by country</td><td>Shows which market deserves more budget</td></tr></tbody></table></div><p>Review these weekly by market, and move budget towards the country and channel with the lowest cost per video call held, not the cheapest form fill.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "Getting started",
+   "html": "<p>Start small: pick one project and one or two markets where you already get NRI enquiries, fix the landing page and follow-up first, then add paid campaigns. Performance and Pixel has run digital marketing for real estate brands including Godrej Properties, Heliconia and Suhana Group, and our <a href=\"../real-estate-marketing-agency-delhi-ncr.html\">real estate marketing agency</a> team can set up compliant NRI campaigns and the follow-up process behind them. If WhatsApp is your main channel, read our <a href=\"real-estate-whatsapp-marketing.html\">real estate WhatsApp marketing guide</a> next.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "How do developers market property to NRIs?",
+   "Most use Google Search, Meta and YouTube ads aimed at Gulf, UK and US audiences, landing pages with video walkthroughs and RERA details, and fast WhatsApp follow-up with call slots in the buyer's time zone. Family site visits in India often close the sale."
+  ],
+  [
+   "Can NRIs buy property in Gurugram or Noida?",
+   "According to the RBI's FAQ on purchase of immovable property, NRIs and OCIs can buy residential and commercial property in India other than agricultural land, farmhouses and plantation property. Payment must come through Indian banking channels. Check the current rules before buying."
+  ],
+  [
+   "Can I target NRIs with Facebook ads for real estate?",
+   "Yes, but housing ads fall under Meta's Housing special ad category. For audiences in the US, Canada and Europe, age, gender, postcode targeting and lookalike audiences are not available, so campaigns rely on broader targeting and strong creatives. Check Meta's current rules for other countries."
+  ],
+  [
+   "What is the best time to call NRI property leads?",
+   "Call Gulf leads from late morning to late evening IST, UK leads in the afternoon and evening IST, and US East Coast leads early in the morning or late at night IST. Better still, let the lead pick a slot in their own time zone."
+  ]
+ ],
+ "related": [
+  [
+   "real-estate-marketing-agency-delhi-ncr.html",
+   "Service",
+   "Real estate marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/rera-compliant-real-estate-ads-delhi-ncr.html",
+   "Guide",
+   "RERA-compliant real estate ads in Delhi NCR"
+  ],
+  [
+   "blog/real-estate-crm-lead-routing.html",
+   "Guide",
+   "Real estate CRM and lead routing"
+  ]
+ ],
+ "cta_h2": "Selling NCR projects to buyers abroad?",
+ "cta_p": "Share your project and the countries you want to reach. We'll suggest channels, a remote-friendly landing page and a follow-up plan.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on NRI real estate marketing and I'd like help reaching NRI buyers for our project."
+}
