@@ -12,7 +12,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] interior design cost content marketing | Interior design | publishing honest 2/3/4 BHK cost guides that rank and pre-qualify buyers
 - [ ] modular kitchen brand dealer marketing | Interior design | supporting dealers with co-op ads, lead routing and local pages
 - [ ] interior designer marketing in faridabad | Interior design | Neharpar handovers, Surajkund villas and older-home renovations
 - [ ] interior design lead qualification questions | Interior design | the five form and call questions that save designer hours
@@ -23,7 +22,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] interior designer referral program | Interior design | turning past clients, brokers and builders into a steady referral source
 
 ## Real estate queue
-- [ ] commercial real estate marketing gurugram | Real estate | shops, office spaces and SCO plots: investor vs end-user messaging
 - [ ] real estate seo for developers | Real estate | project, locality and price pages that rank and get cited by AI search
 - [ ] real estate marketing in kota | Real estate | Kota, Bundi and Jhalawar homes: local search, Meta ads and site visits
 - [ ] plotted development marketing delhi ncr | Real estate | plots and villas: trust signals, approvals and site-visit offers
@@ -35,7 +33,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns)
 
 ## D2C queue
-- [ ] d2c brand launch marketing plan | D2C and ecommerce | the first 90 days for a new brand: store, creatives, tests and budgets
 - [ ] average order value strategies for d2c | D2C and ecommerce | bundles, thresholds and upsells that change break-even ROAS
 - [ ] d2c marketing agency in noida | D2C and ecommerce | manufacturers going direct: positioning, store and first campaigns
 - [ ] personalised gift brand marketing | D2C and ecommerce | gifting seasons, personalisation previews and urgency without fake timers
@@ -46,6 +43,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] d2c marketing agency in delhi | D2C and ecommerce | brands in Okhla, Kirti Nagar and Mayapuri: local shoots and fast iteration
 
 ## Published
+- [x] interior design cost content marketing | Interior design | publishing honest 2/3/4 BHK cost guides that rank and pre-qualify buyers → blog/interior-design-cost-content-marketing.html
+- [x] commercial real estate marketing gurugram | Real estate | shops, office spaces and SCO plots: investor vs end-user messaging → blog/commercial-real-estate-marketing-gurugram.html
+- [x] d2c brand launch marketing plan | D2C and ecommerce | the first 90 days for a new brand: store, creatives, tests and budgets → blog/d2c-brand-launch-marketing-plan.html
 - [x] interior design marketing in ghaziabad | Interior design | Raj Nagar Extension, Indirapuram and Crossings Republik: budget bands and offers → blog/interior-design-marketing-ghaziabad.html
 - [x] nri real estate marketing delhi ncr | Real estate | reaching NRI buyers in the Gulf, UK and US with compliant, time-zone-aware follow-up → blog/nri-real-estate-marketing-delhi-ncr.html
 - [x] d2c marketing agency in gurugram | D2C and ecommerce | funded consumer brands: what to ask an agency and how to trial it → blog/d2c-marketing-agency-gurugram.html

@@ -1,0 +1,94 @@
+{
+ "slug": "d2c-brand-launch-marketing-plan",
+ "seo_title": "D2C Brand Launch Marketing Plan: The First 90 Days",
+ "description": "A D2C brand launch marketing plan for India: 90 days of store set-up, compliance, tracking, creatives and ad tests, with a week-by-week checklist.",
+ "headline": "D2C brand launch marketing plan: what to do in the first 90 days",
+ "card_title": "The first 90 days of a D2C brand launch",
+ "card_text": "Store, compliance, tracking, creatives and ad tests in the right order, so a new brand learns fast without burning its launch budget.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "D2C launch plan",
+ "date": "2026-12-29",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "First order",
+  "Winning ad found"
+ ],
+ "accent": "#7C6CFF",
+ "intro": "<p>Most new consumer brands spend months on product and packaging, then launch with a store, a few product photos and a hope that Instagram ads will do the rest. A <strong>D2C brand launch marketing plan</strong> fixes the order of work, so that by the time you spend serious money, the store converts, tracking works and you know which message sells.</p><p>This is the 90-day plan we would follow for a new brand selling from its own website in India, whether you are a manufacturer in Okhla going direct or a founder in Gurugram with a fresh seed round. It covers the store, the rules you must follow, creatives, testing and how to set a budget you can live with.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "The D2C brand launch marketing plan at a glance",
+   "html": "<p>Think of the first 90 days as three stages. Each has one job, and skipping ahead usually costs more than it saves.</p><div class=\"tablewrap\"><table><thead><tr><th>Stage</th><th>Weeks</th><th>Main job</th><th>You are ready to move on when</th></tr></thead><tbody><tr><td>Build</td><td>1–3</td><td>Store, tracking, legal pages and the first batch of creatives</td><td>Test orders track correctly in Meta, Google and GA4</td></tr><tr><td>Learn</td><td>4–8</td><td>Small-budget tests of audiences, offers and creative angles</td><td>You have one or two ads and an offer that sell near break-even</td></tr><tr><td>Grow</td><td>9–13</td><td>Scale what works, add retention and a second channel</td><td>Cost per order holds as spend rises</td></tr></tbody></table></div><p>Write down your break-even numbers before week one: product cost, packaging, shipping, payment fees and expected returns. Our guide to <a href=\"d2c-roas-mer-contribution-margin.html\">ROAS, MER and contribution margin</a> shows how to work out the ROAS you need just to stay level.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Weeks 1–3: build a store that can take traffic",
+   "html": "<p>Paid traffic is expensive, so the store must be ready before it arrives. Focus on the basics that decide whether a first-time visitor buys:</p><ul><li><strong>Product pages:</strong> clear photos on a phone screen, the main benefit in the first line, size or usage guidance, delivery time and return policy near the buy button.</li><li><strong>Payments:</strong> UPI, cards and a decision on cash on delivery. Our guide to <a href=\"cod-vs-prepaid-d2c-india.html\">COD vs prepaid for D2C brands</a> explains the RTO trade-off.</li><li><strong>Delivery:</strong> a shipping partner with tracking messages, and realistic delivery promises by pin code.</li><li><strong>Speed:</strong> compress images and remove apps you do not need.</li></ul><p>For BoneVeda, a doctor-led ortho Ayurvedic brand, we built the store from scratch, including frontend, backend, payments and delivery partners, and those launch details took as much care as the ads that followed. Whether you use Shopify or a custom build, test the full journey yourself on a mid-range Android phone before launch.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Get the legal basics right from day one",
+   "html": "<p>A new brand selling online in India is an e-commerce entity under the Consumer Protection (E-Commerce) Rules, 2020. Those rules already require you to show your legal name, address, website details and customer care and grievance officer contacts, and to give clear return, refund, warranty, delivery and payment information.</p><p>The rules are getting tighter. According to a September 2026 note from law firm Khaitan &amp; Co, amendments notified by the Department of Consumer Affairs take effect from 1 January 2027. They include showing the lowest price of the previous 30 days when you display a discount, a yearly self-audit against dark patterns with a certificate displayed on the site, and fuller disclosures, including country of origin for imported goods. Check the official notification for exact wording before you build your pages.</p><p>The Central Consumer Protection Authority’s Dark Patterns Guidelines, issued on 30 November 2023, list 13 practices, including false urgency, basket sneaking, drip pricing and disguised advertisement, and they apply to sellers and advertisers as well as platforms. In practice that rules out fake countdown timers, invented “only 2 left” stock messages, items pre-added to the cart and shipping fees that appear only at checkout.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Set up tracking before the first rupee of ad spend",
+   "html": "<p>A new ad account has no history, so the platforms rely completely on the purchase signals you send them. Set up:</p><ol><li><strong>Meta pixel plus Conversions API</strong>, with purchase, add to cart and initiate checkout events deduplicated. Our <a href=\"meta-conversions-api-shopify.html\">Conversions API guide for Shopify</a> walks through it.</li><li><strong>Google tag and GA4</strong>, with purchase values and, if you plan to sell on Google Shopping, a Merchant Center feed.</li><li><strong>UTM rules</strong> for every link you share, including influencer and WhatsApp links.</li><li><strong>A simple daily sheet</strong> of orders, spend, revenue and cost per order from your store, not just the ad dashboards.</li></ol><p>Place a few real test orders and check that each one shows up once, with the right value, in every tool. Fixing tracking after a month of spend means a month of muddled data.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Weeks 4–8: test angles, not just audiences",
+   "html": "<p>For a new brand, the ad creative does most of the targeting work. Instead of testing dozens of interest audiences, test distinct reasons to buy. A starting batch might include:</p><ul><li><strong>Problem and solution:</strong> the everyday problem your product fixes, shown in the first two seconds.</li><li><strong>Founder story:</strong> why the brand exists, filmed simply on a phone.</li><li><strong>Demonstration:</strong> the product in use, with the result visible.</li><li><strong>Social proof:</strong> real customer videos once you have genuine buyers. Never script fake reviews.</li><li><strong>Offer-led:</strong> a launch bundle or first-order offer, stated honestly.</li></ul><p>Launch three to five angles with a few variations each, give them enough budget to get real purchase data, and judge them on cost per purchase against your break-even, not on clicks. See our guide to <a href=\"ugc-video-ads-for-d2c-brands.html\">UGC video ads for D2C brands</a> for hooks and formats. Keep a weekly rhythm: retire losers, make new versions of winners and add one new angle every week.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "How to set a launch budget",
+   "html": "<p>There is no universal launch budget, but there is a sensible way to size one. Work back from the data you need: enough purchases per ad set each week for the platform to optimise, multiplied by a realistic early cost per order, which is usually higher than your long-term target. Keep a reserve for weeks 9–13, when you scale.</p><figure style=\"margin:26px 0;padding:20px 22px;border-radius:18px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.03)\"><figcaption style=\"font-weight:700;margin-bottom:4px\">Example split of a 90-day launch budget</figcaption><p style=\"font-size:13px;opacity:.7;margin:0 0 10px\">Illustrative only. Your split depends on product price, margin and how fast the first tests find a winner.</p><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Creative production</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:30%;background:#3DDC97;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">15%</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Testing (weeks 4–8)</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:70%;background:#4D7CFF;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">35%</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Scaling (weeks 9–13)</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:80%;background:#7C6CFF;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">40%</b></div><div style=\"display:grid;grid-template-columns:minmax(110px,34%) 1fr 64px;gap:10px;align-items:center;margin:8px 0\"><span style=\"font-size:14px\">Retention and tools</span><span style=\"height:22px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden\"><span style=\"display:block;height:100%;width:20%;background:#FF4FB4;border-radius:7px\"></span></span><b style=\"font-size:14px;text-align:right\">10%</b></div></figure><p>Remember that 18% GST is charged on top of ad spend on Meta and Google in India, so build it into the cash plan.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "Weeks 9–13: scale carefully and start retention",
+   "html": "<p>Once one or two ads sell near break-even, raise budgets in steps and watch cost per order daily. If it jumps, hold spend and feed in new creatives built on the winning angle. At the same time:</p><ul><li>Add <strong>Google Search and Shopping</strong> to catch people who saw your ads and later search for the brand or product.</li><li>Start <strong>WhatsApp and email flows</strong>: abandoned cart, order updates, review requests and reorder reminders. Our <a href=\"d2c-retention-marketing-whatsapp-email.html\">retention guide</a> covers the basics.</li><li>Review the store with real data: where visitors drop off, which pages convert, and what customers ask support.</li></ul><p>At day 90 you should know your real cost per order, your best angle, your repeat rate so far and the budget level where efficiency starts to slip. That is the base for the next quarter. If you would rather have a team run the plan with you, our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency</a> works with brands across Delhi NCR on a 90-day sprint, then a flexible arrangement.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "How do you market a new D2C brand in India?",
+   "Build a store that converts on mobile, set up pixel and Conversions API tracking, follow the e-commerce disclosure and dark-pattern rules, then test several creative angles on Meta with a small budget before scaling the winners and adding Google and retention flows."
+  ],
+  [
+   "How much budget do you need to launch a D2C brand?",
+   "It depends on product price and margin. Size the budget from the purchase data you need for testing at an early cost per order, plus creative production and a reserve for scaling. Add 18% GST on ad spend to the cash plan."
+  ],
+  [
+   "How long does it take for D2C ads to become profitable?",
+   "Many brands need several weeks of testing to find an ad and offer that sell near break-even, and results vary widely. Judge progress by cost per order against your break-even, week by week."
+  ],
+  [
+   "Are countdown timers allowed on Indian e-commerce sites?",
+   "Only if they are true. The CCPA’s Dark Patterns Guidelines, 2023, prohibit false urgency, so a timer or low-stock message must reflect a real deadline or real stock."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/d2c-roas-mer-contribution-margin.html",
+   "Guide",
+   "ROAS, MER and contribution margin"
+  ],
+  [
+   "blog/d2c-website-conversion-rate-optimisation.html",
+   "Guide",
+   "D2C website conversion rate optimisation"
+  ]
+ ],
+ "cta_h2": "Launching a D2C brand this quarter?",
+ "cta_p": "Share your product, margins and launch date. We'll send a 90-day launch plan with the first tests and budgets to run.",
+ "wa_text": "Hi Performance and Pixel, I read your D2C brand launch guide and I'd like a 90-day launch plan for my brand."
+}
