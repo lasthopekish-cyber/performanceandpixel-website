@@ -12,16 +12,29 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] interior designer marketing in faridabad | Interior design | Neharpar handovers, Surajkund villas and older-home renovations
 - [ ] interior design lead qualification questions | Interior design | the five form and call questions that save designer hours
 - [ ] interior design marketing in dwarka delhi | Interior design | DDA flats, societies and builder floors: renovation-led demand
 - [ ] interior designer marketing budget | Interior design | how to set a test budget from average project value and capacity
 - [ ] villa and farmhouse interior marketing delhi ncr | Interior design | high-ticket projects: fewer leads, longer cycles, design-led content
 - [ ] interior designer youtube marketing | Interior design | long walkthroughs and cost videos that rank on YouTube and Google
 - [ ] interior designer referral program | Interior design | turning past clients, brokers and builders into a steady referral source
+- [ ] interior design marketing agency in greater noida | Interior design | Alpha, Beta, Omicron and Pari Chowk societies: possession timing and package offers
+- [ ] lead generation for interior designers in delhi | Interior design | West and North Delhi builder floors: renovation leads, forms and site-visit routing
+- [ ] digital marketing for interior designers in gurgaon | Interior design | Golf Course Road and Sohna Road premium apartments: design-led content and paid consultations
+- [ ] modular kitchen marketing agency in faridabad | Interior design | kitchen-only renovations in older sectors: offers, showroom visits and measurement booking
+- [ ] interior designer seo | Interior design | locality and service pages, project case studies and schema that rank and get cited by AI search
+- [ ] marketing agency for interior designers in noida | Interior design | what to ask an agency, how to trial it and which numbers to track
+- [ ] home interior lead generation dwarka expressway | Interior design | new Gurugram sector handovers: society targeting and timeline-led ads
+- [ ] interior design marketing ideas | Interior design | 15 practical ideas for Delhi NCR studios: content, partnerships, offers and follow-up
+- [ ] interior designer leads quality | Interior design | why cheap leads waste site visits, and the metrics that predict signed projects
+- [ ] interior designer marketing in east delhi | Interior design | Mayur Vihar, Patparganj and IP Extension societies: renovation and kitchen upgrades
+- [ ] modular kitchen leads ghaziabad | Interior design | price-sensitive buyers in Indirapuram and Raj Nagar Extension: offers that filter
+- [ ] interior designer pinterest marketing | Interior design | boards, pins and blog traffic for premium and design-led studios
+- [ ] lead generation for interior designers in faridabad | Interior design | form questions, WhatsApp follow-up and measurement booking across spread-out sectors
+- [ ] interior designer marketing for builder floors delhi | Interior design | builder-floor buyers and developers: pre-handover packages and partnerships
+- [ ] interior designer google reviews | Interior design | asking at handover, replying well and using reviews in ads and on the website
 
 ## Real estate queue
-- [ ] real estate marketing in kota | Real estate | Kota, Bundi and Jhalawar homes: local search, Meta ads and site visits
 - [ ] plotted development marketing delhi ncr | Real estate | plots and villas: trust signals, approvals and site-visit offers
 - [ ] luxury real estate marketing delhi ncr | Real estate | premium launches: fewer, better leads, events and private previews
 - [ ] real estate lead quality | Real estate | higher-intent forms, verification calls and reporting cost per verified lead
@@ -29,17 +42,49 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] resale property broker marketing delhi | Real estate | local brokers: Google profile, listings, WhatsApp and locality ads
 
 - [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns)
+- [ ] real estate marketing agency in noida | Real estate | Sector 150 launch-week campaigns: UP RERA QR code, pre-launch lists and verified leads
+- [ ] best real estate marketing agency in greater noida | Real estate | Greater Noida West and Yamuna Expressway projects: how to judge an agency
+- [ ] property marketing agency in delhi | Real estate | builder floors and redevelopment projects: compliant ads and local broker networks
+- [ ] facebook ads for real estate in gurugram | Real estate | lead forms, Advantage+ audiences and HRERA details on every creative
+- [ ] real estate lead generation company in ghaziabad | Real estate | price-sensitive buyers: verification calls and cost per site visit reporting
+- [ ] yamuna expressway real estate marketing | Real estate | Jewar airport plots and flats: honest infrastructure messaging and YEIDA approvals
+- [ ] project launch marketing agency | Real estate | the 8-week launch plan: teasers, EOI, launch day and post-launch nurture
+- [ ] real estate digital marketing company in faridabad | Real estate | small developers and plotted colonies: budgets, HRERA and WhatsApp funnels
+- [ ] new gurugram property marketing | Real estate | Sectors 76–95: end-user vs investor creatives and possession-led messaging
+- [ ] real estate instagram marketing | Real estate | Reels formats for builders and brokers: site progress, sample flats and locality explainers
+- [ ] real estate marketing agency for builders | Real estate | what a builder should hand an agency: inventory, pricing rules and sales capacity
+- [ ] real estate email and sms marketing | Real estate | DLT-registered SMS, email nurture and consent for old lead databases
+- [ ] facebook ads for real estate in noida | Real estate | instant forms vs landing pages and UP RERA QR placement in creatives
+- [ ] real estate marketing in jaipur | Real estate | Ajmer Road and Jagatpura projects: Rajasthan RERA QR rules and site-visit funnels
+- [ ] real estate retargeting ads | Real estate | bringing back site visitors with construction updates, floor plans and visit offers
 
 ## D2C queue
-- [ ] d2c marketing agency in noida | D2C and ecommerce | manufacturers going direct: positioning, store and first campaigns
 - [ ] personalised gift brand marketing | D2C and ecommerce | gifting seasons, personalisation previews and urgency without fake timers
 - [ ] d2c creative testing framework | D2C and ecommerce | how many ads, how long to test, and when to kill
 - [ ] d2c festive season marketing india | D2C and ecommerce | Diwali and sale-season planning: stock, creatives and CPM spikes
 - [ ] influencer marketing for d2c brands india | D2C and ecommerce | creator whitelisting, ASCI disclosure and measuring sales
 - [ ] d2c ads for ayurvedic products | D2C and ecommerce | platform health policies, doctor-led trust and honest claims
 - [ ] d2c marketing agency in delhi | D2C and ecommerce | brands in Okhla, Kirti Nagar and Mayapuri: local shoots and fast iteration
+- [ ] ecommerce marketing agency in greater noida | D2C and ecommerce | warehouse-backed brands: fast shipping promises, feeds and Meta tests
+- [ ] shopify marketing agency in noida | D2C and ecommerce | store audits, apps, speed and checkout fixes before scaling ads
+- [ ] performance marketing agency for d2c brands in faridabad | D2C and ecommerce | home goods and auto accessories makers: first campaigns and margins
+- [ ] d2c agency for beauty brands | D2C and ecommerce | claims, before/after rules, sampling and creator content for skincare and cosmetics
+- [ ] meta ads agency for ecommerce in delhi | D2C and ecommerce | creative volume, testing cadence and how to read results honestly
+- [ ] shopify website development company in gurugram | D2C and ecommerce | custom theme vs template, apps and the build checklist for a new brand
+- [ ] d2c marketing for fashion brands india | D2C and ecommerce | size guides, returns, drops and creative formats that sell apparel online
+- [ ] google shopping ads agency india | D2C and ecommerce | feed quality, titles, pricing and Merchant Center issues that block sales
+- [ ] d2c brand growth agency | D2C and ecommerce | from ₹10 lakh to ₹1 crore a month: what changes in team, channels and metrics (illustrative stages only)
+- [ ] how to scale a d2c brand in india | D2C and ecommerce | when to add channels, products and markets, and when to fix the basics first
+- [ ] d2c marketing agency in ghaziabad | D2C and ecommerce | local manufacturers and traders going online: first store and campaigns
+- [ ] d2c website design agency | D2C and ecommerce | homepage, product page and collection layouts that convert on mobile
+- [ ] d2c email marketing india | D2C and ecommerce | welcome, browse abandonment and win-back flows with honest discounts
+- [ ] ecommerce marketing agency in delhi ncr | D2C and ecommerce | full-funnel setup: store, tracking, ads, retention and reporting in one plan
+- [ ] d2c product photography and video | D2C and ecommerce | planning shoots for ads, product pages and marketplaces on one budget
 
 ## Published
+- [x] interior designer marketing in faridabad | Interior design | Neharpar handovers, Surajkund villas and older-home renovations → blog/interior-designer-marketing-faridabad.html
+- [x] real estate marketing in kota | Real estate | Kota, Bundi and Jhalawar homes: local search, Meta ads and site visits → blog/real-estate-marketing-kota.html
+- [x] d2c marketing agency in noida | D2C and ecommerce | manufacturers going direct: positioning, store and first campaigns → blog/d2c-marketing-agency-noida.html
 - [x] modular kitchen brand dealer marketing | Interior design | supporting dealers with co-op ads, lead routing and local pages → blog/modular-kitchen-brand-dealer-marketing.html
 - [x] real estate seo for developers | Real estate | project, locality and price pages that rank and get cited by AI search → blog/real-estate-seo-for-developers.html
 - [x] average order value strategies for d2c | D2C and ecommerce | bundles, thresholds and upsells that change break-even ROAS → blog/average-order-value-strategies-d2c.html
