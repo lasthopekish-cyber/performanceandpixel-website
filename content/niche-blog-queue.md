@@ -12,7 +12,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] interior design marketing in dwarka delhi | Interior design | DDA flats, societies and builder floors: renovation-led demand
 - [ ] interior designer marketing budget | Interior design | how to set a test budget from average project value and capacity
 - [ ] villa and farmhouse interior marketing delhi ncr | Interior design | high-ticket projects: fewer leads, longer cycles, design-led content
 - [ ] interior designer youtube marketing | Interior design | long walkthroughs and cost videos that rank on YouTube and Google
@@ -34,7 +33,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] interior designer google reviews | Interior design | asking at handover, replying well and using reviews in ads and on the website
 
 ## Real estate queue
-- [ ] luxury real estate marketing delhi ncr | Real estate | premium launches: fewer, better leads, events and private previews
 - [ ] real estate lead quality | Real estate | higher-intent forms, verification calls and reporting cost per verified lead
 - [ ] real estate marketing during festive season | Real estate | Navratri and Diwali offers that stay accurate and RERA-compliant
 - [ ] resale property broker marketing delhi | Real estate | local brokers: Google profile, listings, WhatsApp and locality ads
@@ -57,7 +55,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] real estate retargeting ads | Real estate | bringing back site visitors with construction updates, floor plans and visit offers
 
 ## D2C queue
-- [ ] d2c creative testing framework | D2C and ecommerce | how many ads, how long to test, and when to kill
 - [ ] d2c festive season marketing india | D2C and ecommerce | Diwali and sale-season planning: stock, creatives and CPM spikes
 - [ ] influencer marketing for d2c brands india | D2C and ecommerce | creator whitelisting, ASCI disclosure and measuring sales
 - [ ] d2c ads for ayurvedic products | D2C and ecommerce | platform health policies, doctor-led trust and honest claims
@@ -79,6 +76,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] d2c product photography and video | D2C and ecommerce | planning shoots for ads, product pages and marketplaces on one budget
 
 ## Published
+- [x] interior design marketing in dwarka delhi | Interior design | DDA flats, societies and builder floors: renovation-led demand → blog/interior-design-marketing-dwarka-delhi.html
+- [x] luxury real estate marketing delhi ncr | Real estate | premium launches: fewer, better leads, events and private previews → blog/luxury-real-estate-marketing-delhi-ncr.html
+- [x] d2c creative testing framework | D2C and ecommerce | how many ads, how long to test, and when to kill → blog/d2c-creative-testing-framework.html
 - [x] interior design lead qualification questions | Interior design | the five form and call questions that save designer hours → blog/interior-design-lead-qualification-questions.html
 - [x] plotted development marketing delhi ncr | Real estate | plots and villas: trust signals, approvals and site-visit offers → blog/plotted-development-marketing-delhi-ncr.html
 - [x] personalised gift brand marketing | D2C and ecommerce | gifting seasons, personalisation previews and urgency without fake timers → blog/personalised-gift-brand-marketing.html

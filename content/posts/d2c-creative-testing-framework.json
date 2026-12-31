@@ -1,0 +1,89 @@
+{
+ "slug": "d2c-creative-testing-framework",
+ "seo_title": "D2C Creative Testing Framework: How Many Ads and When to Kill",
+ "description": "A D2C creative testing framework for Meta ads: how many ads to test, how long to run them, what budget to set and clear rules for when to kill or scale.",
+ "headline": "A D2C creative testing framework: how many ads, how long to test and when to kill",
+ "card_title": "A D2C creative testing framework",
+ "card_text": "How many ads to test, how long to give them, what to spend and simple rules for killing losers and scaling winners.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "Creative testing framework",
+ "date": "2026-12-31",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Winning ad found",
+  "Lower cost per order"
+ ],
+ "accent": "#FF4FB4",
+ "intro": "<p>Every D2C brand says it is “testing creatives”. Few can tell you what a test is, how long it runs or what result would end it. Without a <strong>D2C creative testing framework</strong>, teams switch ads off after a bad day, keep tired winners running for months and argue about results that were never comparable.</p><p>This guide sets out a simple framework we use with D2C brands in Delhi NCR and beyond: what to test, how many ads at a time, how much to spend, how long to wait and clear rules for killing or scaling. All numbers in the examples are illustrative; plug in your own margins.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "Test concepts first, then iterations",
+   "html": "<p>Most wasted testing budget goes on tiny changes, like a different button colour or headline, when the real question is which idea sells. Split tests into two levels:</p><div class=\"tablewrap\"><table><thead><tr><th>Level</th><th>What changes</th><th>Example</th><th>When</th></tr></thead><tbody><tr><td>Concept</td><td>The core angle or reason to buy</td><td>Problem-solution vs founder story vs customer review compilation</td><td>Always running, a few new concepts a week</td></tr><tr><td>Format</td><td>How the concept is delivered</td><td>UGC video vs static vs carousel</td><td>Once a concept shows promise</td></tr><tr><td>Iteration</td><td>Hook, first frame, length, caption, offer line</td><td>Three new hooks on a winning video</td><td>To extend a winner’s life</td></tr></tbody></table></div><p>A useful rule: roughly two-thirds of new ads should be iterations of proven concepts, and one-third genuinely new concepts. That keeps results steady while you look for the next winner. For hook and format ideas, see our guide to <a href=\"ugc-video-ads-for-d2c-brands.html\">UGC video ads for D2C brands</a>.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Write every test as a hypothesis",
+   "html": "<p>Before an ad goes live, write one line in a testing log: <em>“We think [angle] will beat [current winner] for [audience] because [reason].”</em> Add the metric you will judge it on and the date you will decide.</p><p>The log does three jobs. It stops random testing, it builds a record of what your customers respond to, and it lets a new team member or agency see what has already failed. A shared sheet is enough: date, concept, format, hypothesis, spend, result, decision.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "How many ads to test, and how to set it up",
+   "html": "<p>The number of ads you can test depends on budget, not ambition. Each ad needs enough spend to show a signal. Meta’s long-standing guidance is that an ad set leaves the learning phase after about 50 optimisation events in a week, so a small account cannot spread purchases across dozens of ads.</p><p>Three common set-ups:</p><ol><li><strong>Meta’s Creative Testing tool:</strong> built into ad creation, it lets you test two to five ads with a share of budget set aside and similar spend per ad. Jon Loomer’s walkthrough of the tool notes Meta recommends using no more than 20% of the budget for the test. Good for clean head-to-head comparisons.</li><li><strong>A separate testing campaign:</strong> a small, fixed budget where new concepts run for a set period, with winners moved into the main sales campaign.</li><li><strong>Adding ads into the main campaign:</strong> simplest, but Meta will push spend to a favourite quickly, so some new ads never get a fair test.</li></ol><div class=\"tablewrap\"><table><thead><tr><th>Monthly Meta spend (illustrative)</th><th>New ads to test per week</th><th>Suggested set-up</th></tr></thead><tbody><tr><td>Under ₹3 lakh</td><td>2–4</td><td>Creative Testing tool or add into one campaign</td></tr><tr><td>₹3–10 lakh</td><td>4–8</td><td>Small testing campaign plus main sales campaign</td></tr><tr><td>Above ₹10 lakh</td><td>8 or more</td><td>Dedicated testing budget and weekly creative sprints</td></tr></tbody></table></div><p>We cover how this fits with Advantage+ in our post on <a href=\"meta-ads-account-structure-d2c.html\">Meta ads account structure for D2C brands</a>.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "How long to test and how much to spend",
+   "html": "<p>Give each test at least a full week so weekday and weekend behaviour both show up, unless the ad is clearly failing early. Tie the budget to your target cost per purchase (CPA):</p><ul><li>Plan to spend roughly two to three times your target CPA per new ad before judging it on purchases.</li><li>If that is too expensive, judge on earlier signals (hook rate, click-through rate, add-to-cart cost) and confirm on purchases only for the ads that pass.</li><li>Do not edit ads mid-test. Changing copy, budget or audience restarts learning and spoils the comparison.</li></ul><p><em>Illustrative example:</em> a brand with a ₹600 target CPA would set aside about ₹1,200–1,800 per new ad. Ten ads a month means roughly ₹12,000–18,000 of testing budget.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Kill, keep or scale: decision rules",
+   "html": "<p>Write the rules down before the test starts so nobody argues afterwards. Base them on your break-even CPA, which comes from your margin (see our guide to <a href=\"d2c-roas-mer-contribution-margin.html\">ROAS, MER and contribution margin</a>).</p><div class=\"tablewrap\"><table><thead><tr><th>Signal after the test budget</th><th>Decision</th></tr></thead><tbody><tr><td>No purchases and weak hook rate or CTR</td><td>Kill; note what to avoid</td></tr><tr><td>CPA above break-even but strong engagement</td><td>Keep the concept; test new hooks or offer lines</td></tr><tr><td>CPA at or below target</td><td>Move to the main campaign and raise spend gradually</td></tr><tr><td>Winner’s CPA rising week after week while frequency climbs</td><td>Refresh with iterations before it fully fatigues</td></tr></tbody></table></div><p>Judge ads on business results, not only platform-reported ROAS. Check that sales in Shopify or your store backend moved in line with what Meta reports, and make sure your pixel and Conversions API are set up properly first, or the test results will be wrong.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "A weekly creative testing routine",
+   "html": "<ol><li><strong>Monday:</strong> review last week’s tests against the written rules; update the log.</li><li><strong>Tuesday:</strong> brief new concepts and iterations based on what won and what failed.</li><li><strong>Wednesday–Thursday:</strong> produce and launch the new batch; keep claims honest and follow ASCI rules for influencer content.</li><li><strong>Friday:</strong> check early signals only for clear failures; leave everything else to run.</li></ol><p>Common mistakes to avoid: judging an ad after one day, testing five changes at once so nobody knows what worked, letting the main campaign starve new ads of spend, and never retiring old winners. Each of these makes the log less useful and the next decision harder.</p><p>We run this kind of routine for D2C brands such as Biogetica, across Meta and Google. If you want a second pair of eyes on your testing set-up, our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency</a> team can audit it for free.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "How many creatives should I test on Facebook ads?",
+   "As many as your budget can fund properly. Each new ad needs roughly two to three times your target cost per purchase to show a reliable signal, so a small brand might test two to four new ads a week and a larger one eight or more."
+  ],
+  [
+   "How long should you run a creative test on Meta?",
+   "Usually at least seven days, so weekday and weekend behaviour are both included, unless an ad is clearly failing early. Avoid editing ads during the test because changes reset learning."
+  ],
+  [
+   "When should I turn off a Facebook ad?",
+   "Turn it off when it has spent its test budget without purchases and shows weak early signals, or when a former winner’s cost per purchase keeps rising with frequency. Decide using rules written before the test, not after a bad day."
+  ],
+  [
+   "What is Meta's Creative Testing tool?",
+   "It is a feature in Meta Ads Manager that lets you compare two to five ads with a set share of budget and similar spend per ad, so each ad gets a fair test. Results appear in the Experiments section."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/ugc-video-ads-for-d2c-brands.html",
+   "Guide",
+   "UGC video ads for D2C brands"
+  ],
+  [
+   "blog/meta-ads-account-structure-d2c.html",
+   "Guide",
+   "Meta ads account structure for D2C"
+  ]
+ ],
+ "cta_h2": "Want a clearer creative testing system?",
+ "cta_p": "Share your store, monthly ad spend and current creatives. We'll send a free review of your testing set-up and decision rules.",
+ "wa_text": "Hi Performance and Pixel, I read your D2C creative testing framework and I'd like a free review of my testing set-up."
+}
