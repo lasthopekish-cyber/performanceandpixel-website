@@ -1,0 +1,98 @@
+{
+ "slug": "performance-max-for-solar-installers",
+ "seo_title": "Performance Max for Solar Installers: When It Works",
+ "description": "Performance Max for solar installers in Delhi NCR: when PMax helps rooftop solar lead generation, when Search is safer, and how to run a controlled test.",
+ "headline": "Performance Max for solar installers: when it helps and when Search is safer",
+ "card_title": "Performance Max for solar installers",
+ "card_text": "When Google's Performance Max helps rooftop solar lead generation in Delhi NCR, when a Search campaign is the safer bet, and how to run a controlled PMax test.",
+ "category": "Solar",
+ "kicker": "Solar marketing",
+ "crumb": "Performance Max for solar",
+ "date": "2026-12-31",
+ "llms_section": "Guides",
+ "cover_labels": [
+  "Site visit booked",
+  "Qualified lead"
+ ],
+ "accent": "#34A853",
+ "intro": "<p>Performance Max for solar installers is one of the most debated settings in Google Ads. Google pushes it hard, agencies pitch it as \"AI that finds your customers\", and many rooftop solar companies in Delhi NCR switch it on, watch the lead count jump and then find their sales team calling students, job seekers and people who wanted a ₹500 solar lamp. Others never try it and miss cheap, genuine enquiries from YouTube, Discover and Gmail.</p><p>This guide is for installers, EPCs and dealers who already run Google Ads, or are about to. It explains what Performance Max (PMax) actually does, when it helps rooftop solar lead generation in Delhi, Gurugram, Noida, Ghaziabad and Faridabad, when a plain Search campaign is the safer bet, and how to set up a small, controlled test if you decide to try it.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "What Performance Max actually does",
+   "html": "<p>A Search campaign shows text ads when someone types a query you chose, such as \"rooftop solar installer in Noida\". Performance Max is different. You give Google a goal (usually leads), a budget, a set of assets (headlines, descriptions, images, videos, logos) and some hints about your audience. Google then decides where to show ads across Search, YouTube, Display, Discover, Gmail and Maps, and to whom.</p><p>That reach is the attraction. It is also the risk. PMax optimises for whatever you tell it is a conversion. If a form fill counts as a conversion, it will find the cheapest form fills it can, and in solar the cheapest form fills are often the least useful. The campaign is only as smart as the signal you feed it.</p><p>Google has added more controls over the past two years: campaign-level negative keywords, search terms reporting, asset-level reporting, device and age controls, and options to see and remove auto-generated assets and expanded URLs. These make PMax far easier to steer than it was at launch, but they do not fix weak conversion tracking. Check what is available in your own account before you plan around a feature, because Google rolls these out in stages.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "When Performance Max for solar installers makes sense",
+   "html": "<p>PMax tends to earn its place when most of these are true:</p><ol><li><strong>Search is already working.</strong> You have a Search campaign producing enquiries at a cost you are happy with, and you want more volume than search demand in your area can supply.</li><li><strong>You track more than form fills.</strong> Calls are tracked, and you feed back what happened next, such as qualified lead, site visit booked or installation, through offline conversion import or enhanced conversions for leads. This is the single biggest factor.</li><li><strong>You have real creative.</strong> Photos and short videos of your own installations on NCR rooftops, not stock images of panels in a field. PMax will show your images and videos on YouTube and Discover, so weak assets cost you more there than anywhere else.</li><li><strong>Your follow-up is fast.</strong> PMax brings in more early-stage, curious prospects than Search does. A team that calls within minutes and follows up on WhatsApp can turn those into site visits; a slow team cannot.</li><li><strong>Your budget can carry a test.</strong> A few hundred rupees a day spread across many channels rarely teaches the campaign anything useful.</li></ol><p>A dealer with one city to cover and a ₹500 daily budget is usually better off putting all of it into a tight Search campaign. A larger EPC covering several NCR cities, with call tracking and a CRM, is in a much better position to test PMax.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "When Search is the safer choice",
+   "html": "<p>For many solar businesses in Delhi NCR, a well-built Search campaign should stay the core of Google Ads. Search is safer when:</p><ul><li>Your only conversion is a website form or a click on the phone number.</li><li>You are new to Google Ads and do not yet know your real cost per site visit.</li><li>You only want one type of customer, for example commercial and industrial (C&amp;I) buyers in Okhla, Sahibabad or IMT Manesar, and cannot afford to pay for homeowners with 2 kW roofs.</li><li>Your service area is small, say a handful of Gurugram sectors or one district, and you cannot risk spend leaking outside it.</li><li>Your website is slow or your landing page is generic. PMax will send more casual visitors to it, and they leave faster.</li></ul><p>Our guide to <a href=\"google-ads-for-solar-companies.html\">Google Ads for solar companies</a> covers the Search structure we recommend building first, and the <a href=\"solar-google-ads-negative-keywords.html\">solar negative keyword list</a> shows how to keep that Search spend clean.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "The conversion signal decides everything",
+   "html": "<p>If you take one thing from this guide, take this: do not run PMax for solar on raw form fills alone. Give it a signal that reflects real buyers. A simple way to set this up:</p><ol><li><strong>Primary conversion:</strong> a qualified lead or a booked site visit, imported from your CRM or lead sheet using the Google Click ID (GCLID) or enhanced conversions for leads.</li><li><strong>Secondary conversions:</strong> form submits, calls and WhatsApp clicks, tracked for reporting but not used for bidding.</li><li><strong>Values, if you can:</strong> a higher value for a C&amp;I enquiry or a 5 kW+ residential system than for a 1–2 kW home, so the campaign learns which leads matter more.</li></ol><p>This only works if someone updates the lead status every day. If your sales team already logs calls in a CRM, our guide on <a href=\"solar-crm-lead-follow-up.html\">solar CRM and lead follow-up</a> shows the stages worth recording. Without this loop, PMax optimises towards whoever fills forms most readily, and in solar that is rarely the homeowner with a ₹4,000 monthly bill.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Setting up a controlled PMax test in Delhi NCR",
+   "html": "<p>If your Search campaign is stable and your tracking is in place, run PMax as a test alongside it rather than a replacement:</p><ol><li><strong>Budget:</strong> start with a modest share of your Google Ads budget, keep Search fully funded, and give the test several weeks before judging it. Lead campaigns need time to learn.</li><li><strong>Locations:</strong> target only the cities, pincodes or radius your installation team actually covers, and choose the option to reach people in or regularly in those locations, not people merely interested in them. Otherwise a query about Delhi solar from Patna can still trigger your ad.</li><li><strong>Brand terms:</strong> exclude your own brand name so PMax does not take credit for people who were already searching for you.</li><li><strong>Negative keywords:</strong> add your solar negative list at campaign level: jobs, careers, training, wholesale, panel price lists, DIY, solar lamps and fans, and anything outside your service.</li><li><strong>Asset groups by customer type:</strong> one for residential rooftop and, if you serve them, one for C&amp;I. Each needs its own headlines, images, video and landing page.</li><li><strong>Audience signals:</strong> upload your customer list and past enquirers, and add search themes such as \"rooftop solar for home\" and \"solar panel installation near me\". Signals guide the campaign; they do not restrict it.</li><li><strong>Landing page:</strong> send traffic to a fast page with a bill-based enquiry form that asks for monthly bill, ownership and roof type. Our <a href=\"solar-landing-page-best-practices.html\">solar landing page guide</a> covers what to include.</li></ol>"
+  },
+  {
+   "id": "s6",
+   "h2": "How to read the results",
+   "html": "<p>The PMax dashboard will report conversions, but judge the test where it matters: your lead sheet. Compare the two campaigns side by side every week.</p><table><thead><tr><th>Measure</th><th>What to look for</th></tr></thead><tbody><tr><td>Cost per lead</td><td>PMax is often cheaper here. On its own this means little.</td></tr><tr><td>Contact rate</td><td>Share of leads who answer and are who they say they are.</td></tr><tr><td>Qualified rate</td><td>Homeowners or businesses in your service area with a bill worth solving.</td></tr><tr><td>Cost per site visit</td><td>The number that decides whether PMax stays.</td></tr><tr><td>Search terms and placements</td><td>Junk queries to add as negatives; channels that send nothing but clicks.</td></tr><tr><td>Asset performance</td><td>Images and videos that bring enquiries; replace the ones that don't.</td></tr></tbody></table><p>If PMax delivers site visits at a cost close to Search, scale it slowly. If it delivers cheap leads that never become site visits, fix the conversion signal first; if that is already in place, pause it and put the budget back into Search. For reference, our rooftop solar campaigns run at ₹60–80 per qualified enquiry, but your numbers depend on your city, offer and follow-up, so benchmark against your own Search results rather than anyone else's.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "Common Performance Max mistakes in solar",
+   "html": "<ul><li><strong>Replacing Search instead of adding to it.</strong> PMax can absorb searches your Search campaign used to win, so watch both together.</li><li><strong>Letting Google write the ads.</strong> Review auto-generated text and expanded URLs. Remove anything that promises free solar, a guaranteed subsidy or a price you do not offer.</li><li><strong>Using subsidy claims carelessly.</strong> If your assets mention PM Surya Ghar or the Delhi or state subsidy, keep the wording accurate and check the current official rules before launch, because amounts, portals and deadlines change.</li><li><strong>Judging after a week.</strong> A lead campaign that has only seen a handful of conversions has not learned much yet.</li><li><strong>One asset group for everything.</strong> A factory owner in Bawana and a family in a Dwarka society flat need different messages and different pages.</li></ul><p>If you would rather have someone build and run this test with you, our <a href=\"../solar-marketing-agency-delhi-ncr.html\">solar marketing agency</a> team sets up Search, tracking and PMax for installers across NCR, and our <a href=\"../google-ads-agency-delhi-ncr.html\">Google Ads agency</a> page explains how we manage accounts.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "Is Performance Max good for solar lead generation?",
+   "It can be, once a Search campaign is working and you import qualified leads or site visits as conversions. Run on raw form fills alone, it usually brings cheap but low-quality solar leads."
+  ],
+  [
+   "Should solar installers use Performance Max or Search campaigns?",
+   "Start with Search, which targets people actively looking for rooftop solar in your area. Add Performance Max as a controlled test when you want more volume and have offline conversion tracking in place."
+  ],
+  [
+   "Can I add negative keywords to Performance Max?",
+   "Yes. Performance Max now supports campaign-level negative keywords and shared negative lists for Search and Shopping inventory. Add solar job, training, wholesale and DIY terms before launch."
+  ],
+  [
+   "How long should a Performance Max test run for a solar company?",
+   "Give it several weeks, and judge it on cost per site visit from your own lead sheet, not on the conversions shown in the dashboard after the first few days."
+  ],
+  [
+   "Why are my Performance Max solar leads poor quality?",
+   "Usually because form fills are the only conversion, location targeting includes people merely interested in your area, or Google-generated assets promise things you don't offer. Fix tracking, locations and assets first."
+  ]
+ ],
+ "related": [
+  [
+   "solar-marketing-agency-delhi-ncr.html",
+   "Service",
+   "Solar marketing agency"
+  ],
+  [
+   "blog/google-ads-for-solar-companies.html",
+   "Guide",
+   "Google Ads for solar companies"
+  ],
+  [
+   "blog/solar-google-ads-negative-keywords.html",
+   "Guide",
+   "Solar Google Ads negative keywords"
+  ]
+ ],
+ "cta_h2": "Thinking about Performance Max for your solar business?",
+ "cta_p": "Book a free call. We'll review your Google Ads and conversion tracking, and tell you honestly whether a PMax test makes sense yet.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on Performance Max for solar installers and I'd like a free review of my Google Ads."
+}
