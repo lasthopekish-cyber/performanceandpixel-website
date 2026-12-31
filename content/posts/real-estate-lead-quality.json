@@ -1,0 +1,94 @@
+{
+ "slug": "real-estate-lead-quality",
+ "seo_title": "Real Estate Lead Quality: Cost per Verified Lead Guide",
+ "description": "Improve real estate lead quality in Delhi NCR with higher-intent forms, 5-minute verification calls and reporting on cost per verified lead, not cheap CPL.",
+ "headline": "Real estate lead quality: higher-intent forms, verification calls and cost per verified lead",
+ "card_title": "How to fix real estate lead quality",
+ "card_text": "Why cheap leads waste your sales team, and the forms, calls and reports that show which campaigns bring real buyers.",
+ "category": "Real estate",
+ "kicker": "Real estate marketing",
+ "crumb": "Real estate lead quality",
+ "date": "2026-12-31",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Verified buyer",
+  "Site visit booked"
+ ],
+ "accent": "#4FA3FF",
+ "intro": "<p>Ask any sales head in Gurugram or Noida about digital leads and you will hear the same complaint: wrong numbers, people who \"just clicked\", brokers posing as buyers and budgets that do not match the project. Poor <strong>real estate lead quality</strong> is rarely an ad platform problem alone. It comes from forms that make submitting too easy, slow follow-up and reports that reward the cheapest lead instead of the most useful one.</p><p>This guide covers the three fixes that matter most for developers and channel partners in Delhi NCR: higher-intent forms, a verification call routine and reporting on cost per verified lead. It also shows how to feed that quality signal back to Google and Meta so the campaigns improve over time.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "Why cheap leads cost more",
+   "html": "<p>A campaign can report a low cost per lead and still be the most expensive one you run. Every unreachable or unqualified lead takes calls, WhatsApp messages and CRM time from your sales team, and good buyers wait longer for a callback. The number that matters is what you pay for a lead that is real, reachable and a fit for the inventory.</p><div class=\"tablewrap\"><table><thead><tr><th>Illustrative campaign</th><th>Cost per lead</th><th>Verified rate</th><th>Cost per verified lead</th><th>Cost per site visit</th></tr></thead><tbody><tr><td>A: quick instant form, broad audience</td><td>₹250</td><td>25%</td><td>₹1,000</td><td>₹6,250</td></tr><tr><td>B: higher-intent form with qualifying questions</td><td>₹550</td><td>65%</td><td>₹846</td><td>₹3,050</td></tr><tr><td>C: landing page with phone verification</td><td>₹800</td><td>80%</td><td>₹1,000</td><td>₹2,900</td></tr></tbody></table></div><p>The figures are illustrative, but the pattern is common: the campaign with the cheapest lead is often the most expensive per site visit. Without verified-lead reporting, budget keeps flowing to campaign A.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Use higher-intent forms and qualifying questions",
+   "html": "<p>Meta's instant forms come in three types: More volume (the default), Higher intent and Rich creative. As Jon Loomer's guide to instant forms explains, Higher intent adds a review step so people confirm their details before submitting, which cuts accidental and autofilled submissions. Forms also support custom questions and conditional logic.</p><p>Add two or three questions that a genuine buyer can answer in seconds:</p><ul><li><strong>Configuration:</strong> 2 BHK, 3 BHK, 4 BHK or plot.</li><li><strong>Budget band:</strong> ranges that match your actual price list.</li><li><strong>Timeline:</strong> ready to move, within 6 months, just exploring.</li><li><strong>Purpose:</strong> own use or investment.</li></ul><p>Each question lowers volume a little and raises quality a lot. For premium launches or projects where junk leads are severe, a landing page with phone OTP verification goes further. Our guide to <a href=\"real-estate-landing-page-best-practices.html\">real estate landing pages</a> covers the layout.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Verify every lead within five minutes",
+   "html": "<p>A lead's memory of your ad fades fast. A call within minutes reaches people while they are still on their phone and still remember the project. Set up a simple routine:</p><ol><li><strong>Instant WhatsApp message</strong> with the project name, RERA number and a brochure or location pin, sent automatically.</li><li><strong>Verification call within 5 minutes</strong> during working hours, from a pre-sales caller, not the closing team.</li><li><strong>Three questions on the call:</strong> did you enquire about this project, which configuration and budget, when are you planning to buy.</li><li><strong>Disposition in the CRM:</strong> verified, not reachable (retry three times over two days), wrong number, broker, not interested, budget mismatch.</li><li><strong>Book the visit</strong> on the same call if the lead is verified and the timeline is near.</li></ol><p>Our post on <a href=\"real-estate-crm-lead-routing.html\">CRM and lead routing</a> shows how to assign leads automatically and alert managers when one goes uncalled.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Report cost per verified lead, not just cost per lead",
+   "html": "<p>Agree on definitions with the sales head before launch, then report the same funnel every week by campaign and by source:</p><div class=\"tablewrap\"><table><thead><tr><th>Metric</th><th>Definition</th><th>Who owns it</th></tr></thead><tbody><tr><td>Cost per lead</td><td>Spend ÷ all leads</td><td>Marketing</td></tr><tr><td>Verified rate</td><td>Leads confirmed as real, reachable, in budget ÷ all leads</td><td>Pre-sales</td></tr><tr><td>Cost per verified lead</td><td>Spend ÷ verified leads</td><td>Marketing and sales together</td></tr><tr><td>Cost per site visit</td><td>Spend ÷ completed visits</td><td>Sales</td></tr><tr><td>Cost per booking</td><td>Spend ÷ bookings with token amount</td><td>Sales head</td></tr></tbody></table></div><p>This one table ends most marketing-versus-sales arguments. If verified rate is low, marketing fixes targeting and forms. If verified leads are high but visits are low, the problem is follow-up or the offer.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Send lead quality back to Google and Meta",
+   "html": "<p>Ad platforms optimise for whatever you tell them is a conversion. If the only signal is \"form submitted\", they will find more people who submit forms, including the ones who never pick up. Pass your CRM stages back instead:</p><ul><li><strong>Meta:</strong> send verified-lead and site-visit events from your CRM through the Conversions API, so campaigns can learn which leads progress.</li><li><strong>Google Ads:</strong> import offline conversions for verified leads and visits, keyed to the click ID captured on your landing page.</li><li><strong>Use the same names</strong> for stages in the CRM, the ad accounts and your weekly report.</li></ul><p>This takes some setup and a few weeks of data, but it is the most reliable way to improve lead quality at scale. Our guide to <a href=\"google-ads-for-real-estate-developers.html\">Google Ads for real estate developers</a> covers keyword and call tracking alongside it.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Compliance details that also lift quality",
+   "html": "<p>Clear, compliant ads attract serious buyers and put off casual clickers. Show the project's RERA registration number on every creative and landing page, and in Uttar Pradesh follow UP RERA's QR code requirement for advertisements. Avoid vague claims such as \"assured returns\" or unverified distances. Our <a href=\"rera-compliant-real-estate-ads-delhi-ncr.html\">RERA-compliant ads guide</a> covers UP and Haryana in detail.</p><p>On audiences, Meta's developer documentation says housing special ad category restrictions currently apply to ads reaching the United States, Canada and Europe; advertisers reaching other countries must still declare the category but can choose whether to apply the restrictions. That matters for NRI campaigns, so check what Ads Manager asks for your account before launch.</p><p>Finally, take consent seriously. India's Digital Personal Data Protection Rules were notified in November 2025 with obligations phased in over 12 to 18 months, so tell people how you will contact them and avoid calling old databases without consent. Check the current rules with your legal adviser.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "A 30-day plan to fix real estate lead quality",
+   "html": "<ol><li><strong>Week 1:</strong> agree lead stage definitions with sales, add dispositions to the CRM and start the 5-minute call routine.</li><li><strong>Week 2:</strong> switch instant forms to Higher intent, add two or three qualifying questions and add negative keywords on Google.</li><li><strong>Week 3:</strong> start the weekly cost per verified lead report by campaign; pause the bottom third.</li><li><strong>Week 4:</strong> connect CRM stages back to Meta and Google and shift budget to the campaigns with the lowest cost per site visit.</li></ol><p>If you would like a second pair of eyes, our <a href=\"../real-estate-marketing-agency-delhi-ncr.html\">real estate marketing agency</a> team has run digital marketing for real estate brands including Godrej Properties, Heliconia and Suhana Group, and can audit your forms, follow-up and reporting. We will not promise a lead count, but we will show you where the waste is.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "How do I improve the quality of real estate leads from Facebook?",
+   "Switch instant forms to the Higher intent type, add two or three qualifying questions on configuration, budget and timeline, call every lead within five minutes and send verified-lead events from your CRM back to Meta through the Conversions API."
+  ],
+  [
+   "What is a verified lead in real estate?",
+   "A lead your pre-sales team has reached by phone who confirms they enquired, and whose budget, configuration and timeline fit the project. Agree the exact definition with sales before a campaign starts so marketing and sales report the same number."
+  ],
+  [
+   "Why are my real estate leads not answering calls?",
+   "Common causes are forms that are too easy to submit, autofilled numbers, slow callbacks and broad audiences. A review step on the form, an instant WhatsApp message and a call within minutes usually raise the contact rate."
+  ],
+  [
+   "What is a good cost per lead for real estate in Delhi NCR?",
+   "It varies by project price, location and season, so compare cost per verified lead and cost per site visit instead. A higher cost per lead is fine if more of those leads are real buyers who visit the site."
+  ]
+ ],
+ "related": [
+  [
+   "real-estate-marketing-agency-delhi-ncr.html",
+   "Service",
+   "Real estate marketing agency"
+  ],
+  [
+   "blog/real-estate-crm-lead-routing.html",
+   "Guide",
+   "Real estate CRM and lead routing"
+  ],
+  [
+   "blog/real-estate-site-visit-conversion.html",
+   "Guide",
+   "Turning leads into site visits"
+  ]
+ ],
+ "cta_h2": "Too many leads, too few site visits?",
+ "cta_p": "Share your project and last month's lead numbers. We'll send a free review of your forms, follow-up and cost per verified lead.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on real estate lead quality and I'd like a free lead quality review."
+}

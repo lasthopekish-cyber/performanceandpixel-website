@@ -1,0 +1,99 @@
+{
+ "slug": "d2c-festive-season-marketing-india",
+ "seo_title": "D2C Festive Season Marketing in India: 2027 Sale Plan",
+ "description": "A D2C festive season marketing plan for India: sale calendar, stock and creative timelines, margin-safe offers and how to handle CPM and CAC spikes.",
+ "headline": "D2C festive season marketing in India: plan stock, creatives and ad costs for every sale season",
+ "card_title": "D2C festive season marketing plan for India",
+ "card_text": "Sale calendar, 10-week planning timeline, offers that protect margin and how to handle higher ad costs at Diwali and beyond.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "D2C festive season marketing",
+ "date": "2026-12-31",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Festive order",
+  "Repeat buyer"
+ ],
+ "accent": "#FF8A3D",
+ "intro": "<p>Good <strong>D2C festive season marketing in India</strong> starts months before the sale banner goes up. By the time Diwali traffic arrives, the brands that win already have stock in the warehouse, a library of tested creatives, warm audiences to sell to and offers that still leave a margin after ads, shipping and returns.</p><p>The prize is large, and so is the competition. Redseer forecast that India's 2025 festive e-commerce GMV would cross ₹1.15 lakh crore (Business Standard, August 2025). For Diwali 2026, ClickPost reported a 45% rise in D2C sales value, while Kearney put the cost to acquire a D2C customer up 15–20%, at about ₹600–650 (MediaNews4U, November 2026). Here is how Delhi NCR brands can plan the next sale seasons without buying growth at a loss.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "India's D2C sale calendar: more than one festive season",
+   "html": "<p>Diwali is still the biggest moment, but Redseer's 2025 research describes Indian e-commerce as \"de-seasonalising\", with demand spreading across the year. Plan around a calendar, not a single peak:</p><div class=\"tablewrap\"><table><thead><tr><th>Window</th><th>Typical timing</th><th>Works well for</th></tr></thead><tbody><tr><td>Republic Day sales</td><td>Late January</td><td>Electronics, home, clearing winter stock</td></tr><tr><td>Valentine's Day</td><td>Early February</td><td>Gifting, jewellery, personalised products</td></tr><tr><td>Holi and spring</td><td>March (date varies)</td><td>Colours, skincare, ethnic wear</td></tr><tr><td>End of season sales</td><td>June–July</td><td>Fashion and footwear</td></tr><tr><td>Independence Day and Raksha Bandhan</td><td>August</td><td>Gifting, sweets, wellness</td></tr><tr><td>Navratri to Diwali</td><td>September–November (dates vary)</td><td>Almost every category; biggest gifting peak</td></tr><tr><td>Wedding season and year-end</td><td>November–February</td><td>Fashion, jewellery, beauty, home</td></tr></tbody></table></div><p>Pick two or three peaks that suit your category and run lighter always-on campaigns between them.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Plan backwards: a 10-week festive timeline",
+   "html": "<ol><li><strong>Week 10:</strong> set the revenue goal and work out the ad budget from contribution margin, not hope. Lock stock orders with suppliers.</li><li><strong>Week 8:</strong> audit tracking: Meta pixel plus Conversions API, GA4 and Google Merchant Center feed. Broken tracking during a peak is very expensive.</li><li><strong>Week 6:</strong> shoot festive creatives: gifting angles, unboxing, UGC and offer-led statics. Aim for several concepts, not one hero film.</li><li><strong>Week 4:</strong> test creatives at normal budgets so you enter the peak with proven winners. Build warm lists: past buyers, cart abandoners, video viewers and WhatsApp subscribers.</li><li><strong>Week 2:</strong> announce early access to your list, confirm courier cut-off dates and prepare customer support scripts.</li><li><strong>Sale weeks:</strong> scale proven ads, refresh creatives every few days and watch stock and RTO daily.</li></ol><p>Our <a href=\"d2c-creative-testing-framework.html\">creative testing framework</a> explains how many ads to test and when to kill them.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "Expect higher CPMs and protect contribution margin",
+   "html": "<p>During festive weeks, large brands and marketplaces raise budgets and ad auctions get more crowded, so costs to reach and acquire customers usually rise. A discount on top of higher ad costs can wipe out margin quickly. Check break-even ROAS for each offer before you launch it:</p><div class=\"tablewrap\"><table><thead><tr><th>Illustrative ₹1,000 product</th><th>No discount</th><th>15% off</th><th>25% off</th></tr></thead><tbody><tr><td>Selling price</td><td>₹1,000</td><td>₹850</td><td>₹750</td></tr><tr><td>Product, packaging, shipping, fees, returns</td><td>₹550</td><td>₹540</td><td>₹535</td></tr><tr><td>Margin before ads</td><td>₹450</td><td>₹310</td><td>₹215</td></tr><tr><td>Break-even ROAS</td><td>2.2x</td><td>2.7x</td><td>3.5x</td></tr></tbody></table></div><p>If your usual ROAS is 3x and festive costs push it lower, a 25% discount loses money on every new order. Use our guide to <a href=\"d2c-roas-mer-contribution-margin.html\">ROAS, MER and contribution margin</a> to run these numbers for your brand.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Offers that sell without destroying margin",
+   "html": "<ul><li><strong>Gift bundles</strong> raise order value and are easier to price than flat discounts.</li><li><strong>Free gift or gift wrap above a threshold</strong> lifts average order value at a known cost.</li><li><strong>Early access for past buyers</strong> rewards loyal customers and sells to people who cost little to reach.</li><li><strong>Prepaid incentives</strong> such as a small extra discount reduce COD returns during busy weeks.</li><li><strong>Honest urgency:</strong> real end dates and real stock limits. Fake countdown timers damage trust and can mislead buyers.</li></ul><p>If you work with creators, follow ASCI's influencer disclosure guidelines so every paid post is clearly labelled.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Sell to warm audiences first",
+   "html": "<p>When acquisition costs rise, your own customers become your cheapest channel. In the same MediaNews4U roundup, Unicommerce data showed brand-website orders growing 30% during the festive period against 8% on marketplaces, which shows how much demand D2C sites can capture directly.</p><p>Before the sale, grow your email, SMS and WhatsApp lists with opt-in. During the sale, send early access to buyers first, then cart and browse reminders, then reminders before the offer ends. Our guide to <a href=\"d2c-retention-marketing-whatsapp-email.html\">retention with WhatsApp and email</a> covers the flows.</p>"
+  },
+  {
+   "id": "s6",
+   "h2": "Operations: COD, RTO and delivery promises",
+   "html": "<p>Festive weeks bring more first-time buyers and more cash on delivery orders, so return-to-origin (RTO) can rise. Confirm COD orders by WhatsApp or call, flag risky pin codes, and push prepaid with a small incentive. Publish courier cut-off dates for Diwali delivery clearly, and only promise fast delivery where your courier can keep it. Brands with warehouses in Okhla, Noida or Gurugram can often offer faster NCR delivery, which is a fair message for local ads. Read our <a href=\"cod-vs-prepaid-d2c-india.html\">COD vs prepaid guide</a> for the full checklist.</p>"
+  },
+  {
+   "id": "s8",
+   "h2": "Festive creatives that work for D2C brands",
+   "html": "<p>In the MediaNews4U roundup, Growster noted that commerce media budgets rose 27% while creative volume did not keep up. More spend on the same few ads means faster fatigue. Plan a creative mix rather than one festive film:</p><ul><li><strong>Gifting angle:</strong> who the product is for, with a price point in the first frame (\"gifts under ₹999\").</li><li><strong>Unboxing and packaging:</strong> festive packaging shown on video sells the gift experience.</li><li><strong>Creator and customer videos:</strong> short UGC reviews that answer the main doubt about quality or size.</li><li><strong>Offer statics:</strong> one clear offer, one clear end date, readable on a phone.</li><li><strong>Regional language versions:</strong> Hindi creatives for NCR and north India often feel more natural than English-only ads.</li></ul><p>Refresh winners with new hooks every few days during sale weeks rather than waiting for results to drop.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "After the sale: keep the customers you paid for",
+   "html": "<p>The festive season is expensive acquisition, so the real profit comes from the second order. Within two weeks, send a thank-you and review request, then a replenishment or cross-sell message timed to when the product runs out. Compare festive cohorts with normal cohorts after 60 and 90 days to see whether discount buyers come back.</p><p>Our <a href=\"../d2c-marketing-agency-delhi-ncr.html\">D2C marketing agency</a> team has run performance marketing for brands such as Biogetica and Viral Product India. If you want a festive plan built around your margins, start with a tracking and unit-economics audit well before the next peak. We won't promise a ROAS, but we will show you which offers you can afford.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "When should D2C brands start planning for Diwali sales?",
+   "Start about 10 weeks before the sale: lock stock first, then fix tracking, shoot and test creatives, and build warm audiences so you enter the peak with proven ads and a list to sell to."
+  ],
+  [
+   "Why do Facebook ad costs go up during Diwali?",
+   "More brands and marketplaces compete for the same audiences during festive weeks, so ad auctions get more crowded and the cost to reach and acquire customers usually rises. Plan offers around a higher break-even ROAS."
+  ],
+  [
+   "What discount should a D2C brand offer during festive sales?",
+   "Only a discount that still leaves contribution margin after product, shipping, returns and higher ad costs. Bundles, free gifts above a threshold and early access for past buyers often work better than deep flat discounts."
+  ],
+  [
+   "Which sale seasons matter for D2C brands in India besides Diwali?",
+   "Republic Day, Valentine's Day, Holi, end of season sales in June and July, Independence Day and Raksha Bandhan, and the wedding season. Pick the two or three that fit your category."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/d2c-roas-mer-contribution-margin.html",
+   "Guide",
+   "ROAS, MER and contribution margin"
+  ],
+  [
+   "blog/d2c-creative-testing-framework.html",
+   "Guide",
+   "D2C creative testing framework"
+  ]
+ ],
+ "cta_h2": "Planning your next sale season?",
+ "cta_p": "Share your store, margins and last festive results. We'll send a free festive plan with offers, budgets and a creative timeline.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on D2C festive season marketing and I'd like a free festive plan."
+}
