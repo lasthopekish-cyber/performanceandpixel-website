@@ -12,7 +12,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] interior designer youtube marketing | Interior design | long walkthroughs and cost videos that rank on YouTube and Google
 - [ ] interior designer referral program | Interior design | turning past clients, brokers and builders into a steady referral source
 - [ ] interior design marketing agency in greater noida | Interior design | Alpha, Beta, Omicron and Pari Chowk societies: possession timing and package offers
 - [ ] lead generation for interior designers in delhi | Interior design | West and North Delhi builder floors: renovation leads, forms and site-visit routing
@@ -31,8 +30,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] interior designer google reviews | Interior design | asking at handover, replying well and using reviews in ads and on the website
 
 ## Real estate queue
-- [ ] resale property broker marketing delhi | Real estate | local brokers: Google profile, listings, WhatsApp and locality ads
-
 - [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns)
 - [ ] real estate marketing agency in noida | Real estate | Sector 150 launch-week campaigns: UP RERA QR code, pre-launch lists and verified leads
 - [ ] best real estate marketing agency in greater noida | Real estate | Greater Noida West and Yamuna Expressway projects: how to judge an agency
@@ -51,7 +48,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] real estate retargeting ads | Real estate | bringing back site visitors with construction updates, floor plans and visit offers
 
 ## D2C queue
-- [ ] d2c ads for ayurvedic products | D2C and ecommerce | platform health policies, doctor-led trust and honest claims
 - [ ] d2c marketing agency in delhi | D2C and ecommerce | brands in Okhla, Kirti Nagar and Mayapuri: local shoots and fast iteration
 - [ ] ecommerce marketing agency in greater noida | D2C and ecommerce | warehouse-backed brands: fast shipping promises, feeds and Meta tests
 - [ ] shopify marketing agency in noida | D2C and ecommerce | store audits, apps, speed and checkout fixes before scaling ads
@@ -70,6 +66,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] d2c product photography and video | D2C and ecommerce | planning shoots for ads, product pages and marketplaces on one budget
 
 ## Published
+- [x] interior designer youtube marketing | Interior design | long walkthroughs and cost videos that rank on YouTube and Google → blog/interior-designer-youtube-marketing.html
+- [x] resale property broker marketing delhi | Real estate | local brokers: Google profile, listings, WhatsApp and locality ads → blog/resale-property-broker-marketing-delhi.html
+- [x] d2c ads for ayurvedic products | D2C and ecommerce | platform health policies, doctor-led trust and honest claims → blog/d2c-ads-for-ayurvedic-products.html
 - [x] villa and farmhouse interior marketing delhi ncr | Interior design | high-ticket projects: fewer leads, longer cycles, design-led content → blog/villa-farmhouse-interior-marketing-delhi-ncr.html
 - [x] real estate marketing during festive season | Real estate | Navratri and Diwali offers that stay accurate and RERA-compliant → blog/real-estate-festive-season-marketing.html
 - [x] influencer marketing for d2c brands india | D2C and ecommerce | creator whitelisting, ASCI disclosure and measuring sales (angle sharpened to creator selection, partnership ads and sales measurement, since blog/ugc-video-ads-for-d2c-brands.html already covers ASCI disclosure for UGC) → blog/influencer-marketing-d2c-brands-india.html

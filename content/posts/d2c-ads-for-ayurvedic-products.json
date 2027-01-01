@@ -1,0 +1,94 @@
+{
+ "slug": "d2c-ads-for-ayurvedic-products",
+ "seo_title": "D2C Ads for Ayurvedic Products: Rules and Playbook",
+ "description": "Running D2C ads for Ayurvedic products in India? The laws, Meta and Google health policies, safe claims and creatives that build doctor-led trust and sales.",
+ "headline": "D2C ads for Ayurvedic products: what the law allows and what sells",
+ "card_title": "Advertising Ayurvedic products online",
+ "card_text": "The DMR Act, Rule 170, platform health policies and the creative approach that lets an Ayurvedic brand sell without risky claims.",
+ "category": "D2C and ecommerce",
+ "kicker": "D2C marketing",
+ "crumb": "Ads for Ayurvedic products",
+ "date": "2027-01-01",
+ "llms_section": "Industry guides",
+ "cover_labels": [
+  "Order placed",
+  "Repeat pack ordered"
+ ],
+ "accent": "#5DBB63",
+ "intro": "<p>Running <strong>D2C ads for Ayurvedic products</strong> is harder than selling most categories online. The same words that make a health product sell, “cures”, “guaranteed”, “reverses”, are the words Indian law and the ad platforms restrict. Brands in Delhi NCR regularly see ads rejected, accounts restricted or, in the worst cases, notices from regulators.</p><p>This guide is for founders and marketers of Ayurvedic D2C brands. It covers the rules that apply in India, how Meta and Google treat health products, how to write claims that stay on the right side of both, and the creative approach that builds trust through doctors and honest proof instead of promises.</p>",
+ "sections": [
+  {
+   "id": "s1",
+   "h2": "The laws behind D2C ads for Ayurvedic products",
+   "html": "<p>Three sets of rules matter most. Check the current position with a regulatory lawyer before launch, because parts of this area have been in court since 2024.</p><div class=\"tablewrap\"><table><thead><tr><th>Rule</th><th>What it covers</th><th>What it means for your ads</th></tr></thead><tbody><tr><td>Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954</td><td>Bans ads that claim a drug treats or prevents listed diseases and conditions, and misleading claims generally</td><td>Diabetes, heart disease, high or low blood pressure, obesity and asthma are among the listed conditions, as quoted in the Supreme Court’s orders in IMA v. Union of India</td></tr><tr><td>Rule 170, Drugs and Cosmetics Rules, 1945</td><td>Introduced in 2018 to require state licensing authority approval for ads of Ayurvedic, Siddha and Unani drugs</td><td>The Ayush Ministry omitted it in July 2024; the Supreme Court stayed that omission in August 2024 and vacated the stay in August 2025. Check the current status before you advertise</td></tr><tr><td>ASCI Code</td><td>Self-regulatory code against misleading and unsubstantiated claims; consumers and competitors can complain</td><td>Claims need evidence you can show on request</td></tr></tbody></table></div><p>The Ayush Ministry told Parliament in July 2025 (PIB) that it has asked state licensing authorities to act against misleading Ayush advertisements under the DMR Act. So treat disease claims as off limits, whatever the status of Rule 170 on the day you launch.</p>"
+  },
+  {
+   "id": "s2",
+   "h2": "Claims you can make, and claims that get you into trouble",
+   "html": "<p>The safe zone is describing the product, its tradition and its ingredients, and supporting general wellbeing, without promising to treat a disease.</p><div class=\"tablewrap\"><table><thead><tr><th>Avoid</th><th>Use instead</th></tr></thead><tbody><tr><td>“Cures diabetes in 30 days”</td><td>“Made with karela, jamun and methi, traditionally used in Ayurveda”</td></tr><tr><td>“Lose 10 kg without dieting”</td><td>“Supports digestion as part of a balanced diet and active routine”</td></tr><tr><td>“Guaranteed relief from joint pain”</td><td>“Formulated by an Ayurvedic doctor with shallaki and ashwagandha”</td></tr><tr><td>“No side effects, 100% safe”</td><td>“Read the label and consult your doctor if you are pregnant or on medication”</td></tr><tr><td>Before and after body photos</td><td>Product in use, the doctor explaining the formula, the ingredient sourcing</td></tr></tbody></table></div><p>Every claim on an ad should also appear on your product page and label in the same form, and you should be able to show evidence for it. If a claim would make your lawyer nervous on the label, it should not be in the ad.</p>"
+  },
+  {
+   "id": "s3",
+   "h2": "How Meta and Google treat health products",
+   "html": "<p>Both platforms review health ads more strictly than most categories, and their policies change often, so read the current versions before each launch.</p><ul><li><strong>Meta:</strong> ads must not assert or imply personal attributes, such as “Are you struggling with diabetes?”. Weight-loss ads face extra restrictions, including on before-and-after images and on targeting younger users. Sensational health claims and negative self-image angles are often rejected.</li><li><strong>Google:</strong> its healthcare and medicines policy restricts unproven or misleading health claims and some ingredients. Product feeds for Shopping and Performance Max can be disapproved for the same claims as text ads, so clean up product titles and descriptions too.</li><li><strong>Landing pages count.</strong> Both platforms review where the ad sends people. A clean ad that links to a page promising cures will still get rejected.</li></ul><p>Repeated rejections can restrict the whole ad account, not just one ad. Keep a shared list of approved and rejected phrases so every creative follows the same rules.</p>"
+  },
+  {
+   "id": "s4",
+   "h2": "Doctor-led trust: the creative angle that works",
+   "html": "<p>For Ayurvedic brands, the strongest creative asset is usually a real, qualified doctor explaining the formula in plain language. It answers the buyer’s real question, “Can I trust this?”, without making a risky claim.</p><ol><li><strong>Doctor explainer (30–60 seconds):</strong> who formulated it, what each key herb is traditionally used for, how to take it and who should not.</li><li><strong>Ingredient story:</strong> sourcing, processing, testing. Show lab reports or certificates if you have them.</li><li><strong>How to use:</strong> dosage, timing, taste, what a month’s pack looks like.</li><li><strong>Customer experience:</strong> only real customers, in their own words, with written consent, and never saying the product cured a disease.</li></ol><p>BoneVeda, a doctor-led orthopaedic Ayurvedic store we built from scratch, is an example of the model: the doctor is the brand’s credibility, and the store, payments and delivery were built around that. See our guide to <a href=\"ugc-video-ads-for-d2c-brands.html\">UGC video ads for D2C brands</a> for how to brief customer videos.</p>"
+  },
+  {
+   "id": "s5",
+   "h2": "Funnel and offer for a considered health purchase",
+   "html": "<p>Ayurvedic products are usually bought for a month or more, and buyers think before they order. Design the funnel for that:</p><ul><li><strong>Cold audiences:</strong> doctor explainer and ingredient videos. Optimise for purchases once your pixel and Conversions API are set up; use broad targeting and let creatives do the work.</li><li><strong>Warm audiences:</strong> how-to-use videos, FAQs and customer experiences, with a trial pack or a bundle offer.</li><li><strong>Search:</strong> bid on product and ingredient names (“ashwagandha capsules”, your brand name), not on disease names.</li><li><strong>Checkout:</strong> offer COD if your RTO rate allows it, show the doctor’s name and a contact number, and make returns policy easy to find.</li></ul>"
+  },
+  {
+   "id": "s6",
+   "h2": "Retention decides whether the ads are profitable",
+   "html": "<p>With a 30-day supply, the second and third orders are where the profit is. Plan reminders before the pack runs out over WhatsApp and email (only to customers who opted in), offer a subscription or a three-month pack, and send usage tips rather than hard-sell messages. Judge campaigns on contribution margin after repeat orders, not on first-order ROAS alone. Our guide to <a href=\"d2c-marketing-wellness-supplement-brands.html\">D2C marketing for wellness and supplement brands</a> covers repeat-order economics in more detail.</p>"
+  },
+  {
+   "id": "s7",
+   "h2": "A pre-launch checklist",
+   "html": "<ol><li>Product licence and labels in order; claims match across label, site and ads.</li><li>Current status of Rule 170 and any state requirements checked with a lawyer.</li><li>No disease names from the DMR Act schedule in ads, product titles or feeds.</li><li>Meta and Google health policies read this month; approved phrase list shared with the team.</li><li>Doctor explainer, ingredient and how-to-use creatives ready.</li><li>Pixel, Conversions API and GA4 firing for purchases.</li><li>Repeat-order reminders set up before the first order ships.</li></ol>"
+  }
+ ],
+ "faqs": [
+  [
+   "Can Ayurvedic products be advertised on Facebook and Instagram?",
+   "Yes, but Meta reviews health ads strictly. Avoid disease claims, personal-attribute wording such as “Are you diabetic?”, and before-and-after images, and make sure the landing page follows the same rules."
+  ],
+  [
+   "What is Rule 170 of the Drugs and Cosmetics Rules?",
+   "Rule 170 was added in 2018 to require approval from the state licensing authority before advertising Ayurvedic, Siddha and Unani drugs. The Ayush Ministry omitted it in July 2024, and it has been before the Supreme Court since, so check its current status before you advertise."
+  ],
+  [
+   "Which claims are banned for Ayurvedic medicine ads in India?",
+   "The Drugs and Magic Remedies Act bans ads claiming to treat or prevent listed conditions, including diabetes, heart disease, blood pressure, obesity and asthma, and misleading claims in general. Describe ingredients and traditional use instead."
+  ],
+  [
+   "How do I get my Ayurvedic product ads approved on Google?",
+   "Remove disease and cure claims from ads, product titles, descriptions and landing pages, follow Google’s healthcare and medicines policy, and bid on product and ingredient names rather than disease names."
+  ]
+ ],
+ "related": [
+  [
+   "d2c-marketing-agency-delhi-ncr.html",
+   "Service",
+   "D2C marketing agency in Delhi NCR"
+  ],
+  [
+   "blog/d2c-marketing-wellness-supplement-brands.html",
+   "Guide",
+   "D2C marketing for wellness brands"
+  ],
+  [
+   "blog/ugc-video-ads-for-d2c-brands.html",
+   "Guide",
+   "UGC video ads for D2C brands"
+  ]
+ ],
+ "cta_h2": "Launching or scaling an Ayurvedic brand?",
+ "cta_p": "Share your store and current ads. We'll review your claims, creatives and tracking and send a free audit.",
+ "wa_text": "Hi Performance and Pixel, I read your guide on ads for Ayurvedic products and I'd like a free audit of my store and ads."
+}
