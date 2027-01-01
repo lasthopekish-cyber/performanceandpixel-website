@@ -12,7 +12,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] villa and farmhouse interior marketing delhi ncr | Interior design | high-ticket projects: fewer leads, longer cycles, design-led content
 - [ ] interior designer youtube marketing | Interior design | long walkthroughs and cost videos that rank on YouTube and Google
 - [ ] interior designer referral program | Interior design | turning past clients, brokers and builders into a steady referral source
 - [ ] interior design marketing agency in greater noida | Interior design | Alpha, Beta, Omicron and Pari Chowk societies: possession timing and package offers
@@ -32,7 +31,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] interior designer google reviews | Interior design | asking at handover, replying well and using reviews in ads and on the website
 
 ## Real estate queue
-- [ ] real estate marketing during festive season | Real estate | Navratri and Diwali offers that stay accurate and RERA-compliant
 - [ ] resale property broker marketing delhi | Real estate | local brokers: Google profile, listings, WhatsApp and locality ads
 
 - [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns)
@@ -53,7 +51,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] real estate retargeting ads | Real estate | bringing back site visitors with construction updates, floor plans and visit offers
 
 ## D2C queue
-- [ ] influencer marketing for d2c brands india | D2C and ecommerce | creator whitelisting, ASCI disclosure and measuring sales
 - [ ] d2c ads for ayurvedic products | D2C and ecommerce | platform health policies, doctor-led trust and honest claims
 - [ ] d2c marketing agency in delhi | D2C and ecommerce | brands in Okhla, Kirti Nagar and Mayapuri: local shoots and fast iteration
 - [ ] ecommerce marketing agency in greater noida | D2C and ecommerce | warehouse-backed brands: fast shipping promises, feeds and Meta tests
@@ -73,6 +70,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] d2c product photography and video | D2C and ecommerce | planning shoots for ads, product pages and marketplaces on one budget
 
 ## Published
+- [x] villa and farmhouse interior marketing delhi ncr | Interior design | high-ticket projects: fewer leads, longer cycles, design-led content → blog/villa-farmhouse-interior-marketing-delhi-ncr.html
+- [x] real estate marketing during festive season | Real estate | Navratri and Diwali offers that stay accurate and RERA-compliant → blog/real-estate-festive-season-marketing.html
+- [x] influencer marketing for d2c brands india | D2C and ecommerce | creator whitelisting, ASCI disclosure and measuring sales (angle sharpened to creator selection, partnership ads and sales measurement, since blog/ugc-video-ads-for-d2c-brands.html already covers ASCI disclosure for UGC) → blog/influencer-marketing-d2c-brands-india.html
 - [x] interior designer marketing budget | Interior design | how to set a test budget from average project value and capacity → blog/interior-designer-marketing-budget.html
 - [x] real estate lead quality | Real estate | higher-intent forms, verification calls and reporting cost per verified lead → blog/real-estate-lead-quality.html
 - [x] d2c festive season marketing india | D2C and ecommerce | Diwali and sale-season planning: stock, creatives and CPM spikes → blog/d2c-festive-season-marketing-india.html
