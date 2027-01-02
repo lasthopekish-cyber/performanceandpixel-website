@@ -12,7 +12,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - D2C → `../d2c-marketing-agency-delhi-ncr.html` (category "D2C and ecommerce")
 
 ## Interior design queue
-- [ ] interior design marketing agency in greater noida | Interior design | Alpha, Beta, Omicron and Pari Chowk societies: possession timing and package offers
 - [ ] lead generation for interior designers in delhi | Interior design | West and North Delhi builder floors: renovation leads, forms and site-visit routing
 - [ ] digital marketing for interior designers in gurgaon | Interior design | Golf Course Road and Sohna Road premium apartments: design-led content and paid consultations
 - [ ] modular kitchen marketing agency in faridabad | Interior design | kitchen-only renovations in older sectors: offers, showroom visits and measurement booking
@@ -29,8 +28,7 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] interior designer google reviews | Interior design | asking at handover, replying well and using reviews in ads and on the website
 
 ## Real estate queue
-- [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns; skipped again 2 Jan 2027 and the narrower Sector 150 launch-week angle published as blog/real-estate-marketing-agency-noida.html)
-- [ ] best real estate marketing agency in greater noida | Real estate | Greater Noida West and Yamuna Expressway projects: how to judge an agency
+- [ ] real estate marketing in noida | Real estate | Noida Expressway and Sector 150: UP RERA QR rules and verified-lead campaigns (skipped 24 Dec 2026: overlaps heavily with blog/digital-marketing-real-estate-noida.html and the UP RERA section of blog/rera-compliant-real-estate-ads-delhi-ncr.html; only take it with a narrower angle, e.g. Sector 150 launch-week campaigns; skipped again 2 Jan 2027 and the narrower Sector 150 launch-week angle published as blog/real-estate-marketing-agency-noida.html; skipped again in the afternoon run on 2 Jan 2027 because a Noida real estate post was already published that day)
 - [ ] property marketing agency in delhi | Real estate | builder floors and redevelopment projects: compliant ads and local broker networks
 - [ ] facebook ads for real estate in gurugram | Real estate | lead forms, Advantage+ audiences and HRERA details on every creative
 - [ ] real estate lead generation company in ghaziabad | Real estate | price-sensitive buyers: verification calls and cost per site visit reporting
@@ -46,7 +44,6 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] real estate retargeting ads | Real estate | bringing back site visitors with construction updates, floor plans and visit offers
 
 ## D2C queue
-- [ ] ecommerce marketing agency in greater noida | D2C and ecommerce | warehouse-backed brands: fast shipping promises, feeds and Meta tests
 - [ ] shopify marketing agency in noida | D2C and ecommerce | store audits, apps, speed and checkout fixes before scaling ads
 - [ ] performance marketing agency for d2c brands in faridabad | D2C and ecommerce | home goods and auto accessories makers: first campaigns and margins
 - [ ] d2c agency for beauty brands | D2C and ecommerce | claims, before/after rules, sampling and creator content for skincare and cosmetics
@@ -63,6 +60,9 @@ Keyword ideas: `content/keywords-interior-realestate-d2c.md`. Industry pages to 
 - [ ] d2c product photography and video | D2C and ecommerce | planning shoots for ads, product pages and marketplaces on one budget
 
 ## Published
+- [x] interior design marketing agency in greater noida | Interior design | Alpha, Beta, Omicron and Pari Chowk societies: possession timing and package offers → blog/interior-design-marketing-agency-greater-noida.html
+- [x] best real estate marketing agency in greater noida | Real estate | Greater Noida West and Yamuna Expressway projects: how to judge an agency → blog/best-real-estate-marketing-agency-greater-noida.html
+- [x] ecommerce marketing agency in greater noida | D2C and ecommerce | warehouse-backed brands: fast shipping promises, feeds and Meta tests → blog/ecommerce-marketing-agency-greater-noida.html
 - [x] interior designer referral program | Interior design | turning past clients, brokers and builders into a steady referral source → blog/interior-designer-referral-program.html
 - [x] real estate marketing agency in noida | Real estate | Sector 150 launch-week campaigns: UP RERA QR code, pre-launch lists and verified leads → blog/real-estate-marketing-agency-noida.html
 - [x] d2c marketing agency in delhi | D2C and ecommerce | brands in Okhla, Kirti Nagar and Mayapuri: local shoots and fast iteration → blog/d2c-marketing-agency-delhi.html
